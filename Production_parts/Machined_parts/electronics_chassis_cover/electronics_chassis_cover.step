@@ -4,7 +4,7 @@ FILE_DESCRIPTION(('FreeCAD Model'),'2;1');
 FILE_NAME(
 '/home/aleph/Projects/taz-quiver/Production_parts/Machined_
 parts/electronics_chassis_cover/electronics_chassis_cover.step',
-  '2018-01-12T08:51:33',('Author'),(''),
+  '2018-01-31T12:32:39',('Author'),(''),
   'Open CASCADE STEP processor 6.9','FreeCAD','Unknown');
 FILE_SCHEMA(('AUTOMOTIVE_DESIGN { 1 0 10303 214 1 1 1 1 }'));
 ENDSEC;
