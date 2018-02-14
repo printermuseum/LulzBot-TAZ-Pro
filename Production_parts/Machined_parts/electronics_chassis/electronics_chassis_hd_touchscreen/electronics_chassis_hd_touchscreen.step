@@ -5,7 +5,7 @@ FILE_NAME(
 '/home/aleph/Projects/taz-quiver/Production_parts/Machined_
 parts/electronics_chassis/electronics_chassis_hd_
 touchscreen/electronics_chassis_hd_touchscreen.step',
-  '2018-02-14T07:54:51',('Author'),(''),
+  '2018-02-14T10:05:43',('Author'),(''),
   'Open CASCADE STEP processor 6.9','FreeCAD','Unknown');
 FILE_SCHEMA(('AUTOMOTIVE_DESIGN { 1 0 10303 214 1 1 1 1 }'));
 ENDSEC;
