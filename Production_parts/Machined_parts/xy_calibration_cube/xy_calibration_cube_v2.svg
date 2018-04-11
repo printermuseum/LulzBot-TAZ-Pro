@@ -1097,7 +1097,7 @@
 <line x1="178.667000" y1="76.239157" x2="208.667000" y2="76.239157" style="stroke:rgb(0,0,255);stroke-width:0.10" />
 <polygon points="178.667000,76.239157 181.667000,77.239157 182.667000,76.239157 181.667000,75.239157" style="fill:rgb(0,0,255);stroke:rgb(0,0,255);stroke-width:0" />
 <polygon points="208.667000,76.239157 205.667000,75.239157 204.667000,76.239157 205.667000,77.239157" style="fill:rgb(0,0,255);stroke:rgb(0,0,255);stroke-width:0" />
-<text x="193.667000" y="74.239157" font-family="inherit" font-size="3" fill="rgb(0,0,255)" text-anchor="middle"  >10.00</text> </g> 
+<text x="193.667000" y="74.239157" font-family="inherit" font-size="3" fill="rgb(0,0,255)" text-anchor="middle"  >10.00 x2</text> </g> 
 
 
 <g> <line x1="178.667000" y1="80.500000" x2="178.667000" y2="68.718703" style="stroke:rgb(0,0,255);stroke-width:0.10" />
@@ -2088,26 +2088,7 @@
 <text x="48.527083" y="39.933729" font-family="inherit" font-size="3" fill="rgb(0,0,255)" text-anchor="middle"  >M3x0.5mm thread x2</text> </g>
 
 
-<g> <line x1="77.333300" y1="35.750000" x2="70.471953" y2="35.750000" style="stroke:rgb(0,0,255);stroke-width:0.10" />
-<line x1="80.333300" y1="26.750000" x2="70.471953" y2="26.750000" style="stroke:rgb(0,0,255);stroke-width:0.10" />
-<line x1="71.471953" y1="35.750000" x2="71.471953" y2="26.750000" style="stroke:rgb(0,0,255);stroke-width:0.10" />
-<polygon points="71.471953,35.750000 70.471953,38.750000 71.471953,39.750000 72.471953,38.750000" style="fill:rgb(0,0,255);stroke:rgb(0,0,255);stroke-width:0" />
-<polygon points="71.471953,26.750000 72.471953,23.750000 71.471953,22.750000 70.471953,23.750000" style="fill:rgb(0,0,255);stroke:rgb(0,0,255);stroke-width:0" />
-<text x="69.471953" y="31.250000" font-family="inherit" font-size="3" fill="rgb(0,0,255)" text-anchor="middle" transform="rotate(-90.000000 69.471953,31.250000)" >3</text> </g> 
-
-
-<g > <text x="69.743601" y="21.568108" font-family="inherit" font-size="2.4" fill="rgb(0,0,255)" text-anchor="end" transform="rotate(-90.000000 69.743601,21.568108)" >-0.25</text> 
- <text x="67.123177" y="21.635298" font-family="inherit" font-size="2.4" fill="rgb(0,0,255)" text-anchor="end" transform="rotate(-90.000000 67.123177,21.635298)" >+0.0</text> </g> 
-
-
-<g   >
-<line x1="222.497962" y1="128.603421" x2="208.667000" y2="123.000000" style="stroke:rgb(0,0,255);stroke-width:0.10" />
-<polygon points="208.667000,123.000000 211.071988,125.053298 212.374305,124.501963 211.822969,123.199646" style="fill:rgb(0,0,255);stroke:rgb(0,0,255);stroke-width:0" />
-<line x1="222.497962" y1="128.603421" x2="231.726913" y2="128.603421" style="stroke:rgb(0,0,255);stroke-width:0.10" />
-</g> 
-
-
-<g transform="translate(218,105) rotate(0) scale(1)">
+<g transform="translate(214,108) rotate(0) scale(1)">
 
 <!-- Created with Inkscape (http://www.inkscape.org/) -->
 
@@ -2173,13 +2154,13 @@
 
 
 
-<g> <text x="226.020162" y="129.757199" font-family="inherit" font-size="3" fill="rgb(0,0,0)" text-anchor="inherit" transform="rotate(0.000000 226.020162,129.757199)" >⊥</text> </g>
+<g> <text x="222.067813" y="132.935440" font-family="inherit" font-size="3" fill="rgb(0,0,0)" text-anchor="inherit" transform="rotate(0.000000 222.067813,132.935440)" >⊥</text> </g>
 
 
-<g> <text x="259.250664" y="130.020933" font-family="inherit" font-size="3" fill="rgb(0,0,0)" text-anchor="inherit" transform="rotate(0.000000 259.250664,130.020933)" >A</text> </g>
+<g> <text x="255.187205" y="132.324944" font-family="inherit" font-size="3" fill="rgb(0,0,0)" text-anchor="inherit" transform="rotate(0.000000 255.187205,132.324944)" >A</text> </g>
 
 
-<g transform="translate(218,111) rotate(0) scale(1)">
+<g transform="translate(214,114) rotate(0) scale(1)">
 
 <!-- Created with Inkscape (http://www.inkscape.org/) -->
 
@@ -2245,10 +2226,10 @@
 
 
 
-<g> <text x="226.283896" y="135.031882" font-family="inherit" font-size="3" fill="rgb(0,0,0)" text-anchor="inherit" transform="rotate(0.000000 226.283896,135.031882)" >⏥</text> </g>
+<g> <text x="222.525685" y="138.429901" font-family="inherit" font-size="3" fill="rgb(0,0,0)" text-anchor="inherit" transform="rotate(0.000000 222.525685,138.429901)" >⏥</text> </g>
 
 
-<g> <text x="234.723389" y="135.559351" font-family="inherit" font-size="3" fill="rgb(0,0,0)" text-anchor="inherit" transform="rotate(0.000000 234.723389,135.559351)" >0.1mm</text> </g>
+<g> <text x="230.920001" y="139.040397" font-family="inherit" font-size="3" fill="rgb(0,0,0)" text-anchor="inherit" transform="rotate(0.000000 230.920001,139.040397)" >0.1mm</text> </g>
 
 
 <g> <text x="154.284475" y="100.218975" font-family="inherit" font-size="3" fill="rgb(0,0,0)" text-anchor="inherit" transform="rotate(0.000000 154.284475,100.218975)" >B</text> </g>
@@ -2341,7 +2322,7 @@
 <g> <text x="127.911060" y="99.955241" font-family="inherit" font-size="3" fill="rgb(0,0,0)" text-anchor="inherit" transform="rotate(0.000000 127.911060,99.955241)" >0.1mm</text> </g>
 
 
-<g> <text x="234.736353" y="129.807197" font-family="inherit" font-size="3" fill="rgb(0,0,0)" text-anchor="inherit" transform="rotate(0.000000 234.736353,129.807197)" >0.1mm</text> </g>
+<g> <text x="230.767377" y="133.088064" font-family="inherit" font-size="3" fill="rgb(0,0,0)" text-anchor="inherit" transform="rotate(0.000000 230.767377,133.088064)" >0.1mm</text> </g>
 
 
 <g> <text x="134.221043" y="35.511397" font-family="inherit" font-size="3" fill="rgb(0,0,0)" text-anchor="inherit"  >0.05mm</text> </g>
@@ -2350,15 +2331,7 @@
 <g> <text x="238.151933" y="74.109295" font-family="inherit" font-size="3" fill="rgb(0,0,0)" text-anchor="inherit" transform="rotate(0.000000 238.151933,74.109295)" >0.05mm</text> </g>
 
 
-<g> <line x1="210.667000" y1="82.500000" x2="224.382821" y2="82.500000" style="stroke:rgb(0,0,255);stroke-width:0.10" />
-<line x1="216.667000" y1="127.500000" x2="224.382821" y2="127.500000" style="stroke:rgb(0,0,255);stroke-width:0.10" />
-<line x1="223.382821" y1="82.500000" x2="223.382821" y2="127.500000" style="stroke:rgb(0,0,255);stroke-width:0.10" />
-<polygon points="223.382821,82.500000 222.382821,85.500000 223.382821,86.500000 224.382821,85.500000" style="fill:rgb(0,0,255);stroke:rgb(0,0,255);stroke-width:0" />
-<polygon points="223.382821,127.500000 224.382821,124.500000 223.382821,123.500000 222.382821,124.500000" style="fill:rgb(0,0,255);stroke:rgb(0,0,255);stroke-width:0" />
-<text x="221.382821" y="105.000000" font-family="inherit" font-size="3" fill="rgb(0,0,255)" text-anchor="middle" transform="rotate(-90.000000 221.382821,105.000000)" >15.0</text> </g> 
-
-
-<g transform="translate(218,117) rotate(0) scale(1)">
+<g transform="translate(214,120) rotate(0) scale(1)">
 
 <!-- Created with Inkscape (http://www.inkscape.org/) -->
 
@@ -2431,13 +2404,13 @@
 </g> 
 
 
-<g> <text x="226.283896" y="141.625236" font-family="inherit" font-size="3" fill="rgb(0,0,0)" text-anchor="inherit" transform="rotate(0.000000 226.283896,141.625236)" > ⫽</text> </g>
+<g> <text x="222.373061" y="144.229611" font-family="inherit" font-size="3" fill="rgb(0,0,0)" text-anchor="inherit" transform="rotate(0.000000 222.373061,144.229611)" > ⫽</text> </g>
 
 
-<g> <text x="258.195728" y="142.152704" font-family="inherit" font-size="3" fill="rgb(0,0,0)" text-anchor="inherit" transform="rotate(0.000000 258.195728,142.152704)" >C</text> </g>
+<g> <text x="254.881957" y="145.145354" font-family="inherit" font-size="3" fill="rgb(0,0,0)" text-anchor="inherit" transform="rotate(0.000000 254.881957,145.145354)" >C</text> </g>
 
 
-<g> <text x="234.723389" y="141.361502" font-family="inherit" font-size="3" fill="rgb(0,0,0)" text-anchor="inherit" transform="rotate(0.000000 234.723389,141.361502)" >0.1mm</text> </g>
+<g> <text x="231.377873" y="144.382234" font-family="inherit" font-size="3" fill="rgb(0,0,0)" text-anchor="inherit" transform="rotate(0.000000 231.377873,144.382234)" >0.1mm</text> </g>
 
 
 <g> <text x="193.844597" y="11.868037" font-family="inherit" font-size="3" fill="rgb(0,0,0)" text-anchor="inherit" transform="rotate(0.000000 193.844597,11.868037)" >Notes:</text> </g>
@@ -2450,6 +2423,92 @@
 
 
 <g> <text x="193.317128" y="25.054744" font-family="inherit" font-size="3" fill="rgb(0,0,0)" text-anchor="inherit" transform="rotate(0.000000 193.317128,25.054744)" >3. Break all edges</text> </g>
+
+
+<g transform="translate(189,139) rotate(-90) scale(1)">
+
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+
+  <defs
+     id="defs3747" />
+  <sodipodi:namedview
+     id="base"
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1.0"
+     inkscape:pageopacity="0.0"
+     inkscape:pageshadow="2"
+     inkscape:zoom="7.9195959"
+     inkscape:cx="125.20235"
+     inkscape:cy="1013.1587"
+     inkscape:document-units="mm"
+     inkscape:current-layer="layer1"
+     showgrid="false"
+     inkscape:window-width="1920"
+     inkscape:window-height="1051"
+     inkscape:window-x="1920"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1" />
+  
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1">
+    <rect
+       style="fill:#000000;stroke-width:0.0895443"
+       id="rect3755"
+       width="6"
+       height="6"
+       x="10"
+       y="31" />
+    <rect
+       style="fill:#ffffff;stroke-width:0.28385827"
+       id="rect3757"
+       width="5"
+       height="5"
+       x="10.5"
+       y="31.5" />
+    <rect
+       style="fill:#000000;stroke-width:0.10669473"
+       id="rect3759"
+       width="0.5"
+       height="10"
+       x="12.75"
+       y="21" />
+    <path
+       sodipodi:type="star"
+       style="fill:#000000;stroke-width:0.26458332"
+       id="path3761"
+       sodipodi:sides="3"
+       sodipodi:cx="12.962572"
+       sodipodi:cy="17.402666"
+       sodipodi:r1="4.9110775"
+       sodipodi:r2="2.4555385"
+       sodipodi:arg1="1.5707963"
+       sodipodi:arg2="2.6179939"
+       inkscape:flatsided="false"
+       inkscape:rounded="0"
+       inkscape:randomized="0"
+       d="m 12.962572,22.313744 -2.126559,-3.683309 -2.1265588,-3.683308 4.2531178,10e-7 4.253118,-10e-7 -2.126559,3.683308 z"
+       inkscape:transform-center-y="0.33333362"
+       transform="matrix(0.47024326,0,0,0.27149507,6.9044379,15.941929)" />
+  </g>
+
+
+</g>
+
+
+
+<g> <line x1="216.667000" y1="127.500000" x2="271.063764" y2="127.500000" style="stroke:rgb(0,0,255);stroke-width:0.10" />
+<line x1="210.667000" y1="82.500000" x2="271.063764" y2="82.500000" style="stroke:rgb(0,0,255);stroke-width:0.10" />
+<line x1="270.063764" y1="127.500000" x2="270.063764" y2="82.500000" style="stroke:rgb(0,0,255);stroke-width:0.10" />
+<polygon points="270.063764,127.500000 271.063764,124.500000 270.063764,123.500000 269.063764,124.500000" style="fill:rgb(0,0,255);stroke:rgb(0,0,255);stroke-width:0" />
+<polygon points="270.063764,82.500000 269.063764,85.500000 270.063764,86.500000 271.063764,85.500000" style="fill:rgb(0,0,255);stroke:rgb(0,0,255);stroke-width:0" />
+<text x="268.063764" y="105.000000" font-family="inherit" font-size="3" fill="rgb(0,0,255)" text-anchor="middle" transform="rotate(-90.000000 268.063764,105.000000)" >15</text> </g> 
+
+
+<g> <text x="221.686253" y="126.932232" font-family="inherit" font-size="3" fill="rgb(0,0,0)" text-anchor="inherit" transform="rotate(0.000000 221.686253,126.932232)" >D</text> </g>
 
 
   <g
