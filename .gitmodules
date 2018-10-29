@@ -1,0 +1,3 @@
+[submodule "Production_parts/Electronics/aotctl"]
+	path = Production_parts/Electronics/aotctl
+	url = https://code.alephobjects.com/source/aotctl.git
