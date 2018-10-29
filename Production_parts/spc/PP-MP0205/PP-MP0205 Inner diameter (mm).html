@@ -1,0 +1,87 @@
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+  
+  <head>
+    
+      <meta charset="utf-8">
+      <title>Bokeh Plot</title>
+      
+      
+        
+          
+        <link rel="stylesheet" href="https://cdn.pydata.org/bokeh/release/bokeh-0.13.0.min.css" type="text/css" />
+        <link rel="stylesheet" href="https://cdn.pydata.org/bokeh/release/bokeh-widgets-0.13.0.min.css" type="text/css" />
+        <link rel="stylesheet" href="https://cdn.pydata.org/bokeh/release/bokeh-tables-0.13.0.min.css" type="text/css" />
+        
+        
+          
+        <script type="text/javascript" src="https://cdn.pydata.org/bokeh/release/bokeh-0.13.0.min.js"></script>
+        <script type="text/javascript" src="https://cdn.pydata.org/bokeh/release/bokeh-widgets-0.13.0.min.js"></script>
+        <script type="text/javascript" src="https://cdn.pydata.org/bokeh/release/bokeh-tables-0.13.0.min.js"></script>
+        <script type="text/javascript">
+            Bokeh.set_log_level("info");
+        </script>
+        
+      
+      
+    
+  </head>
+  
+  
+  <body>
+    
+      
+        
+          
+          
+            <div class="bk-root" id="32d0db3c-916b-4007-84e6-18f0c62abae4"></div>
+          
+        
+      
+      
+        <script type="application/json" id="fbbead37-2be7-46b7-8671-a02b45742265">
+          {"d995d31b-abfc-4ded-b585-e0441a62e6fb":{"roots":{"references":[{"attributes":{"children":[{"id":"a873035c-dfc3-470b-8e50-2ca7a67294b2","subtype":"Figure","type":"Plot"},{"id":"ff222ba9-617b-424a-a9a5-9efcee3eb0d9","type":"WidgetBox"}]},"id":"6fa6b8a2-9f16-485c-8f01-4a56c994e7af","type":"Column"},{"attributes":{},"id":"5fc91184-075a-47e6-bac8-15cf6eb3bc96","type":"StringFormatter"},{"attributes":{},"id":"b1958f69-c91c-4725-bf80-611e7f42ba98","type":"BasicTicker"},{"attributes":{"dimension":1,"plot":{"id":"a873035c-dfc3-470b-8e50-2ca7a67294b2","subtype":"Figure","type":"Plot"},"ticker":{"id":"b1958f69-c91c-4725-bf80-611e7f42ba98","type":"BasicTicker"}},"id":"994ce2a1-2e1d-4350-809d-f3a14f0a3e25","type":"Grid"},{"attributes":{},"id":"3fdc8c02-66a5-4e63-a7fc-f736f3dcdd23","type":"LinearScale"},{"attributes":{},"id":"8acfa45c-5fee-4c4a-8845-7c5e9e9ad0d8","type":"BasicTickFormatter"},{"attributes":{"callback":null},"id":"bfcf0081-2d71-41cb-ae9a-fe21ef5cf9d9","type":"DataRange1d"},{"attributes":{"callback":null,"renderers":"auto","tooltips":[["Inner diameter (mm)","@{Inner diameter (mm)}"]]},"id":"17ada208-d6ac-43b1-9fbe-ab96aa6e35e2","type":"HoverTool"},{"attributes":{"line_color":"#1f77b4","line_width":3,"x":{"field":"index"},"y":{"field":"Inner diameter (mm)"}},"id":"0468906f-f72f-42ed-8941-e274b6640582","type":"Line"},{"attributes":{"items":[{"id":"7e208689-d47f-4d4e-a7ba-4b65608ed5e2","type":"LegendItem"}],"location":"top_left","plot":{"id":"a873035c-dfc3-470b-8e50-2ca7a67294b2","subtype":"Figure","type":"Plot"}},"id":"d07a2318-bf81-47b0-9262-0dbf184df3c9","type":"Legend"},{"attributes":{"below":[{"id":"5a950355-c726-48a2-a730-7a45be604553","type":"LinearAxis"}],"left":[{"id":"3e6449e8-0f0d-4c15-9a53-ef03c87b419d","type":"LinearAxis"}],"plot_height":400,"plot_width":1000,"renderers":[{"id":"5a950355-c726-48a2-a730-7a45be604553","type":"LinearAxis"},{"id":"90802bfc-3e50-4dac-9f6d-165caa88706d","type":"Grid"},{"id":"3e6449e8-0f0d-4c15-9a53-ef03c87b419d","type":"LinearAxis"},{"id":"994ce2a1-2e1d-4350-809d-f3a14f0a3e25","type":"Grid"},{"id":"d07a2318-bf81-47b0-9262-0dbf184df3c9","type":"Legend"},{"id":"4990c7a4-1ab1-45a2-8272-6a381374f3ea","type":"GlyphRenderer"}],"title":{"id":"e29cfe1d-861f-417c-bded-7ce2bea628c0","type":"Title"},"toolbar":{"id":"c6d5b6e1-6d38-40c5-b4f0-1fc9c5381459","type":"Toolbar"},"toolbar_location":"above","x_range":{"id":"bfcf0081-2d71-41cb-ae9a-fe21ef5cf9d9","type":"DataRange1d"},"x_scale":{"id":"3fdc8c02-66a5-4e63-a7fc-f736f3dcdd23","type":"LinearScale"},"y_range":{"id":"fa50b384-cf58-40e6-b009-4e1b5241906e","type":"DataRange1d"},"y_scale":{"id":"a0cd436c-36ba-4c32-96c8-fbcbdc6345fd","type":"LinearScale"}},"id":"a873035c-dfc3-470b-8e50-2ca7a67294b2","subtype":"Figure","type":"Plot"},{"attributes":{},"id":"d4691bb4-6a2d-40ab-93ae-8b3c6df2aead","type":"StringEditor"},{"attributes":{"columns":[{"id":"97e8446a-db71-4af8-9610-cd61b9df248d","type":"TableColumn"}],"source":{"id":"833e252c-c21a-4e8d-9066-2253b0bea4c4","type":"ColumnDataSource"},"view":{"id":"d58e1738-e015-41fc-b308-63fb21b3b6cc","type":"CDSView"},"width":800},"id":"85f9403e-66c7-4e6f-baa5-627c05554cf0","type":"DataTable"},{"attributes":{"active_drag":"auto","active_inspect":"auto","active_multi":null,"active_scroll":"auto","active_tap":"auto","tools":[{"id":"17ada208-d6ac-43b1-9fbe-ab96aa6e35e2","type":"HoverTool"}]},"id":"c6d5b6e1-6d38-40c5-b4f0-1fc9c5381459","type":"Toolbar"},{"attributes":{"children":[{"id":"85f9403e-66c7-4e6f-baa5-627c05554cf0","type":"DataTable"}],"height":400,"width":800},"id":"ff222ba9-617b-424a-a9a5-9efcee3eb0d9","type":"WidgetBox"},{"attributes":{"source":{"id":"833e252c-c21a-4e8d-9066-2253b0bea4c4","type":"ColumnDataSource"}},"id":"d58e1738-e015-41fc-b308-63fb21b3b6cc","type":"CDSView"},{"attributes":{"label":{"value":"Inner diameter (mm) "},"renderers":[{"id":"4990c7a4-1ab1-45a2-8272-6a381374f3ea","type":"GlyphRenderer"}]},"id":"7e208689-d47f-4d4e-a7ba-4b65608ed5e2","type":"LegendItem"},{"attributes":{},"id":"c5eec5c4-99a1-4964-95e7-2ef11e84afc2","type":"UnionRenderers"},{"attributes":{"editor":{"id":"d4691bb4-6a2d-40ab-93ae-8b3c6df2aead","type":"StringEditor"},"field":"Inner diameter (mm)","formatter":{"id":"5fc91184-075a-47e6-bac8-15cf6eb3bc96","type":"StringFormatter"},"title":"Inner diameter (mm)"},"id":"97e8446a-db71-4af8-9610-cd61b9df248d","type":"TableColumn"},{"attributes":{},"id":"50797b63-d08c-45be-bff2-7a441789108d","type":"BasicTicker"},{"attributes":{"source":{"id":"833e252c-c21a-4e8d-9066-2253b0bea4c4","type":"ColumnDataSource"}},"id":"a1b4a1d3-f0ed-4abd-9bce-10f94731ddff","type":"CDSView"},{"attributes":{},"id":"f7c34cc2-1274-4609-9bb3-d251968a6b81","type":"Selection"},{"attributes":{"plot":null,"text":"PP-MP0205 Inner diameter (mm)"},"id":"e29cfe1d-861f-417c-bded-7ce2bea628c0","type":"Title"},{"attributes":{"axis_label":"Index","formatter":{"id":"339107ad-8add-43da-9ac5-4ecd78cf199d","type":"BasicTickFormatter"},"plot":{"id":"a873035c-dfc3-470b-8e50-2ca7a67294b2","subtype":"Figure","type":"Plot"},"ticker":{"id":"50797b63-d08c-45be-bff2-7a441789108d","type":"BasicTicker"}},"id":"5a950355-c726-48a2-a730-7a45be604553","type":"LinearAxis"},{"attributes":{},"id":"339107ad-8add-43da-9ac5-4ecd78cf199d","type":"BasicTickFormatter"},{"attributes":{"line_alpha":0.1,"line_color":"#1f77b4","line_width":3,"x":{"field":"index"},"y":{"field":"Inner diameter (mm)"}},"id":"83d72958-365c-4077-91b7-7a2fccbaf3e5","type":"Line"},{"attributes":{},"id":"a0cd436c-36ba-4c32-96c8-fbcbdc6345fd","type":"LinearScale"},{"attributes":{"data_source":{"id":"833e252c-c21a-4e8d-9066-2253b0bea4c4","type":"ColumnDataSource"},"glyph":{"id":"0468906f-f72f-42ed-8941-e274b6640582","type":"Line"},"hover_glyph":null,"muted_glyph":null,"nonselection_glyph":{"id":"83d72958-365c-4077-91b7-7a2fccbaf3e5","type":"Line"},"selection_glyph":null,"view":{"id":"a1b4a1d3-f0ed-4abd-9bce-10f94731ddff","type":"CDSView"}},"id":"4990c7a4-1ab1-45a2-8272-6a381374f3ea","type":"GlyphRenderer"},{"attributes":{"callback":null,"data":{"Config":["PP-MP0205 Inner diameter (mm)","NaN","NaN","NaN","NaN","Inner diameter (mm)","NaN","NaN","Index","Inner diameter (mm)","NaN","NaN","NaN","NaN","NaN","NaN","NaN","NaN","NaN","NaN","NaN","NaN","NaN","NaN","NaN","NaN","NaN","NaN","NaN","NaN","NaN","NaN","NaN","NaN","NaN","NaN","NaN","NaN","NaN","NaN","NaN","NaN","NaN","NaN","NaN","NaN","NaN","NaN","NaN","NaN"],"Inner diameter (mm)":{"__ndarray__":"FK5H4XoUFEAUrkfhehQUQAAAAAAAABRAAAAAAAAAFEAUrkfhehQUQAAAAAAAABRAFK5H4XoUFEAAAAAAAAAUQBSuR+F6FBRAFK5H4XoUFEDsUbgehesTQBSuR+F6FBRAAAAAAAAAFEAUrkfhehQUQBSuR+F6FBRAFK5H4XoUFEAUrkfhehQUQAAAAAAAABRAFK5H4XoUFEAUrkfhehQUQBSuR+F6FBRAFK5H4XoUFEAUrkfhehQUQAAAAAAAABRAAAAAAAAAFEAUrkfhehQUQBSuR+F6FBRAFK5H4XoUFEAAAAAAAAAUQBSuR+F6FBRAFK5H4XoUFEAAAAAAAAAUQBSuR+F6FBRAFK5H4XoUFEAUrkfhehQUQBSuR+F6FBRAFK5H4XoUFEAUrkfhehQUQBSuR+F6FBRAAAAAAAAAFEAUrkfhehQUQBSuR+F6FBRAFK5H4XoUFEAUrkfhehQUQAAAAAAAABRAFK5H4XoUFEAUrkfhehQUQBSuR+F6FBRA7FG4HoXrE0AUrkfhehQUQA==","dtype":"float64","shape":[50]},"Unnamed: 0":["Chart Title","X-axis","Y-axis 1","Y-axis 2","Y-axis 3","Y-axis 4","UCL","LCL","X label","Y label","NaN","NaN","NaN","NaN","NaN","NaN","NaN","NaN","NaN","NaN","NaN","NaN","NaN","NaN","NaN","NaN","NaN","NaN","NaN","NaN","NaN","NaN","NaN","NaN","NaN","NaN","NaN","NaN","NaN","NaN","NaN","NaN","NaN","NaN","NaN","NaN","NaN","NaN","NaN","NaN"],"Unnamed: 2":{"__ndarray__":"AAAAAAAA+H8AAAAAAAD4fwAAAAAAAPh/AAAAAAAA+H8AAAAAAAD4fwAAAAAAAPh/AAAAAAAA+H8AAAAAAAD4fwAAAAAAAPh/AAAAAAAA+H8AAAAAAAD4fwAAAAAAAPh/AAAAAAAA+H8AAAAAAAD4fwAAAAAAAPh/AAAAAAAA+H8AAAAAAAD4fwAAAAAAAPh/AAAAAAAA+H8AAAAAAAD4fwAAAAAAAPh/AAAAAAAA+H8AAAAAAAD4fwAAAAAAAPh/AAAAAAAA+H8AAAAAAAD4fwAAAAAAAPh/AAAAAAAA+H8AAAAAAAD4fwAAAAAAAPh/AAAAAAAA+H8AAAAAAAD4fwAAAAAAAPh/AAAAAAAA+H8AAAAAAAD4fwAAAAAAAPh/AAAAAAAA+H8AAAAAAAD4fwAAAAAAAPh/AAAAAAAA+H8AAAAAAAD4fwAAAAAAAPh/AAAAAAAA+H8AAAAAAAD4fwAAAAAAAPh/AAAAAAAA+H8AAAAAAAD4fwAAAAAAAPh/AAAAAAAA+H8AAAAAAAD4fw==","dtype":"float64","shape":[50]},"Unnamed: 3":{"__ndarray__":"AAAAAAAA+H8AAAAAAAD4fwAAAAAAAPh/AAAAAAAA+H8AAAAAAAD4fwAAAAAAAPh/AAAAAAAA+H8AAAAAAAD4fwAAAAAAAPh/AAAAAAAA+H8AAAAAAAD4fwAAAAAAAPh/AAAAAAAA+H8AAAAAAAD4fwAAAAAAAPh/AAAAAAAA+H8AAAAAAAD4fwAAAAAAAPh/AAAAAAAA+H8AAAAAAAD4fwAAAAAAAPh/AAAAAAAA+H8AAAAAAAD4fwAAAAAAAPh/AAAAAAAA+H8AAAAAAAD4fwAAAAAAAPh/AAAAAAAA+H8AAAAAAAD4fwAAAAAAAPh/AAAAAAAA+H8AAAAAAAD4fwAAAAAAAPh/AAAAAAAA+H8AAAAAAAD4fwAAAAAAAPh/AAAAAAAA+H8AAAAAAAD4fwAAAAAAAPh/AAAAAAAA+H8AAAAAAAD4fwAAAAAAAPh/AAAAAAAA+H8AAAAAAAD4fwAAAAAAAPh/AAAAAAAA+H8AAAAAAAD4fwAAAAAAAPh/AAAAAAAA+H8AAAAAAAD4fw==","dtype":"float64","shape":[50]},"Unnamed: 4":{"__ndarray__":"AAAAAAAA+H8AAAAAAAD4fwAAAAAAAPh/AAAAAAAA+H8AAAAAAAD4fwAAAAAAAPh/AAAAAAAA+H8AAAAAAAD4fwAAAAAAAPh/AAAAAAAA+H8AAAAAAAD4fwAAAAAAAPh/AAAAAAAA+H8AAAAAAAD4fwAAAAAAAPh/AAAAAAAA+H8AAAAAAAD4fwAAAAAAAPh/AAAAAAAA+H8AAAAAAAD4fwAAAAAAAPh/AAAAAAAA+H8AAAAAAAD4fwAAAAAAAPh/AAAAAAAA+H8AAAAAAAD4fwAAAAAAAPh/AAAAAAAA+H8AAAAAAAD4fwAAAAAAAPh/AAAAAAAA+H8AAAAAAAD4fwAAAAAAAPh/AAAAAAAA+H8AAAAAAAD4fwAAAAAAAPh/AAAAAAAA+H8AAAAAAAD4fwAAAAAAAPh/AAAAAAAA+H8AAAAAAAD4fwAAAAAAAPh/AAAAAAAA+H8AAAAAAAD4fwAAAAAAAPh/AAAAAAAA+H8AAAAAAAD4fwAAAAAAAPh/AAAAAAAA+H8AAAAAAAD4fw==","dtype":"float64","shape":[50]},"index":[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49]},"selected":{"id":"f7c34cc2-1274-4609-9bb3-d251968a6b81","type":"Selection"},"selection_policy":{"id":"c5eec5c4-99a1-4964-95e7-2ef11e84afc2","type":"UnionRenderers"}},"id":"833e252c-c21a-4e8d-9066-2253b0bea4c4","type":"ColumnDataSource"},{"attributes":{"plot":{"id":"a873035c-dfc3-470b-8e50-2ca7a67294b2","subtype":"Figure","type":"Plot"},"ticker":{"id":"50797b63-d08c-45be-bff2-7a441789108d","type":"BasicTicker"}},"id":"90802bfc-3e50-4dac-9f6d-165caa88706d","type":"Grid"},{"attributes":{"callback":null},"id":"fa50b384-cf58-40e6-b009-4e1b5241906e","type":"DataRange1d"},{"attributes":{"axis_label":"Inner diameter (mm)","formatter":{"id":"8acfa45c-5fee-4c4a-8845-7c5e9e9ad0d8","type":"BasicTickFormatter"},"plot":{"id":"a873035c-dfc3-470b-8e50-2ca7a67294b2","subtype":"Figure","type":"Plot"},"ticker":{"id":"b1958f69-c91c-4725-bf80-611e7f42ba98","type":"BasicTicker"}},"id":"3e6449e8-0f0d-4c15-9a53-ef03c87b419d","type":"LinearAxis"}],"root_ids":["6fa6b8a2-9f16-485c-8f01-4a56c994e7af"]},"title":"Bokeh Application","version":"0.13.0"}}
+        </script>
+        <script type="text/javascript">
+          (function() {
+            var fn = function() {
+              Bokeh.safely(function() {
+                (function(root) {
+                  function embed_document(root) {
+                    
+                  var docs_json = document.getElementById('fbbead37-2be7-46b7-8671-a02b45742265').textContent;
+                  var render_items = [{"docid":"d995d31b-abfc-4ded-b585-e0441a62e6fb","roots":{"6fa6b8a2-9f16-485c-8f01-4a56c994e7af":"32d0db3c-916b-4007-84e6-18f0c62abae4"}}];
+                  root.Bokeh.embed.embed_items(docs_json, render_items);
+                
+                  }
+                  if (root.Bokeh !== undefined) {
+                    embed_document(root);
+                  } else {
+                    var attempts = 0;
+                    var timer = setInterval(function(root) {
+                      if (root.Bokeh !== undefined) {
+                        embed_document(root);
+                        clearInterval(timer);
+                      }
+                      attempts++;
+                      if (attempts > 100) {
+                        console.log("Bokeh: ERROR: Unable to run BokehJS code because BokehJS library is missing")
+                        clearInterval(timer);
+                      }
+                    }, 10, root)
+                  }
+                })(window);
+              });
+            };
+            if (document.readyState != "loading") fn();
+            else document.addEventListener("DOMContentLoaded", fn);
+          })();
+        </script>
+    
+  </body>
+  
+</html>
