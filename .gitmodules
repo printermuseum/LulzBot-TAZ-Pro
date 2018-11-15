@@ -4,3 +4,6 @@
 [submodule "Production_parts/Electronics/usb_reader"]
 	path = Production_parts/Electronics/usb_reader
 	url = https://code.alephobjects.com/diffusion/GREEN/green.git
+[submodule "Production_parts/Electronics/Archim"]
+	path = Production_parts/Electronics/Archim
+	url = https://github.com/ultimachine/Archim.git
