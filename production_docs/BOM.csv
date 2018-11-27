@@ -22,8 +22,8 @@ EL-HR0154,"DC Power Harness, Assembled",PCE,1,Y
 EL-HR0155,"CB Bed Harness, Assembled",PCE,1,Y
 EL-HR0156,"CB Erase Switch Harness, Assembled",PCE,1,Y
 EL-HR0157,"CB Switch to PSU Harness, Assembled",PCE,1,Y
-EL-HR0160,EL-HR0160_E1_thermotground_harness_RevIR,PCE,1,
-EL-HR0161,EL-HR0161_E2_thermotground_harness_RevIR,PCE,1,
+EL-HR0160,"E1 Extruder Motor Harness, Assembled",PCE,1,
+EL-HR0161,"E2 Extruder Motor Harness, Assembled",PCE,1,
 EL-HR0164,USB ground,PCE,1,Y
 EL-HR0165,Standard Aero Extruder Harness,PCE,1,
 EL-HR0166,Mirrored Aero Extruder Harness,PCE,1,
