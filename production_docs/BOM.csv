@@ -6,8 +6,8 @@ AS-HE0037,Standard aero hotend assembly,PCE,1,
 EL-FA0033,Pelonis FAN 24V 80x80x15mm Low flow,PCE,1,Y
 EL-FA0034,Pelonis FAN 5V 40x40x10mm Low flow,PCE,2,
 EL-FA0047," RB5015 Series DC Blower, 51 x 51 x 15mm, 24V",PCE,1,
-EL-HR0078,TAZ 6 plug to ground green,PCE,1,
-EL-HR0080,TAZ 6 plug to switch black and white with ferrite,PCE,1,
+EL-HR0167,Plug to ground green,PCE,1,Y
+EL-HR0168,Plug to switch black and white with ferrite,PCE,1,Y
 EL-HR0140,"Bed Harness, Assembled",PCE,1,Y
 EL-HR0141,"Extruder X Harness, Assembled",PCE,1,Y
 EL-HR0142,"Z Endstop Harness, Assembled",PCE,1,Y
@@ -178,6 +178,7 @@ PP-GP0391,Y cable cover,PCE,1,Y
 PP-GP0392,12mm retaining ring,PCE,3,Y
 PP-GP0393,10mm retaining ring,PCE,10,Y
 PP-GP0394,Belt anchor,PCE,2,Y
+PP-GP0395,Bed mount table,PCE,4,Y
 PP-GP0396,Bed corner,PCE,4,Y
 PP-GP0397,Y bearing holder,PCE,4,Y
 PP-GP0405,Z endstop cable cover,PCE,1,Y
