@@ -1,8 +1,8 @@
 Part #,Part Name,UoM,Qty,Released
 AS-HB0006 ,"TAZ Etched Modular Print Bed Heater, no felt ",PCE,1,Y
 AS-PR0023,90mm Cut wiper pad,PCE,2,
-AS-HE0036,Mirrored Aero hotend assembly,PCE,1,
-AS-HE0037,Standard aero hotend assembly,PCE,1,
+AS-HE0035,"Quiver E3D Standard Aero Hot End 3.0mm, 0.5mm Nozzle, Hot Tightened",PCE,1,Y
+AS-HE0036,"Quiver E3D Mirrored Aero Hot End 3.0mm, 0.5mm Nozzle, Hot Tightened",PCE,1,Y
 EL-FA0033,Pelonis FAN 24V 80x80x15mm Low flow,PCE,1,Y
 EL-FA0034,Pelonis FAN 5V 40x40x10mm Low flow,PCE,2,
 EL-FA0047," RB5015 Series DC Blower, 51 x 51 x 15mm, 24V",PCE,1,
