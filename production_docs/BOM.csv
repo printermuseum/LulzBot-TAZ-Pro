@@ -26,13 +26,11 @@ EL-HR0154,"DC Power Harness, Assembled",PCE,1,Y
 EL-HR0155,"CB Bed Harness, Assembled",PCE,1,Y
 EL-HR0156,"CB Erase Switch Harness, Assembled",PCE,1,Y
 EL-HR0157,"CB Switch to PSU Harness, Assembled",PCE,1,Y
-EL-HR0160,"E1 Extruder Motor Harness, Assembled",PCE,1,
-EL-HR0161,"E2 Extruder Motor Harness, Assembled",PCE,1,
+EL-HR0160,"E1 Extruder Motor Harness, Assembled",PCE,1,Y
+EL-HR0161,"E2 Extruder Motor Harness, Assembled",PCE,1,Y
 EL-HR0164,USB ground,PCE,1,Y
-EL-HR0165,Standard Aero Extruder Harness,PCE,1,
-EL-HR0166,Mirrored Aero Extruder Harness,PCE,1,
-EL-MS0479,CONN TERM FEMALE 20-24AWG TIN (Micro-Fit 3.0™),PCE,4,
-EL-MS0480,CONN TERM MALE 20-24AWG TIN (Micro-Fit 3.0™),PCE,6,
+EL-MS0479,CONN TERM FEMALE 20-24AWG TIN (Micro-Fit 3.0™),PCE,4,Y
+EL-MS0480,CONN TERM MALE 20-24AWG TIN (Micro-Fit 3.0™),PCE,6,Y
 EL-MS0059,Molex-CONN TERM FEMALE 22-24AWG TIN Reels of 20K,PCE,2,Y
 EL-MS0346,MOD PWR ENTRY INLET W/FUSE 6A - IEC C14 Receptacle – AC Filter 6A 250VAC,PCE,1,Y
 EL-MS0513,"PQ12-R Micro Linear Servos for RC & Arduino with 100:1 gear ratio, 6V operating voltage",PCE,2,
