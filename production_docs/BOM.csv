@@ -1,7 +1,11 @@
 Part #,Part Name,UoM,Qty,Released
 AS-HB0006 ,"TAZ Etched Modular Print Bed Heater, no felt ",PCE,1,Y
 AS-PR0023,90mm Cut wiper pad,PCE,2,
+AS-HE0035,"Quiver E3D Standard Aero Hot End 3.0mm, 0.5mm Nozzle, Hot Tightened",PCE,1,Y
+AS-HE0036,"Quiver E3D Mirrored Aero Hot End 3.0mm, 0.5mm Nozzle, Hot Tightened",PCE,1,Y
 EL-FA0033,Pelonis FAN 24V 80x80x15mm Low flow,PCE,1,Y
+EL-FA0034,Pelonis FAN 5V 40x40x10mm Low flow,PCE,2,
+EL-FA0047," RB5015 Series DC Blower, 51 x 51 x 15mm, 24V",PCE,1,
 EL-HR0167,Plug to ground green,PCE,1,Y
 EL-HR0168,Plug to switch black and white with ferrite,PCE,1,Y
 EL-HR0140,"Bed Harness, Assembled",PCE,1,Y
@@ -22,11 +26,11 @@ EL-HR0154,"DC Power Harness, Assembled",PCE,1,Y
 EL-HR0155,"CB Bed Harness, Assembled",PCE,1,Y
 EL-HR0156,"CB Erase Switch Harness, Assembled",PCE,1,Y
 EL-HR0157,"CB Switch to PSU Harness, Assembled",PCE,1,Y
-EL-HR0160,"E1 Extruder Motor Harness, Assembled",PCE,1,
-EL-HR0161,"E2 Extruder Motor Harness, Assembled",PCE,1,
+EL-HR0160,"E1 Extruder Motor Harness, Assembled",PCE,1,Y
+EL-HR0161,"E2 Extruder Motor Harness, Assembled",PCE,1,Y
 EL-HR0164,USB ground,PCE,1,Y
-EL-HR0165,Standard Aero Extruder Harness,PCE,1,
-EL-HR0166,Mirrored Aero Extruder Harness,PCE,1,
+EL-MS0479,CONN TERM FEMALE 20-24AWG TIN (Micro-Fit 3.0™),PCE,4,Y
+EL-MS0480,CONN TERM MALE 20-24AWG TIN (Micro-Fit 3.0™),PCE,6,Y
 EL-MS0059,Molex-CONN TERM FEMALE 22-24AWG TIN Reels of 20K,PCE,2,Y
 EL-MS0346,MOD PWR ENTRY INLET W/FUSE 6A - IEC C14 Receptacle – AC Filter 6A 250VAC,PCE,1,Y
 EL-MS0513,"PQ12-R Micro Linear Servos for RC & Arduino with 100:1 gear ratio, 6V operating voltage",PCE,2,
