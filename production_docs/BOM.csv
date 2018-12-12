@@ -1,11 +1,11 @@
 Part #,Part Name,UoM,Qty,Released
-"AS-HB0006 ,""TAZ Etched Modular Print Bed Heater, no felt "",PCE,1,Y"
+AS-HB0006,"TAZ Etched Modular Print Bed Heater, no felt",PCE,1,Y
 AS-PR0023,90mm Cut wiper pad,PCE,2,
 "AS-HE0035,""Quiver E3D Standard Aero Hot End 3.0mm, 0.5mm Nozzle, Hot Tightened"",PCE,1,Y"
 "AS-HE0036,""Quiver E3D Mirrored Aero Hot End 3.0mm, 0.5mm Nozzle, Hot Tightened"",PCE,1,Y"
 EL-FA0033,Pelonis FAN 24V 80x80x15mm Low flow,PCE,1,Y
 EL-FA0034,Pelonis FAN 5V 40x40x10mm Low flow,PCE,2,
-"EL-FA0047,"" RB5015 Series DC Blower, 51 x 51 x 15mm, 24V"",PCE,1,"
+EL-FA0047,"RB5015 Series DC Blower, 51 x 51 x 15mm, 24V",PCE,1,
 EL-HR0167,Plug to ground green,PCE,1,Y
 EL-HR0168,Plug to switch black and white with ferrite,PCE,1,Y
 "EL-HR0140,""Bed Harness, Assembled"",PCE,1,Y"
@@ -33,11 +33,12 @@ EL-MS0479,CONN TERM FEMALE 20-24AWG TIN (Micro-Fit 3.0™),PCE,4,Y
 EL-MS0480,CONN TERM MALE 20-24AWG TIN (Micro-Fit 3.0™),PCE,6,Y
 EL-MS0059,Molex-CONN TERM FEMALE 22-24AWG TIN Reels of 20K,PCE,2,Y
 EL-MS0346,MOD PWR ENTRY INLET W/FUSE 6A - IEC C14 Receptacle – AC Filter 6A 250VAC,PCE,1,Y
-"EL-MS0513,""PQ12-R Micro Linear Servos for RC & Arduino with 100:1 gear ratio, 6V operating voltage"",PCE,2,"
-"EL-MS0531,""G8 RADIAL MULTIPOLE RING - 1/2"""" 20 pole, G8-H-125-50-20"",PCE,2,Y"
-"EL-MT0029,""NEMA 17 Stepper Motor, Moons' - NOT INCLUDING wire harness"",PCE,2,Y"
-"EL-MT0040 ,""NEMA 17 Half Height Stepper Motor, Moons"",PCE,2,Y"
-"EL-MT0056,""Motor, Moons 4118S-08P-07RO"",PCE,2,Y"
+EL-MS0536,PQ12-100-6-R Micro Linear Servo w/custom cable and connector,PCE,2,
+EL-MS0531,"G8 RADIAL MULTIPOLE RING - 1/2"" 20 pole, G8-H-125-50-20",PCE,2,Y
+HD-MS0446,MR95-2RS Radial Ball Bearing Double Sealed Bore Dia. 5mm OD 9mm Width 3mm,PCE,2,
+EL-MT0029,"NEMA 17 Stepper Motor, Moons' - NOT INCLUDING wire harness",PCE,2,Y
+EL-MT0040,"NEMA 17 Half Height Stepper Motor, Moons",PCE,2,Y
+EL-MT0056,"Motor, Moons 4118S-08P-07RO",PCE,2,Y
 EL-PS0031,Mean Well Switching Power Supplies 500W 24V 21A Power Supply W/PFC,PCE,1,Y
 EL-SW0022,SWITCH BASIC SPDT 3A .110QC 125V,PCE,2,Y
 "EL-SW0023,""SWITCH ROCKER DPST 20A 250V, Illuminated Red"",PCE,1,Y"
@@ -106,17 +107,17 @@ HD-MS0471,Round compression spring .22OD 21lbs/in D11450,PCE,3,Y
 HD-NT0044,Post assembly M5 T-nut,PCE,2,Y
 "HD-NT0053,""T-Slot Slide in T-nuts for Aluminum Frame, M5"",PCE,85,Y"
 HD-NT0057,18-8 Stainless Steel Nylon-Insert Locknut M5 x 0.8 mm Thread,PCE,1,Y
-"HD-RD0018,""10mm Smooth Rod, Stainless Steel, 500mm"",PCE,2,Y"
-"HD-RD0061,""drylin® R - Precision steel shaft EWMR, 10mm x 405mm"",PCE,4,Y"
-"HD-RD0066,""12mm Smooth Rod, Stainless Steel, 540mm EWMR-12-540x"",PCE,2,Y"
-"HD-RD0070,""6mm Smooth Rod, Aluminum, 65mm"",PCE,4,Y"
-"HD-TB0007,""Feed Tube, 0.187 ID X .250 OD NAT PTFE Tube"",cm,200,Y"
-"HD-WA0007,""M5 Washer, Steel, Zinc Plated"",PCE,2,Y"
-"HD-WA0012,""Steel Flat Washer, DIN 125 zinc-plated class 4,M2 screw sz, 5mm OD, .25mm-.35mm thick"",PCE,4,Y"
-"HD-WA0027,""Metric 18-8 Stainless Steel Internal-Tooth Lock Washer, M3 Screw Size, 6MM OD, .4MM Min Thick"",PCE,2,Y"
-"HD-WA0035,""Metric 18-8 Stainless Steel External Serrated Lock Washer, M3 Screw Size, 6mm OD, 0.4mm min Thick"",PCE,4,Y"
-"HD-WA0038,""Black-Oxide 18-8 Steel Flat Washer, M3 Screw Size, 3.2mm ID, 7.0mm OD"",PCE,110,Y"
-"HD-WA0040,""Black-Oxide 18-8 Stainless Steel Flat Washer, M5 Screw Size, 5.3mm ID, 10.0mm OD"",PCE,104,Y"
+HD-RD0018,"10mm Smooth Rod, Stainless Steel, 500mm",PCE,2,Y
+HD-RD0061,"drylin® R - Precision steel shaft EWMR, 10mm x 405mm",PCE,4,Y
+HD-RD0066,"12mm Smooth Rod, Stainless Steel, 540mm EWMR-12-540x",PCE,2,Y
+HD-RD0070,"6mm Smooth Rod, Aluminum, 65mm",PCE,4,Y
+HD-TB0007,"Feed Tube, 0.187 ID X .250 OD NAT PTFE Tube",cm,201.9,Y
+HD-WA0007,"M5 Washer, Steel, Zinc Plated",PCE,2,Y
+HD-WA0012,"Steel Flat Washer, DIN 125 zinc-plated class 4,M2 screw sz, 5mm OD, .25mm-.35mm thick",PCE,4,Y
+HD-WA0027,"Metric 18-8 Stainless Steel Internal-Tooth Lock Washer, M3 Screw Size, 6MM OD, .4MM Min Thick",PCE,2,Y
+HD-WA0035,"Metric 18-8 Stainless Steel External Serrated Lock Washer, M3 Screw Size, 6mm OD, 0.4mm min Thick",PCE,4,Y
+HD-WA0038,"Black-Oxide 18-8 Steel Flat Washer, M3 Screw Size, 3.2mm ID, 7.0mm OD",PCE,110,Y
+HD-WA0040,"Black-Oxide 18-8 Stainless Steel Flat Washer, M5 Screw Size, 5.3mm ID, 10.0mm OD",PCE,104,Y
 PC-BD0104,Dual_Interface Rev. C,PCE,1,
 PC-BD0105,USB_Reader_Rev_B Assembly,PCE,1,
 PC-BD0106,Archim2.1A PCBA,PCE,1,
