@@ -33,8 +33,9 @@ EL-MS0479,CONN TERM FEMALE 20-24AWG TIN (Micro-Fit 3.0™),PCE,4,Y
 EL-MS0480,CONN TERM MALE 20-24AWG TIN (Micro-Fit 3.0™),PCE,6,Y
 EL-MS0059,Molex-CONN TERM FEMALE 22-24AWG TIN Reels of 20K,PCE,2,Y
 EL-MS0346,MOD PWR ENTRY INLET W/FUSE 6A - IEC C14 Receptacle – AC Filter 6A 250VAC,PCE,1,Y
-EL-MS0513,"PQ12-R Micro Linear Servos for RC & Arduino with 100:1 gear ratio, 6V operating voltage",PCE,2,
+EL-MS0536,PQ12-100-6-R Micro Linear Servo w/custom cable and connector,PCE,2,
 EL-MS0531,"G8 RADIAL MULTIPOLE RING - 1/2"" 20 pole, G8-H-125-50-20",PCE,2,Y
+HD-MS0446,MR95-2RS Radial Ball Bearing Double Sealed Bore Dia. 5mm OD 9mm Width 3mm,PCE,2,
 EL-MT0029,"NEMA 17 Stepper Motor, Moons' - NOT INCLUDING wire harness",PCE,2,Y
 EL-MT0040,"NEMA 17 Half Height Stepper Motor, Moons",PCE,2,Y
 EL-MT0056,"Motor, Moons 4118S-08P-07RO",PCE,2,Y
@@ -112,7 +113,7 @@ HD-RD0018,"10mm Smooth Rod, Stainless Steel, 500mm",PCE,2,Y
 HD-RD0061,"drylin® R - Precision steel shaft EWMR, 10mm x 405mm",PCE,4,Y
 HD-RD0066,"12mm Smooth Rod, Stainless Steel, 540mm EWMR-12-540x",PCE,2,Y
 HD-RD0070,"6mm Smooth Rod, Aluminum, 65mm",PCE,4,Y
-HD-TB0007,"Feed Tube, 0.187 ID X .250 OD NAT PTFE Tube",cm,200,Y
+HD-TB0007,"Feed Tube, 0.187 ID X .250 OD NAT PTFE Tube",cm,201.9,Y
 HD-WA0007,"M5 Washer, Steel, Zinc Plated",PCE,2,Y
 HD-WA0012,"Steel Flat Washer, DIN 125 zinc-plated class 4,M2 screw sz, 5mm OD, .25mm-.35mm thick",PCE,4,Y
 HD-WA0027,"Metric 18-8 Stainless Steel Internal-Tooth Lock Washer, M3 Screw Size, 6MM OD, .4MM Min Thick",PCE,2,Y
