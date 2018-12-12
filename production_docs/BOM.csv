@@ -1,7 +1,11 @@
 Part #,Part Name,UoM,Qty,Released
 AS-HB0006,"TAZ Etched Modular Print Bed Heater, no felt",PCE,1,Y
 AS-PR0023,90mm Cut wiper pad,PCE,2,
+AS-HE0035,"Quiver E3D Standard Aero Hot End 3.0mm, 0.5mm Nozzle, Hot Tightened",PCE,1,Y
+AS-HE0036,"Quiver E3D Mirrored Aero Hot End 3.0mm, 0.5mm Nozzle, Hot Tightened",PCE,1,Y
 EL-FA0033,Pelonis FAN 24V 80x80x15mm Low flow,PCE,1,Y
+EL-FA0034,Pelonis FAN 5V 40x40x10mm Low flow,PCE,2,
+EL-FA0047,"RB5015 Series DC Blower, 51 x 51 x 15mm, 24V",PCE,1,
 EL-HR0167,Plug to ground green,PCE,1,Y
 EL-HR0168,Plug to switch black and white with ferrite,PCE,1,Y
 EL-HR0140,"Bed Harness, Assembled",PCE,1,Y
@@ -22,15 +26,16 @@ EL-HR0154,"DC Power Harness, Assembled",PCE,1,Y
 EL-HR0155,"CB Bed Harness, Assembled",PCE,1,Y
 EL-HR0156,"CB Erase Switch Harness, Assembled",PCE,1,Y
 EL-HR0157,"CB Switch to PSU Harness, Assembled",PCE,1,Y
-EL-HR0160,"E1 Extruder Motor Harness, Assembled",PCE,1,
-EL-HR0161,"E2 Extruder Motor Harness, Assembled",PCE,1,
+EL-HR0160,"E1 Extruder Motor Harness, Assembled",PCE,1,Y
+EL-HR0161,"E2 Extruder Motor Harness, Assembled",PCE,1,Y
 EL-HR0164,USB ground,PCE,1,Y
-EL-HR0165,Standard Aero Extruder Harness,PCE,1,
-EL-HR0166,Mirrored Aero Extruder Harness,PCE,1,
+EL-MS0479,CONN TERM FEMALE 20-24AWG TIN (Micro-Fit 3.0™),PCE,4,Y
+EL-MS0480,CONN TERM MALE 20-24AWG TIN (Micro-Fit 3.0™),PCE,6,Y
 EL-MS0059,Molex-CONN TERM FEMALE 22-24AWG TIN Reels of 20K,PCE,2,Y
 EL-MS0346,MOD PWR ENTRY INLET W/FUSE 6A - IEC C14 Receptacle – AC Filter 6A 250VAC,PCE,1,Y
-EL-MS0513,"PQ12-R Micro Linear Servos for RC & Arduino with 100:1 gear ratio, 6V operating voltage",PCE,2,
+EL-MS0536,PQ12-100-6-R Micro Linear Servo w/custom cable and connector,PCE,2,
 EL-MS0531,"G8 RADIAL MULTIPOLE RING - 1/2"" 20 pole, G8-H-125-50-20",PCE,2,Y
+HD-MS0446,MR95-2RS Radial Ball Bearing Double Sealed Bore Dia. 5mm OD 9mm Width 3mm,PCE,2,
 EL-MT0029,"NEMA 17 Stepper Motor, Moons' - NOT INCLUDING wire harness",PCE,2,Y
 EL-MT0040,"NEMA 17 Half Height Stepper Motor, Moons",PCE,2,Y
 EL-MT0056,"Motor, Moons 4118S-08P-07RO",PCE,2,Y
@@ -39,7 +44,7 @@ EL-SW0022,SWITCH BASIC SPDT 3A .110QC 125V,PCE,2,Y
 EL-SW0023,"SWITCH ROCKER DPST 20A 250V, Illuminated Red",PCE,1,Y
 HD-BL0023,866-2P-06 POWERHOUSE™ BELT,PCE,2,Y
 HD-BL0028,956-2P-06 POWERHOUSE BELT,PCE,1,Y
-HD-BT0009,"M3 x 35 Bolt, SHCS Black-oxide",PCE,8,Y
+HD-BT0043,"Metric Class 12.9 Socket Head Cap Screw, Alloy Steel, M3 Thread, 35MM Length, 0.50MM Pitch"
 HD-BT0012,M3 Set Screw (Grub Screw),PCE,8,Y
 HD-BT0039,"Metric Class 12.9 Socket Head Cap Screw, Alloy Steel, M3 Thread, 12MM Length, 0.50MM Pitch",PCE,8,Y
 HD-BT0041,"Metric Class 12.9 Socket Head Cap Screw Alloy Steel, M3 Thread, 25mm Length, 0.50mm Pitch",PCE,6,Y
@@ -74,22 +79,22 @@ HD-BU0029,"DryLin® R - Solid Precision Polymer Bearing RJMP-01, 12mm",PCE,3,Y
 HD-BU0030,DryLin® R - Solid Polymer Bearing RJMP-01-10mm,PCE,8,Y
 HD-BU0039,Igus Bushing RJUM-03-10,PCE,2,Y
 HD-EX0062,"T-Slot Aluminum Frame TPW, Extrusion 20mm x 20mm x 500mm,Tapped M5x0.8 on Both Ends, Black (Ends free of anodize)",PCE,4,Y
-HD-EX0086,"T-Slot Extrusion, Aluminum, 20mm x 20mm, 20.866"" 530mm",PCE,6,Y
+HD-EX0086,"T-Slot Extrusion, Aluminum, 20mm x 20mm, 20.866 530mm",PCE,6,Y
 HD-EX0090,90 degree Corner Bracket 2 Hole 20mm Slotted Inside Corner Bracket with Dual Support for 20 Series,PCE,8,Y
 HD-EX0092,2 Hole Inside Corner Bracket For 20 Series,PCE,1,Y
 HD-EX0093,T-slot cover,PCE,1,Y
-HD-MS0002-3,"Borosilicate Glass Bed 300mm x 300mm x 1/8""",PCE,1,Y
+HD-MS0002-3,"Borosilicate Glass Bed 300mm x 300mm x 1/8""""",PCE,1,Y
 HD-MS0030,"Metric Brass Heat-Set Insert for Plastics Tapered, M3-.5 Internal Thread, 3.8mm Length",PCE,94,Y
 HD-MS0033,"GT2, 16 Teeth, timing pulley, AL",PCE,4,Y
 HD-MS0055,"Metric Press-Fit Plastic Thumb Screw Head Knurled, Black, Fits M5 Screw, 16mm A, 6.5mm B",PCE,4,Y
-HD-MS0058,"Wire Tie, 8"" Black, pk 1000",PCE,6,Y
+HD-MS0058,"Wire Tie, 8"""" Black, pk 1000",PCE,6,Y
 HD-MS0060,"Metric Brass Heat-Set Insert For Plastics Tapered, M5-.8 Internal Thread, 11.1mm Length",PCE,9,Y
 HD-MS0062,"Metric Aluminum Unthreaded Spacer, 8MM OD, 8MM Length, M5 Screw Size",PCE,2,
-HD-MS0249,"UV-Resistant Cable Tie Holder, Adhesive Back/Screw Mount, 4-Way, for.18"" Maximum Tie, Black",PCE,6,Y
+HD-MS0249,"UV-Resistant Cable Tie Holder, Adhesive Back/Screw Mount, 4-Way, for.18"""" Maximum Tie, Black",PCE,6,Y
 HD-MS0287,"Metric 18-8 Stainless Steel Unthreaded Spacer, 8mm OD, 10mm Length, M3 Screw Size",PCE,4,Y
-HD-MS0310,"TAPE3M468MP.005X26.000X60YD .005"" THK 3M ADHESIVE 468MP 26"" WIDE X 60 YARDS",cm^2,1024,Y
+HD-MS0310,"TAPE3M468MP.005X26.000X60YD .005"""" THK 3M ADHESIVE 468MP 26"""" WIDE X 60 YARDS",cm^2,1024,Y
 HD-MS0311,SULT1000NA.010X26.000X90FT - 0.010 X 26.000 WIDE X 90 FT NAT ULTEM 1000 FILM,cm^2,1024,Y
-HD-MS0336,"Black Adhesive-Back Bumper, Square, Polyurethane, 3/4"" Wide, 1/4"" High",PCE,2,Y
+HD-MS0336,"Black Adhesive-Back Bumper, Square, Polyurethane, 3/4"""" Wide, 1/4"""" High",PCE,2,Y
 HD-MS0411,625-2RS Premium Two Side Rubber Sealed Bearing ABEC3,PCE,10,Y
 HD-MS0430,Idler Spring for Aero,PCE,2,Y
 HD-MS0446,MR95-2RS Radial Ball Bearing Double Sealed Bore Dia. 5mm OD 9mm Width 3mm,PCE,4,Y
@@ -106,7 +111,7 @@ HD-RD0018,"10mm Smooth Rod, Stainless Steel, 500mm",PCE,2,Y
 HD-RD0061,"drylin® R - Precision steel shaft EWMR, 10mm x 405mm",PCE,4,Y
 HD-RD0066,"12mm Smooth Rod, Stainless Steel, 540mm EWMR-12-540x",PCE,2,Y
 HD-RD0070,"6mm Smooth Rod, Aluminum, 65mm",PCE,4,Y
-HD-TB0007,"Feed Tube, 0.187 ID X .250 OD NAT PTFE Tube",cm,200,Y
+HD-TB0007,"Feed Tube, 0.187 ID X .250 OD NAT PTFE Tube",cm,201.9,Y
 HD-WA0007,"M5 Washer, Steel, Zinc Plated",PCE,2,Y
 HD-WA0012,"Steel Flat Washer, DIN 125 zinc-plated class 4,M2 screw sz, 5mm OD, .25mm-.35mm thick",PCE,4,Y
 HD-WA0027,"Metric 18-8 Stainless Steel Internal-Tooth Lock Washer, M3 Screw Size, 6MM OD, .4MM Min Thick",PCE,2,Y
@@ -118,7 +123,7 @@ PC-BD0105,USB_Reader_Rev_B Assembly,PCE,1,
 PC-BD0106,Archim2.1A PCBA,PCE,1,
 PC-BD0108,Color_LCD_ Board CLCD2 Rev A,PCE,1,Y
 PC-BD0109,Filament Sensor PCBA Rev B,PCE,2,Y
-EL-MS0496,"5"" Graphical LCD Touchscreen, 800x480, SPI, FT810",PCE,1,Y
+EL-MS0496,"5"""" Graphical LCD Touchscreen, 800x480, SPI, FT810",PCE,1,Y
 PC-CN0001,Molex-Conn Housing 2POS .100 W/Latch,PCE,1,Y
 PC-CN0099,CONN RECEPT 20POS 3MM DUAL ROW,PCE,3,Y
 PC-CN0100,CONN PLUG 20POS 3MM DUAL ROW,PCE,1,Y
