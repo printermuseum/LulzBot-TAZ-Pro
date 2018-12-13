@@ -35,7 +35,6 @@ EL-MS0059,Molex-CONN TERM FEMALE 22-24AWG TIN Reels of 20K,PCE,2,Y
 EL-MS0346,MOD PWR ENTRY INLET W/FUSE 6A - IEC C14 Receptacle – AC Filter 6A 250VAC,PCE,1,Y
 EL-MS0536,PQ12-100-6-R Micro Linear Servo w/custom cable and connector,PCE,2,
 EL-MS0531,"G8 RADIAL MULTIPOLE RING - 1/2"" 20 pole, G8-H-125-50-20",PCE,2,Y
-HD-MS0446,MR95-2RS Radial Ball Bearing Double Sealed Bore Dia. 5mm OD 9mm Width 3mm,PCE,2,
 EL-MT0029,"NEMA 17 Stepper Motor, Moons' - NOT INCLUDING wire harness",PCE,2,Y
 EL-MT0040,"NEMA 17 Half Height Stepper Motor, Moons",PCE,2,Y
 EL-MT0056,"Motor, Moons 4118S-08P-07RO",PCE,2,Y
@@ -44,7 +43,7 @@ EL-SW0022,SWITCH BASIC SPDT 3A .110QC 125V,PCE,2,Y
 EL-SW0023,"SWITCH ROCKER DPST 20A 250V, Illuminated Red",PCE,1,Y
 HD-BL0023,866-2P-06 POWERHOUSE™ BELT,PCE,2,Y
 HD-BL0028,956-2P-06 POWERHOUSE BELT,PCE,1,Y
-HD-BT0043,"Metric Class 12.9 Socket Head Cap Screw, Alloy Steel, M3 Thread, 35MM Length, 0.50MM Pitch"
+HD-BT0043,"Metric Class 12.9 Socket Head Cap Screw, Alloy Steel, M3 Thread, 35MM Length, 0.50MM Pitch",,,
 HD-BT0012,M3 Set Screw (Grub Screw),PCE,8,Y
 HD-BT0039,"Metric Class 12.9 Socket Head Cap Screw, Alloy Steel, M3 Thread, 12MM Length, 0.50MM Pitch",PCE,8,Y
 HD-BT0041,"Metric Class 12.9 Socket Head Cap Screw Alloy Steel, M3 Thread, 25mm Length, 0.50mm Pitch",PCE,6,Y
