@@ -1,6 +1,4 @@
 Part #,Part Name,UoM,Qty,Released
-AS-HE0035,"Quiver E3D Standard Aero Hot End 3.0mm, 0.5mm Nozzle, Hot Tightened",PCE,1,
-AS-HE0036,"Quiver E3D Mirrored Aero Hot End 3.0mm, 0.5mm Nozzle, Hot Tightened ",PCE,1,
 AS-HB0006,"TAZ Etched Modular Print Bed Heater, no felt",PCE,1,Y
 AS-PR0023,90mm Cut wiper pad,PCE,2,
 AS-HE0035,"Quiver E3D Standard Aero Hot End 3.0mm, 0.5mm Nozzle, Hot Tightened",PCE,1,Y
@@ -100,7 +98,7 @@ HD-MS0336,"Black Adhesive-Back Bumper, Square, Polyurethane, 3/4"" Wide, 1/4"" H
 HD-MS0411,625-2RS Premium Two Side Rubber Sealed Bearing ABEC3,PCE,10,Y
 HD-MS0430,Idler Spring for Aero,PCE,2,Y
 HD-MS0431,MR95ZZ Bearings for Titan Housing,PCE,4,Y
-HD-MS0449,"Sealed Bearing, 3mm Bore Dia., 140 lb. 623 ZZ PRX",PCE,6,Y
+HD-MS0470,"Two side Rubber seal Bearing, 623-2RS, ABEC1 grade",PCE,6,Y
 HD-MS0463,"Insul-Fab Fujipoly Thermal Gap Filler, 70 pc sheet",PCE,2,Y
 HD-MS0467,"Oil-Resistant Buna-N O-Ring 3 mm Wide, 11 mm ID",PCE,4,Y
 HD-MS0471,Round compression spring .22OD 21lbs/in D11450,PCE,3,Y
