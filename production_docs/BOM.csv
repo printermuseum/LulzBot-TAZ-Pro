@@ -196,7 +196,7 @@ PP-GP0417,sensor cover L,PCE,1,Y
 PP-GP0418,bearing mount,PCE,1,Y
 PP-GP0419,Blower shroud,PCE,1,Y
 PP-GP0420,Actuator cover,PCE,1,Y
-PP-GP0421,Cable clamp,PCE,2,Y
+,cable channel,PCE,2,Y
 PP-GP0422,Actuator mount,PCE,1,Y
 PP-GP0423,Idler clamp insert side,PCE,2,Y
 PP-GP0424,idler clamp bolt side,PCE,2,Y
