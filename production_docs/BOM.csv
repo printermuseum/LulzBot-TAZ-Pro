@@ -53,7 +53,7 @@ HD-BT0073,"Class 10.9 Stl Button Head Socket Cap Screw M5 Size, 10 Mm Length, .8
 HD-BT0082,"Metric 18-8 SS Flat Head Socket Cap Screw M3 Size, 16mm Length, .50mm Pitch",PCE,4,Y
 HD-BT0104,"M3 x 8 Bolt, BHCS, SST",PCE,21,Y
 HD-BT0107,"Metric Class 12.9 Socket Head Cap Screw Alloy Steel, Black, M2 Thread, 10mm Length, 0.4mm Pitch",PCE,4,Y
-HD-BT0116,"Black Alloy Steel Flat-Head Socket Cap Screw, Class 10.9, M3 Size, 10mm Length, .50mm Pitch",PCE,11,Y
+HD-BT0116,"Black Alloy Steel Flat-Head Socket Cap Screw, Class 10.9, M3 Size, 10mm Length, .50mm Pitch",PCE,15,Y
 HD-BT0118,"M3 x 14 Bolt FHCS, Black-Oxide",PCE,6,Y
 HD-BT0128,"M3 x 6 Bolt, FHCS Black-Oxide",PCE,32,Y
 HD-BT0136,"M3 x 12 Bolt FHCS, SST",PCE,4,Y
@@ -83,7 +83,7 @@ HD-EX0090,90 degree Corner Bracket 2 Hole 20mm Slotted Inside Corner Bracket wit
 HD-EX0092,2 Hole Inside Corner Bracket For 20 Series,PCE,1,Y
 HD-EX0093,T-slot cover,PCE,1,Y
 HD-MS0002-3,"Borosilicate Glass Bed 300mm x 300mm x 1/8""""",PCE,1,Y
-HD-MS0030,"Metric Brass Heat-Set Insert for Plastics Tapered, M3-.5 Internal Thread, 3.8mm Length",PCE,94,Y
+HD-MS0030,"Metric Brass Heat-Set Insert for Plastics Tapered, M3-.5 Internal Thread, 3.8mm Length",PCE,98,Y
 HD-MS0033,"GT2, 16 Teeth, timing pulley, AL",PCE,4,Y
 HD-MS0055,"Metric Press-Fit Plastic Thumb Screw Head Knurled, Black, Fits M5 Screw, 16mm A, 6.5mm B",PCE,4,Y
 HD-MS0058,"Wire Tie, 8"" Black, pk 1000",PCE,6,Y
@@ -126,7 +126,6 @@ EL-MS0496,"5"""" Graphical LCD Touchscreen, 800x480, SPI, FT810",PCE,1,Y
 PC-CN0001,Molex-Conn Housing 2POS .100 W/Latch,PCE,1,Y
 PC-CN0099,CONN RECEPT 20POS 3MM DUAL ROW,PCE,3,Y
 PC-CN0100,CONN PLUG 20POS 3MM DUAL ROW,PCE,1,Y
-PC-CN0117,"M7 thread 6mm tube OD tube connector, 10 pc",PCE,2,Y
 PP-FP0135,E3D Aero Idler Lever,PCE,2,Y
 PP-FP0136,E3D Mirrored Aero 2.85mm Filament Guide,PCE,1,Y
 PP-FP0149,"TAZ Electronics Chassis, HD, Touchscreen, Quiver",PCE,1,
@@ -198,8 +197,8 @@ PP-GP0419,Blower shroud,PCE,1,Y
 PP-GP0420,Actuator cover,PCE,1,Y
 PP-GP0421,Cable clamp,PCE,2,Y
 PP-GP0422,Actuator mount,PCE,1,Y
-PP-GP0423,Idler clamp insert side,PCE,2,Y
-PP-GP0424,idler clamp bolt side,PCE,2,Y
+,idler tube clamp left,PCE,2,Y
+,idler tube clamp right,PCE,2,Y
 PP-GP0425,Y chain pivot,PCE,1,Y
 PP-GP0426,Sensor cable cover,PCE,2,
 PP-MP0066,"Metric Brass Heat-Set Insert for Plastics, Tapered, M2-.4 Internal Thread, 2.9MM Length",PCE,4,Y
