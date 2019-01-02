@@ -29,6 +29,7 @@ EL-HR0157,"CB Switch to PSU Harness, Assembled",PCE,1,Y
 EL-HR0160,"E1 Extruder Motor Harness, Assembled",PCE,1,Y
 EL-HR0161,"E2 Extruder Motor Harness, Assembled",PCE,1,Y
 EL-HR0164,USB ground,PCE,1,Y
+EL-HR0170,"PFG 40, Fan Finger Guard Plastic, 40mm",PCE,2,
 EL-MS0479,CONN TERM FEMALE 20-24AWG TIN (Micro-Fit 3.0™),PCE,4,Y
 EL-MS0480,CONN TERM MALE 20-24AWG TIN (Micro-Fit 3.0™),PCE,6,Y
 EL-MS0059,Molex-CONN TERM FEMALE 22-24AWG TIN Reels of 20K,PCE,2,Y
@@ -45,7 +46,6 @@ HD-BL0023,866-2P-06 POWERHOUSE™ BELT,PCE,2,Y
 HD-BL0028,956-2P-06 POWERHOUSE BELT,PCE,1,Y
 HD-BT0043,"Metric Class 12.9 Socket Head Cap Screw, Alloy Steel, M3 Thread, 35MM Length, 0.50MM Pitch",,,
 HD-BT0012,M3 Set Screw (Grub Screw),PCE,8,Y
-HD-BT0039,"Metric Class 12.9 Socket Head Cap Screw, Alloy Steel, M3 Thread, 12MM Length, 0.50MM Pitch",PCE,8,Y
 HD-BT0041,"Metric Class 12.9 Socket Head Cap Screw Alloy Steel, M3 Thread, 25mm Length, 0.50mm Pitch",PCE,6,Y
 HD-BT0042,"Metric Class 12.9 Socket Head Cap Screw, Alloy Steel, M3 Thread, 30MM Length, 0.50MM Pitch",PCE,3,Y
 HD-BT0049,"Metric Class 12.9 Socket Head Cap Screw, Alloy Steel, M5 thread, 14MM length, 0.80MM pitch",PCE,2,Y
@@ -69,6 +69,7 @@ HD-BT0185,"Black-Oxide Alloy Steel Socket Head Screw M3 x 0.5 mm Thread, 16 mm L
 HD-BT0196,"Black-Oxide Alloy Steel Socket Head Screw M5 x 0.8 mm Thread, 25 mm Long",PCE,2,Y
 HD-BT0197,M4 Thumb Screw for Aero,PCE,2,Y
 HD-BT0202,"M3 x 25 0.5 mm Thread, BHCS, Black-Oxide Alloy Steel",PCE,2,Y
+HD-BT0204,"Black-Oxide Alloy Steel Hex Drive Flat Head Screw M3 x 0.5 mm Thread, 22 mm Long",PCE,8,
 HD-BT0206,"Black-Oxide Alloy Steel Hex Drive Flat Head Screw M3 x 0.5 mm Thread, 25 mm Long",PCE,2,Y
 HD-BT0222,"Blue-Dyed Zinc-Plated Alloy Steel Socket Head Screw M3 x 0.5 mm Thread, 50 mm Long",PCE,1,Y
 HD-BT0223,"Blue-Dyed Zinc-Plated Alloy Steel Socket Head Screw M3 x 0.5 mm Thread, 16 mm Long",PCE,2,Y
