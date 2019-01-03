@@ -117,9 +117,9 @@ HD-WA0027,"Metric 18-8 Stainless Steel Internal-Tooth Lock Washer, M3 Screw Size
 HD-WA0035,"Metric 18-8 Stainless Steel External Serrated Lock Washer, M3 Screw Size, 6mm OD, 0.4mm min Thick",PCE,4,Y
 HD-WA0038,"Black-Oxide 18-8 Steel Flat Washer, M3 Screw Size, 3.2mm ID, 7.0mm OD",PCE,110,Y
 HD-WA0040,"Black-Oxide 18-8 Stainless Steel Flat Washer, M5 Screw Size, 5.3mm ID, 10.0mm OD",PCE,104,Y
-PC-BD0104,Dual_Interface Rev. C,PCE,1,
-PC-BD0105,USB_Reader_Rev_B Assembly,PCE,1,
-PC-BD0106,Archim2.1A PCBA,PCE,1,
+PC-BD0111,Dual_Interface PCBA Rev. D,,,
+PC-BD0114,USB_Reader_Rev_C PCBA,PCE,1,
+PC-BD0113,Archim2.2b PCBA,PCE,1,
 PC-BD0108,Color_LCD_ Board CLCD2 Rev A,PCE,1,Y
 PC-BD0109,Filament Sensor PCBA Rev B,PCE,2,Y
 EL-MS0496,"5"""" Graphical LCD Touchscreen, 800x480, SPI, FT810",PCE,1,Y
