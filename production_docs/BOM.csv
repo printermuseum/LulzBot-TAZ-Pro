@@ -139,7 +139,7 @@ PP-FP0156,Z_Upper_ top plate,PCE,2,Y
 PP-FP0157,LCD Ground Spacer,PCE,1,Y
 PP-FP0158,E3d Standard Aero 2.85mm filament guide,PCE,1,Y
 PP-GP0223,Bed Mount Chassis v3.3,PCE,4,Y
-PP-GP0238,Flexy Bed Foot v0.1,PCE,8,Y
+PP-GP0238,Flexy Bed Foot v0.1,PCE,4,Y
 PP-GP0357,Z upper right,PCE,1,Y
 PP-GP0358,Z upper left,PCE,1,Y
 PP-GP0359,Z lower right,PCE,1,Y
@@ -185,6 +185,7 @@ PP-GP0405,Z endstop cable cover,PCE,1,Y
 PP-GP0406,Dual spool arm,PCE,2,Y
 PP-GP0407,Interconnect housing,PCE,1,Y
 PP-GP0408,Hinge cap,PCE,1,Y
+PP-GP0409,Frame foot,PCE,4,
 PP-GP0410,Electronic chassis mount front,PCE,1,Y
 PP-GP0411,Electronic chassis mount back,PCE,2,Y
 PP-GP0412,filament sensor mount,PCE,1,Y
@@ -216,3 +217,14 @@ PP-MP0231,Bottom Plate,PCE,1,
 PP-MP0232,"Motor Mount Ambidextrous, Machined",PCE,2,
 PP-MP0233,Aero Standard Body w/ Threaded Insert,PCE,1,Y
 PP-MP0234,Archim Board Heatsink,PCE,1,Y
+AS-PK0010,90 mm wiper pad set,PCE,1,
+AS-PK0027,Clam knife with label,PCE,1,
+TL-CS0255,"Scotch Brite Maroon Pad, 2""X 3"" ",PCE,2,
+TL-CS0117,"Elmer's Glue Sticks, .77oz",PCE,1,
+TL-HD0048,Elmer's X-Acto No. 1 Precision Knife – Aluminum,PCE,1,
+TL-HD0050,"Stanley 6"" Long Nose Pliers",PCE,1,
+TL-HD0468,7 pc Long Arm Ball Hex Key Wrench Set (Metric) – Red,PCE,1,
+TL-MS0343,Bright Travels Hanging Utility Kit - TAZ Tool Bag with LulzBot Green Logo,PCE,1,
+TL-HD0008,"Stainless Steel Pocket Rule Semiflexible, Metric Grads, 150 mm Length",PCE,1,
+TL-HD0046,PRO DENTAL PICK (PROBE) (DP-19) M S V - in a protective sleeve or with a safety cap,PCE,1,
+TL-HD0049,"6"" Deluxe Bent Stainless Steel Tweezers with Serrated Teeth and Safety Cap",PCE,1,
