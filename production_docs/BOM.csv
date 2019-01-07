@@ -29,6 +29,7 @@ EL-HR0157,"CB Switch to PSU Harness, Assembled",PCE,1,Y
 EL-HR0160,"E1 Extruder Motor Harness, Assembled",PCE,1,Y
 EL-HR0161,"E2 Extruder Motor Harness, Assembled",PCE,1,Y
 EL-HR0164,USB ground,PCE,1,Y
+EL-HR0170,"PFG 40, Fan Finger Guard Plastic, 40mm",PCE,2,
 EL-MS0479,CONN TERM FEMALE 20-24AWG TIN (Micro-Fit 3.0™),PCE,4,Y
 EL-MS0480,CONN TERM MALE 20-24AWG TIN (Micro-Fit 3.0™),PCE,6,Y
 EL-MS0059,Molex-CONN TERM FEMALE 22-24AWG TIN Reels of 20K,PCE,2,Y
@@ -45,13 +46,12 @@ HD-BL0023,866-2P-06 POWERHOUSE™ BELT,PCE,2,Y
 HD-BL0028,956-2P-06 POWERHOUSE BELT,PCE,1,Y
 HD-BT0043,"Metric Class 12.9 Socket Head Cap Screw, Alloy Steel, M3 Thread, 35MM Length, 0.50MM Pitch",,,
 HD-BT0012,M3 Set Screw (Grub Screw),PCE,8,Y
-HD-BT0039,"Metric Class 12.9 Socket Head Cap Screw, Alloy Steel, M3 Thread, 12MM Length, 0.50MM Pitch",PCE,8,Y
 HD-BT0041,"Metric Class 12.9 Socket Head Cap Screw Alloy Steel, M3 Thread, 25mm Length, 0.50mm Pitch",PCE,6,Y
 HD-BT0042,"Metric Class 12.9 Socket Head Cap Screw, Alloy Steel, M3 Thread, 30MM Length, 0.50MM Pitch",PCE,3,Y
 HD-BT0049,"Metric Class 12.9 Socket Head Cap Screw, Alloy Steel, M5 thread, 14MM length, 0.80MM pitch",PCE,2,Y
 HD-BT0073,"Class 10.9 Stl Button Head Socket Cap Screw M5 Size, 10 Mm Length, .8 Mm Pitch",PCE,102,Y
 HD-BT0082,"Metric 18-8 SS Flat Head Socket Cap Screw M3 Size, 16mm Length, .50mm Pitch",PCE,4,Y
-HD-BT0104,"M3 x 8 Bolt, BHCS, SST",PCE,21,Y
+HD-BT0104,"M3 x 8 Bolt, BHCS, SST",PCE,16,Y
 HD-BT0107,"Metric Class 12.9 Socket Head Cap Screw Alloy Steel, Black, M2 Thread, 10mm Length, 0.4mm Pitch",PCE,4,Y
 HD-BT0116,"Black Alloy Steel Flat-Head Socket Cap Screw, Class 10.9, M3 Size, 10mm Length, .50mm Pitch",PCE,11,Y
 HD-BT0118,"M3 x 14 Bolt FHCS, Black-Oxide",PCE,6,Y
@@ -69,11 +69,13 @@ HD-BT0185,"Black-Oxide Alloy Steel Socket Head Screw M3 x 0.5 mm Thread, 16 mm L
 HD-BT0196,"Black-Oxide Alloy Steel Socket Head Screw M5 x 0.8 mm Thread, 25 mm Long",PCE,2,Y
 HD-BT0197,M4 Thumb Screw for Aero,PCE,2,Y
 HD-BT0202,"M3 x 25 0.5 mm Thread, BHCS, Black-Oxide Alloy Steel",PCE,2,Y
+HD-BT0204,"Black-Oxide Alloy Steel Hex Drive Flat Head Screw M3 x 0.5 mm Thread, 22 mm Long",PCE,8,
 HD-BT0206,"Black-Oxide Alloy Steel Hex Drive Flat Head Screw M3 x 0.5 mm Thread, 25 mm Long",PCE,2,Y
 HD-BT0222,"Blue-Dyed Zinc-Plated Alloy Steel Socket Head Screw M3 x 0.5 mm Thread, 50 mm Long",PCE,1,Y
 HD-BT0223,"Blue-Dyed Zinc-Plated Alloy Steel Socket Head Screw M3 x 0.5 mm Thread, 16 mm Long",PCE,2,Y
 HD-BT0224,"Black-Oxide Alloy Steel Hex Drive Flat Head Screw M3 x 0.5 mm Thread, 30 mm Long",PCE,1,Y
 HD-BT0225,"316 Stainless Steel Button Head Hex Drive Screws, M5 x 0.8mm Thread, 10mm Long",PCE,2,Y
+HD-BT0234,"316 Stainless Steel, Button Head - M3 x 0.5mm Thread, 10mm Long",PCE,5,
 HD-BU0029,"DryLin® R - Solid Precision Polymer Bearing RJMP-01, 12mm",PCE,3,Y
 HD-BU0030,DryLin® R - Solid Polymer Bearing RJMP-01-10mm,PCE,8,Y
 HD-BU0039,Igus Bushing RJUM-03-10,PCE,2,Y
@@ -117,9 +119,9 @@ HD-WA0027,"Metric 18-8 Stainless Steel Internal-Tooth Lock Washer, M3 Screw Size
 HD-WA0035,"Metric 18-8 Stainless Steel External Serrated Lock Washer, M3 Screw Size, 6mm OD, 0.4mm min Thick",PCE,4,Y
 HD-WA0038,"Black-Oxide 18-8 Steel Flat Washer, M3 Screw Size, 3.2mm ID, 7.0mm OD",PCE,110,Y
 HD-WA0040,"Black-Oxide 18-8 Stainless Steel Flat Washer, M5 Screw Size, 5.3mm ID, 10.0mm OD",PCE,104,Y
-PC-BD0104,Dual_Interface Rev. C,PCE,1,
-PC-BD0105,USB_Reader_Rev_B Assembly,PCE,1,
-PC-BD0106,Archim2.1A PCBA,PCE,1,
+PC-BD0111,Dual_Interface PCBA Rev. D,,,
+PC-BD0114,USB_Reader_Rev_C PCBA,PCE,1,
+PC-BD0113,Archim2.2b PCBA,PCE,1,
 PC-BD0108,Color_LCD_ Board CLCD2 Rev A,PCE,1,Y
 PC-BD0109,Filament Sensor PCBA Rev B,PCE,2,Y
 EL-MS0496,"5"""" Graphical LCD Touchscreen, 800x480, SPI, FT810",PCE,1,Y
@@ -139,7 +141,7 @@ PP-FP0156,Z_Upper_ top plate,PCE,2,Y
 PP-FP0157,LCD Ground Spacer,PCE,1,Y
 PP-FP0158,E3d Standard Aero 2.85mm filament guide,PCE,1,Y
 PP-GP0223,Bed Mount Chassis v3.3,PCE,4,Y
-PP-GP0238,Flexy Bed Foot v0.1,PCE,8,Y
+PP-GP0238,Flexy Bed Foot v0.1,PCE,4,Y
 PP-GP0357,Z upper right,PCE,1,Y
 PP-GP0358,Z upper left,PCE,1,Y
 PP-GP0359,Z lower right,PCE,1,Y
@@ -185,6 +187,7 @@ PP-GP0405,Z endstop cable cover,PCE,1,Y
 PP-GP0406,Dual spool arm,PCE,2,Y
 PP-GP0407,Interconnect housing,PCE,1,Y
 PP-GP0408,Hinge cap,PCE,1,Y
+PP-GP0409,Frame foot,PCE,4,
 PP-GP0410,Electronic chassis mount front,PCE,1,Y
 PP-GP0411,Electronic chassis mount back,PCE,2,Y
 PP-GP0412,filament sensor mount,PCE,1,Y
@@ -216,3 +219,14 @@ PP-MP0231,Bottom Plate,PCE,1,
 PP-MP0232,"Motor Mount Ambidextrous, Machined",PCE,2,
 PP-MP0233,Aero Standard Body w/ Threaded Insert,PCE,1,Y
 PP-MP0234,Archim Board Heatsink,PCE,1,Y
+AS-PK0010,90 mm wiper pad set,PCE,1,
+AS-PK0027,Clam knife with label,PCE,1,
+TL-CS0255,"Scotch Brite Maroon Pad, 2""X 3"" ",PCE,2,
+TL-CS0117,"Elmer's Glue Sticks, .77oz",PCE,1,
+TL-HD0048,Elmer's X-Acto No. 1 Precision Knife – Aluminum,PCE,1,
+TL-HD0050,"Stanley 6"" Long Nose Pliers",PCE,1,
+TL-HD0468,7 pc Long Arm Ball Hex Key Wrench Set (Metric) – Red,PCE,1,
+TL-MS0343,Bright Travels Hanging Utility Kit - TAZ Tool Bag with LulzBot Green Logo,PCE,1,
+TL-HD0008,"Stainless Steel Pocket Rule Semiflexible, Metric Grads, 150 mm Length",PCE,1,
+TL-HD0046,PRO DENTAL PICK (PROBE) (DP-19) M S V - in a protective sleeve or with a safety cap,PCE,1,
+TL-HD0049,"6"" Deluxe Bent Stainless Steel Tweezers with Serrated Teeth and Safety Cap",PCE,1,
