@@ -42,18 +42,21 @@ EL-MT0056,"Motor, Moons 4118S-08P-07RO",PCE,2,Y
 EL-PS0031,Mean Well Switching Power Supplies 500W 24V 21A Power Supply W/PFC,PCE,1,Y
 EL-SW0022,SWITCH BASIC SPDT 3A .110QC 125V,PCE,2,Y
 EL-SW0023,"SWITCH ROCKER DPST 20A 250V, Illuminated Red",PCE,1,Y
+EL-WR0157,"SELF-WRAPPING BRAIDED SLEEVING - 1/4"" - BLACK - 100 FT SPOOL",mm,-,
 HD-BL0023,866-2P-06 POWERHOUSE™ BELT,PCE,2,Y
 HD-BL0028,956-2P-06 POWERHOUSE BELT,PCE,1,Y
-HD-BT0043,"Metric Class 12.9 Socket Head Cap Screw, Alloy Steel, M3 Thread, 35MM Length, 0.50MM Pitch",,,
+HD-BL0032,1164-2P-06-2MR-1164-06 / GT 3 Single Sided Neoprene Belt - 1164mm by 6mm,PCE,1,
+HD-BT0043,"Metric Class 12.9 Socket Head Cap Screw, Alloy Steel, M3 Thread, 35MM Length, 0.50MM Pitch",PCE,6,Y
 HD-BT0012,M3 Set Screw (Grub Screw),PCE,8,Y
-HD-BT0041,"Metric Class 12.9 Socket Head Cap Screw Alloy Steel, M3 Thread, 25mm Length, 0.50mm Pitch",PCE,6,Y
+HD-BT0039,"Metric Class 12.9 Socket Head Cap Screw, Alloy Steel, M3 Thread, 12MM Length, 0.50MM Pitch",PCE,8,Y
+HD-BT0041,"Metric Class 12.9 Socket Head Cap Screw Alloy Steel, M3 Thread, 25mm Length, 0.50mm Pitch",PCE,2,Y
 HD-BT0042,"Metric Class 12.9 Socket Head Cap Screw, Alloy Steel, M3 Thread, 30MM Length, 0.50MM Pitch",PCE,3,Y
 HD-BT0049,"Metric Class 12.9 Socket Head Cap Screw, Alloy Steel, M5 thread, 14MM length, 0.80MM pitch",PCE,2,Y
 HD-BT0073,"Class 10.9 Stl Button Head Socket Cap Screw M5 Size, 10 Mm Length, .8 Mm Pitch",PCE,102,Y
 HD-BT0082,"Metric 18-8 SS Flat Head Socket Cap Screw M3 Size, 16mm Length, .50mm Pitch",PCE,4,Y
 HD-BT0104,"M3 x 8 Bolt, BHCS, SST",PCE,16,Y
 HD-BT0107,"Metric Class 12.9 Socket Head Cap Screw Alloy Steel, Black, M2 Thread, 10mm Length, 0.4mm Pitch",PCE,4,Y
-HD-BT0116,"Black Alloy Steel Flat-Head Socket Cap Screw, Class 10.9, M3 Size, 10mm Length, .50mm Pitch",PCE,11,Y
+HD-BT0116,"Black Alloy Steel Flat-Head Socket Cap Screw, Class 10.9, M3 Size, 10mm Length, .50mm Pitch",PCE,13,Y
 HD-BT0118,"M3 x 14 Bolt FHCS, Black-Oxide",PCE,6,Y
 HD-BT0128,"M3 x 6 Bolt, FHCS Black-Oxide",PCE,32,Y
 HD-BT0136,"M3 x 12 Bolt FHCS, SST",PCE,4,Y
@@ -62,6 +65,7 @@ HD-BT0146,"M3 x 12 BHCS, Black Oxide, Class 10.9 Steel",PCE,2,Y
 HD-BT0148,"Class 10.9 Steel Button-Head Socket Cap Screw, M3 Size, 10 mm Length, .5 mm Pitch",PCE,70,Y
 HD-BT0151,"M5 x 20mm SCHS, Black Oxide",PCE,3,Y
 HD-BT0155,"Black Alloy Steel Flat-Head Socket Cap Screw, Class 10.9, M4 Size, 6mm Length, .70mm Pitch",PCE,5,Y
+HD-BT0157,"Black-Oxide Class 12.9 Socket Head Cap Screw, Alloy Steel, M3 Thread, 8mm Length, 0.50mm Pitch",PCE,2,
 HD-BT0161,"M4x25 BHCS, Metric Black-Oxide Class 10.9 Alloy Steel",PCE,2,Y
 HD-BT0162,"Alloy Steel Cup Point Set Screw, M3 Size, 4mm Long, 0.5mm Pitch",PCE,8,Y
 HD-BT0171,"Black Oxide Class 10.9 Steel Button-Head Socket Cap Screw M3 Size, 20 mm Length, .5 mm Pitch, pkg 100",PCE,9,Y
@@ -85,7 +89,7 @@ HD-EX0090,90 degree Corner Bracket 2 Hole 20mm Slotted Inside Corner Bracket wit
 HD-EX0092,2 Hole Inside Corner Bracket For 20 Series,PCE,1,Y
 HD-EX0093,T-slot cover,PCE,1,Y
 HD-MS0002-3,"Borosilicate Glass Bed 300mm x 300mm x 1/8""""",PCE,1,Y
-HD-MS0030,"Metric Brass Heat-Set Insert for Plastics Tapered, M3-.5 Internal Thread, 3.8mm Length",PCE,94,Y
+HD-MS0030,"Metric Brass Heat-Set Insert for Plastics Tapered, M3-.5 Internal Thread, 3.8mm Length",PCE,90,Y
 HD-MS0033,"GT2, 16 Teeth, timing pulley, AL",PCE,4,Y
 HD-MS0055,"Metric Press-Fit Plastic Thumb Screw Head Knurled, Black, Fits M5 Screw, 16mm A, 6.5mm B",PCE,4,Y
 HD-MS0058,"Wire Tie, 8"" Black, pk 1000",PCE,6,Y
@@ -103,9 +107,9 @@ HD-MS0446,MR95-2RS Radial Ball Bearing Double Sealed Bore Dia. 5mm OD 9mm Width 
 HD-MS0463,"Insul-Fab Fujipoly Thermal Gap Filler, 70 pc sheet",PCE,2,Y
 HD-MS0467,"Oil-Resistant Buna-N O-Ring 3 mm Wide, 11 mm ID",PCE,4,Y
 HD-MS0471,Round compression spring .22OD 21lbs/in D11450,PCE,3,Y
-HD-NT0001,"Metric Zinc-Plated Steel Nylon-Insert Locknut, Class 8, M3 Screw sz, .5MM pitch, 5.5MM W, 4MM H",PCE,15,Y
+HD-NT0001,"Metric Zinc-Plated Steel Nylon-Insert Locknut, Class 8, M3 Screw sz, .5MM pitch, 5.5MM W, 4MM H",PCE,19,Y
 HD-NT0011,"M4 Nut, Steel, Zinc Plated",PCE,2,Y
-HD-NT0044,Post assembly M5 T-nut,PCE,2,Y
+HD-NT0044,Post assembly M5 T-nut,PCE,3,Y
 HD-NT0053,"T-Slot Slide in T-nuts for Aluminum Frame, M5",PCE,85,Y
 HD-NT0057,18-8 Stainless Steel Nylon-Insert Locknut M5 x 0.8 mm Thread,PCE,1,Y
 HD-RD0018,"10mm Smooth Rod, Stainless Steel, 500mm",PCE,2,Y
@@ -124,10 +128,8 @@ PC-BD0114,USB_Reader_Rev_C PCBA,PCE,1,
 PC-BD0113,Archim2.2b PCBA,PCE,1,
 PC-BD0108,Color_LCD_ Board CLCD2 Rev A,PCE,1,Y
 PC-BD0109,Filament Sensor PCBA Rev B,PCE,2,Y
-EL-MS0496,"5"""" Graphical LCD Touchscreen, 800x480, SPI, FT810",PCE,1,Y
+EL-MS0496,"5"" Graphical LCD Touchscreen, 800x480, SPI, FT810",PCE,1,Y
 PC-CN0001,Molex-Conn Housing 2POS .100 W/Latch,PCE,1,Y
-PC-CN0099,CONN RECEPT 20POS 3MM DUAL ROW,PCE,3,Y
-PC-CN0100,CONN PLUG 20POS 3MM DUAL ROW,PCE,1,Y
 PC-CN0117,"M7 thread 6mm tube OD tube connector, 10 pc",PCE,2,Y
 PP-FP0135,E3D Mirrored Aero Idler Lever,PCE,1,Y
 PP-FP0162,E3D Aero Idler Lever,PCE,1,Y
