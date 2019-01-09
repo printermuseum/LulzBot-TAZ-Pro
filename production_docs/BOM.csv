@@ -52,7 +52,7 @@ HD-BT0039,"Metric Class 12.9 Socket Head Cap Screw, Alloy Steel, M3 Thread, 12MM
 HD-BT0041,"Metric Class 12.9 Socket Head Cap Screw Alloy Steel, M3 Thread, 25mm Length, 0.50mm Pitch",PCE,2,Y
 HD-BT0042,"Metric Class 12.9 Socket Head Cap Screw, Alloy Steel, M3 Thread, 30MM Length, 0.50MM Pitch",PCE,3,Y
 HD-BT0049,"Metric Class 12.9 Socket Head Cap Screw, Alloy Steel, M5 thread, 14MM length, 0.80MM pitch",PCE,2,Y
-HD-BT0073,"Class 10.9 Stl Button Head Socket Cap Screw M5 Size, 10 Mm Length, .8 Mm Pitch",PCE,102,Y
+HD-BT0073,"Class 10.9 Stl Button Head Socket Cap Screw M5 Size, 10 Mm Length, .8 Mm Pitch",PCE,98,Y
 HD-BT0082,"Metric 18-8 SS Flat Head Socket Cap Screw M3 Size, 16mm Length, .50mm Pitch",PCE,4,Y
 HD-BT0104,"M3 x 8 Bolt, BHCS, SST",PCE,16,Y
 HD-BT0107,"Metric Class 12.9 Socket Head Cap Screw Alloy Steel, Black, M2 Thread, 10mm Length, 0.4mm Pitch",PCE,4,Y
@@ -122,7 +122,7 @@ HD-WA0012,"Steel Flat Washer, DIN 125 zinc-plated class 4,M2 screw sz, 5mm OD, .
 HD-WA0027,"Metric 18-8 Stainless Steel Internal-Tooth Lock Washer, M3 Screw Size, 6MM OD, .4MM Min Thick",PCE,2,Y
 HD-WA0035,"Metric 18-8 Stainless Steel External Serrated Lock Washer, M3 Screw Size, 6mm OD, 0.4mm min Thick",PCE,4,Y
 HD-WA0038,"Black-Oxide 18-8 Steel Flat Washer, M3 Screw Size, 3.2mm ID, 7.0mm OD",PCE,110,Y
-HD-WA0040,"Black-Oxide 18-8 Stainless Steel Flat Washer, M5 Screw Size, 5.3mm ID, 10.0mm OD",PCE,104,Y
+HD-WA0040,"Black-Oxide 18-8 Stainless Steel Flat Washer, M5 Screw Size, 5.3mm ID, 10.0mm OD",PCE,100,Y
 PC-BD0111,Dual_Interface PCBA Rev. D,,,
 PC-BD0114,USB_Reader_Rev_C PCBA,PCE,1,
 PC-BD0113,Archim2.2b PCBA,PCE,1,
@@ -202,7 +202,7 @@ PP-GP0417,sensor cover L,PCE,1,Y
 PP-GP0418,bearing mount,PCE,1,Y
 PP-GP0419,Blower shroud,PCE,1,Y
 PP-GP0420,Actuator cover,PCE,1,Y
-PP-GP0421,Cable clamp,PCE,2,Y
+,cable channel,PCE,2,Y
 PP-GP0422,Actuator mount,PCE,1,Y
 PP-GP0423,Idler clamp insert side,PCE,2,Y
 PP-GP0424,idler clamp bolt side,PCE,2,Y
