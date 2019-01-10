@@ -53,7 +53,7 @@ HD-BT0043,"Metric Class 12.9 Socket Head Cap Screw, Alloy Steel, M3 Thread, 35MM
 HD-BT0012,M3 Set Screw (Grub Screw),PCE,8,Y
 HD-BT0039,"Metric Class 12.9 Socket Head Cap Screw, Alloy Steel, M3 Thread, 12MM Length, 0.50MM Pitch",PCE,8,Y
 HD-BT0041,"Metric Class 12.9 Socket Head Cap Screw Alloy Steel, M3 Thread, 25mm Length, 0.50mm Pitch",PCE,2,Y
-HD-BT0042,"Metric Class 12.9 Socket Head Cap Screw, Alloy Steel, M3 Thread, 30MM Length, 0.50MM Pitch",PCE,3,Y
+HD-BT0042,"Metric Class 12.9 Socket Head Cap Screw, Alloy Steel, M3 Thread, 30MM Length, 0.50MM Pitch",PCE,2,Y
 HD-BT0049,"Metric Class 12.9 Socket Head Cap Screw, Alloy Steel, M5 thread, 14MM length, 0.80MM pitch",PCE,2,Y
 HD-BT0073,"Class 10.9 Stl Button Head Socket Cap Screw M5 Size, 10 Mm Length, .8 Mm Pitch",PCE,98,Y
 HD-BT0082,"Metric 18-8 SS Flat Head Socket Cap Screw M3 Size, 16mm Length, .50mm Pitch",PCE,4,Y
@@ -110,7 +110,7 @@ HD-MS0446,MR95-2RS Radial Ball Bearing Double Sealed Bore Dia. 5mm OD 9mm Width 
 HD-MS0463,"Insul-Fab Fujipoly Thermal Gap Filler, 70 pc sheet",PCE,2,Y
 HD-MS0467,"Oil-Resistant Buna-N O-Ring 3 mm Wide, 11 mm ID",PCE,4,Y
 HD-MS0471,Round compression spring .22OD 21lbs/in D11450,PCE,3,Y
-HD-NT0001,"Metric Zinc-Plated Steel Nylon-Insert Locknut, Class 8, M3 Screw sz, .5MM pitch, 5.5MM W, 4MM H",PCE,19,Y
+HD-NT0001,"Metric Zinc-Plated Steel Nylon-Insert Locknut, Class 8, M3 Screw sz, .5MM pitch, 5.5MM W, 4MM H",PCE,18,Y
 HD-NT0011,"M4 Nut, Steel, Zinc Plated",PCE,2,Y
 HD-NT0044,Post assembly M5 T-nut,PCE,3,Y
 HD-NT0053,"T-Slot Slide in T-nuts for Aluminum Frame, M5",PCE,85,Y
@@ -124,9 +124,9 @@ HD-WA0007,"M5 Washer, Steel, Zinc Plated",PCE,2,Y
 HD-WA0012,"Steel Flat Washer, DIN 125 zinc-plated class 4,M2 screw sz, 5mm OD, .25mm-.35mm thick",PCE,4,Y
 HD-WA0027,"Metric 18-8 Stainless Steel Internal-Tooth Lock Washer, M3 Screw Size, 6MM OD, .4MM Min Thick",PCE,2,Y
 HD-WA0035,"Metric 18-8 Stainless Steel External Serrated Lock Washer, M3 Screw Size, 6mm OD, 0.4mm min Thick",PCE,4,Y
-HD-WA0038,"Black-Oxide 18-8 Steel Flat Washer, M3 Screw Size, 3.2mm ID, 7.0mm OD",PCE,110,Y
+HD-WA0038,"Black-Oxide 18-8 Steel Flat Washer, M3 Screw Size, 3.2mm ID, 7.0mm OD",PCE,109,Y
 HD-WA0040,"Black-Oxide 18-8 Stainless Steel Flat Washer, M5 Screw Size, 5.3mm ID, 10.0mm OD",PCE,100,Y
-PC-BD0111,Dual_Interface PCBA Rev. D,,,
+PC-BD0111,Dual_Interface PCBA Rev. D,PCE,,
 PC-BD0114,USB_Reader_Rev_C PCBA,PCE,1,
 PC-BD0113,Archim2.2b PCBA,PCE,1,
 PC-BD0108,Color_LCD_ Board CLCD2 Rev A,PCE,1,Y
