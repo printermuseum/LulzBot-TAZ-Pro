@@ -40,7 +40,7 @@ EL-MT0029,"NEMA 17 Stepper Motor, Moons' - NOT INCLUDING wire harness",PCE,2,Y
 EL-MT0040,"NEMA 17 Half Height Stepper Motor, Moons",PCE,2,Y
 EL-MT0056,"Motor, Moons 4118S-08P-07RO",PCE,2,Y
 EL-PS0031,Mean Well Switching Power Supplies 500W 24V 21A Power Supply W/PFC,PCE,1,Y
-EL-SW0022,SWITCH BASIC SPDT 3A .110QC 125V,PCE,2,Y
+EL-SW0022,SWITCH BASIC SPDT 3A .110QC 125V,PCE,3,Y
 EL-SW0023,"SWITCH ROCKER DPST 20A 250V, Illuminated Red",PCE,1,Y
 EL-WR0157,"SELF-WRAPPING BRAIDED SLEEVING - 1/4"" - BLACK - 100 FT SPOOL",mm,-,
 HD-BL0023,866-2P-06 POWERHOUSE™ BELT,PCE,2,Y
@@ -55,7 +55,7 @@ HD-BT0049,"Metric Class 12.9 Socket Head Cap Screw, Alloy Steel, M5 thread, 14MM
 HD-BT0073,"Class 10.9 Stl Button Head Socket Cap Screw M5 Size, 10 Mm Length, .8 Mm Pitch",PCE,102,Y
 HD-BT0082,"Metric 18-8 SS Flat Head Socket Cap Screw M3 Size, 16mm Length, .50mm Pitch",PCE,4,Y
 HD-BT0104,"M3 x 8 Bolt, BHCS, SST",PCE,16,Y
-HD-BT0107,"Metric Class 12.9 Socket Head Cap Screw Alloy Steel, Black, M2 Thread, 10mm Length, 0.4mm Pitch",PCE,4,Y
+HD-BT0107,"Metric Class 12.9 Socket Head Cap Screw Alloy Steel, Black, M2 Thread, 10mm Length, 0.4mm Pitch",PCE,6,Y
 HD-BT0116,"Black Alloy Steel Flat-Head Socket Cap Screw, Class 10.9, M3 Size, 10mm Length, .50mm Pitch",PCE,13,Y
 HD-BT0118,"M3 x 14 Bolt FHCS, Black-Oxide",PCE,6,Y
 HD-BT0128,"M3 x 6 Bolt, FHCS Black-Oxide",PCE,32,Y
@@ -118,7 +118,7 @@ HD-RD0066,"12mm Smooth Rod, Stainless Steel, 540mm EWMR-12-540x",PCE,2,Y
 HD-RD0070,"6mm Smooth Rod, Aluminum, 65mm",PCE,4,Y
 HD-TB0007,"Feed Tube, 0.187 ID X .250 OD NAT PTFE Tube",cm,201.9,Y
 HD-WA0007,"M5 Washer, Steel, Zinc Plated",PCE,2,Y
-HD-WA0012,"Steel Flat Washer, DIN 125 zinc-plated class 4,M2 screw sz, 5mm OD, .25mm-.35mm thick",PCE,4,Y
+HD-WA0012,"Steel Flat Washer, DIN 125 zinc-plated class 4,M2 screw sz, 5mm OD, .25mm-.35mm thick",PCE,6,Y
 HD-WA0027,"Metric 18-8 Stainless Steel Internal-Tooth Lock Washer, M3 Screw Size, 6MM OD, .4MM Min Thick",PCE,2,Y
 HD-WA0035,"Metric 18-8 Stainless Steel External Serrated Lock Washer, M3 Screw Size, 6mm OD, 0.4mm min Thick",PCE,4,Y
 HD-WA0038,"Black-Oxide 18-8 Steel Flat Washer, M3 Screw Size, 3.2mm ID, 7.0mm OD",PCE,110,Y
@@ -208,7 +208,7 @@ PP-GP0423,Idler clamp insert side,PCE,2,Y
 PP-GP0424,idler clamp bolt side,PCE,2,Y
 PP-GP0425,Y chain pivot,PCE,1,Y
 PP-GP0426,Sensor cable cover,PCE,2,
-PP-MP0066,"Metric Brass Heat-Set Insert for Plastics, Tapered, M2-.4 Internal Thread, 2.9MM Length",PCE,4,Y
+PP-MP0066,"Metric Brass Heat-Set Insert for Plastics, Tapered, M2-.4 Internal Thread, 2.9MM Length",PCE,6,Y
 PP-MP0082,"Bed Leveling Washer, 303 SST",PCE,4,Y
 PP-MP0204,Aero Mirrored Body w/ Threaded Insert,PCE,1,Y
 PP-MP0205,E3D Aero Steel Pinion Gear w/ set screw,PCE,2,Y
