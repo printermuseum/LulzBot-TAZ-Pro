@@ -1,6 +1,10 @@
-[submodule "Production_parts/Electronics/aotctl"]
-	path = Production_parts/Electronics/aotctl
+
+[submodule "production_parts/electronics/aotctl"]
+	path = production_parts/electronics/aotctl
 	url = https://code.alephobjects.com/source/aotctl.git
-[submodule "Production_parts/Electronics/usb_reader"]
-	path = Production_parts/Electronics/usb_reader
+[submodule "production_parts/electronics/usb_reader"]
+	path = production_parts/electronics/usb_reader
 	url = https://code.alephobjects.com/diffusion/GREEN/green.git
+[submodule "production_parts/electronics/Archim"]
+	path = production_parts/electronics/Archim
+	url = https://github.com/ultimachine/Archim.git
