@@ -73,7 +73,7 @@ HD-BT0146,"M3 x 12 BHCS, Black Oxide, Class 10.9 Steel",PCE,2,Y,,
 HD-BT0148,"Class 10.9 Steel Button-Head Socket Cap Screw, M3 Size, 10 mm Length, .5 mm Pitch",PCE,66,Y,,
 HD-BT0151,"M5 x 20mm SCHS, Black Oxide",PCE,3,Y,,
 HD-BT0155,"Black Alloy Steel Flat-Head Socket Cap Screw, Class 10.9, M4 Size, 6mm Length, .70mm Pitch",PCE,5,Y,,
-HD-BT0157,"Black-Oxide Class 12.9 Socket Head Cap Screw, Alloy Steel, M3 Thread, 8mm Length, 0.50mm Pitch",PCE,6,,7,T5222
+HD-BT0157,"Black-Oxide Class 12.9 Socket Head Cap Screw, Alloy Steel, M3 Thread, 8mm Length, 0.50mm Pitch",PCE,8,,9,T5222
 HD-BT0161,"M4x25 BHCS, Metric Black-Oxide Class 10.9 Alloy Steel",PCE,2,Y,,
 HD-BT0162,"Alloy Steel Cup Point Set Screw, M3 Size, 4mm Long, 0.5mm Pitch",PCE,8,Y,,
 HD-BT0171,"Black Oxide Class 10.9 Steel Button-Head Socket Cap Screw M3 Size, 20 mm Length, .5 mm Pitch, pkg 100",PCE,8,Y,7,T5222
@@ -96,7 +96,7 @@ HD-EX0090,90 degree Corner Bracket 2 Hole 20mm Slotted Inside Corner Bracket wit
 HD-EX0092,2 Hole Inside Corner Bracket For 20 Series,PCE,1,Y,,
 HD-EX0093,T-slot cover,PCE,1,Y,,T5206
 HD-MS0002-3,"Borosilicate Glass Bed 300mm x 300mm x 1/8""""",PCE,1,Y,,
-HD-MS0030,"Metric Brass Heat-Set Insert for Plastics Tapered, M3-.5 Internal Thread, 3.8mm Length",PCE,98,Y,99,T5222
+HD-MS0030,"Metric Brass Heat-Set Insert for Plastics Tapered, M3-.5 Internal Thread, 3.8mm Length",PCE,100,Y,101,T5222
 HD-MS0033,"GT2, 16 Teeth, timing pulley, AL",PCE,4,Y,,
 HD-MS0055,"Metric Press-Fit Plastic Thumb Screw Head Knurled, Black, Fits M5 Screw, 16mm A, 6.5mm B",PCE,4,Y,,
 HD-MS0058,"Wire Tie, 8"" Black, pk 1000",PCE,18,Y,,
@@ -214,6 +214,8 @@ PP-GP0423,Idler clamp insert side,PCE,2,Y,,
 PP-GP0424,idler clamp bolt side,PCE,2,Y,,
 PP-GP0425,Y chain pivot,PCE,1,Y,,
 PP-GP0426,Sensor cable cover,PCE,2,,,
+PP-GP0427,idler tube clamp left,PCE,1,,,
+PP-GP0428,idler tube clamp right,PCE,2,,,
 PP-MP0066,"Metric Brass Heat-Set Insert for Plastics, Tapered, M2-.4 Internal Thread, 2.9MM Length",PCE,6,Y,8,T5206
 PP-MP0082,"Bed Leveling Washer, 303 SST",PCE,4,Y,,
 PP-MP0204,Aero Mirrored Body w/ Threaded Insert,PCE,1,Y,,
