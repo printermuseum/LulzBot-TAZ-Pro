@@ -46,6 +46,7 @@ EL-MS0346,MOD PWR ENTRY INLET W/FUSE 6A - IEC C14 Receptacle – AC Filter 6A 25
 EL-MS0523,Heavy Duty Power Connectors RETENTION CLIP PP15/45,PCE,1,Y
 EL-MS0536,PQ12-100-6-R Micro Linear Servo w/custom cable and connector,PCE,2,
 EL-MS0531,"G8 RADIAL MULTIPOLE RING - 1/2"" 20 pole, G8-H-125-50-20",PCE,2,Y
+EL-MS0543,"USB Flash drive, 4gb, Green USB, black case, white letters",PCE,1,y
 EL-MT0029,"NEMA 17 Stepper Motor, Moons' - NOT INCLUDING wire harness",PCE,2,Y
 EL-MT0040,"NEMA 17 Half Height Stepper Motor, Moons",PCE,2,Y
 EL-MT0056,"Motor, Moons 4118S-08P-07RO",PCE,2,Y
@@ -150,7 +151,7 @@ PP-FP0154,Titan Extruder Hobb (Hardened Stainless Steel),PCE,2,Y
 PP-FP0156,Z_Upper_ top plate,PCE,2,Y
 PP-FP0157,LCD Ground Spacer,PCE,1,Y
 PP-FP0158,E3d Standard Aero 2.85mm filament guide,PCE,1,Y
-PP-GP0223,Bed Mount Chassis v3.3,PCE,4,Y
+PP-GP0432,Bed Mount Chassis,PCE,4,Y
 PP-GP0238,Flexy Bed Foot v0.1,PCE,4,Y
 PP-GP0357,Z upper right,PCE,1,Y
 PP-GP0358,Z upper left,PCE,1,Y
