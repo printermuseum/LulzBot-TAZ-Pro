@@ -98,7 +98,7 @@ HD-EX0090,90 degree Corner Bracket 2 Hole 20mm Slotted Inside Corner Bracket wit
 HD-EX0092,2 Hole Inside Corner Bracket For 20 Series,PCE,1,Y
 HD-EX0093,T-Slot Dust Cover,mm,285,Y
 HD-MS0002-3,"Borosilicate Glass Bed 300mm x 300mm x 1/8""""",PCE,1,Y
-HD-MS0030,"Metric Brass Heat-Set Insert for Plastics Tapered, M3-.5 Internal Thread, 3.8mm Length",PCE,101,Y
+HD-MS0030,"Metric Brass Heat-Set Insert for Plastics Tapered, M3-.5 Internal Thread, 3.8mm Length",PCE,103,Y
 HD-MS0033,"GT2, 16 Teeth, timing pulley, AL",PCE,4,Y
 HD-MS0055,"Metric Press-Fit Plastic Thumb Screw Head Knurled, Black, Fits M5 Screw, 16mm A, 6.5mm B",PCE,4,Y
 HD-MS0058,"Wire Tie, 8"" Black, pk 1000",PCE,18,Y
@@ -167,7 +167,6 @@ PP-GP0367,Y chain pivot mount,PCE,1,Y
 PP-GP0368,Y bump stop,PCE,4,Y
 PP-GP0369,Y belt mount,PCE,1,Y
 PP-GP0370,Y belt clamp,PCE,1,Y
-PP-GP0371,Bed chain mounting bracket,PCE,1,Y
 PP-GP0372,X motor chain mount,PCE,1,Y
 PP-GP0373,X motor,PCE,1,Y
 PP-GP0374,X idler,PCE,1,Y
@@ -212,8 +211,8 @@ PP-GP0419,Blower shroud,PCE,1,Y
 PP-GP0420,Actuator cover,PCE,1,Y
 PP-GP0429,cable channel,PCE,2,Y
 PP-GP0422,Actuator mount,PCE,1,Y
-PP-GP0423,Idler clamp insert side,PCE,2,Y
-PP-GP0424,idler clamp bolt side,PCE,2,Y
+PP-GP0427,idler tube clamp left,PCE,1,Y
+PP-GP0428,idler tube clamp right,PCE,2,Y
 PP-GP0425,Y chain pivot,PCE,1,Y
 PP-GP0426,Sensor cable cover,PCE,2,
 PP-GP0427,idler tube clamp left,PCE,1,
