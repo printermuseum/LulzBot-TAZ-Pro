@@ -61,6 +61,7 @@ HD-BT0043,"Metric Class 12.9 Socket Head Cap Screw, Alloy Steel, M3 Thread, 35MM
 HD-BT0012,M3 Set Screw (Grub Screw),PCE,8,Y
 HD-BT0041,"Metric Class 12.9 Socket Head Cap Screw Alloy Steel, M3 Thread, 25mm Length, 0.50mm Pitch",PCE,6,Y
 HD-BT0042,"Metric Class 12.9 Socket Head Cap Screw, Alloy Steel, M3 Thread, 30MM Length, 0.50MM Pitch",PCE,2,Y
+HD-BT0048,"Metric Class 12.9 Socket Head Cap Screw Alloy Steel, M5 Thread, 10mm Length, 0.80mm Pitch",PCE,1,
 HD-BT0049,"Metric Class 12.9 Socket Head Cap Screw, Alloy Steel, M5 thread, 14MM length, 0.80MM pitch",PCE,2,Y
 HD-BT0073,"Class 10.9 Stl Button Head Socket Cap Screw M5 Size, 10 Mm Length, .8 Mm Pitch",PCE,106,Y
 HD-BT0082,"Metric 18-8 SS Flat Head Socket Cap Screw M3 Size, 16mm Length, .50mm Pitch",PCE,4,Y
@@ -75,7 +76,7 @@ HD-BT0146,"M3 x 12 BHCS, Black Oxide, Class 10.9 Steel",PCE,2,Y
 HD-BT0148,"Class 10.9 Steel Button-Head Socket Cap Screw, M3 Size, 10 mm Length, .5 mm Pitch",PCE,66,Y
 HD-BT0151,"M5 x 20mm SCHS, Black Oxide",PCE,3,Y
 HD-BT0155,"Black Alloy Steel Flat-Head Socket Cap Screw, Class 10.9, M4 Size, 6mm Length, .70mm Pitch",PCE,5,Y
-HD-BT0157,"Black-Oxide Class 12.9 Socket Head Cap Screw, Alloy Steel, M3 Thread, 8mm Length, 0.50mm Pitch",PCE,8,
+HD-BT0157,"Black-Oxide Class 12.9 Socket Head Cap Screw, Alloy Steel, M3 Thread, 8mm Length, 0.50mm Pitch",PCE,7,
 HD-BT0161,"M4x25 BHCS, Metric Black-Oxide Class 10.9 Alloy Steel",PCE,2,Y
 HD-BT0162,"Alloy Steel Cup Point Set Screw, M3 Size, 4mm Long, 0.5mm Pitch",PCE,8,Y
 HD-BT0171,"Black Oxide Class 10.9 Steel Button-Head Socket Cap Screw M3 Size, 20 mm Length, .5 mm Pitch, pkg 100",PCE,8,Y
@@ -98,7 +99,7 @@ HD-EX0090,90 degree Corner Bracket 2 Hole 20mm Slotted Inside Corner Bracket wit
 HD-EX0092,2 Hole Inside Corner Bracket For 20 Series,PCE,1,Y
 HD-EX0093,T-Slot Dust Cover,mm,285,Y
 HD-MS0002-3,"Borosilicate Glass Bed 300mm x 300mm x 1/8""""",PCE,1,Y
-HD-MS0030,"Metric Brass Heat-Set Insert for Plastics Tapered, M3-.5 Internal Thread, 3.8mm Length",PCE,100,Y
+HD-MS0030,"Metric Brass Heat-Set Insert for Plastics Tapered, M3-.5 Internal Thread, 3.8mm Length",PCE,103,Y
 HD-MS0033,"GT2, 16 Teeth, timing pulley, AL",PCE,4,Y
 HD-MS0055,"Metric Press-Fit Plastic Thumb Screw Head Knurled, Black, Fits M5 Screw, 16mm A, 6.5mm B",PCE,4,Y
 HD-MS0058,"Wire Tie, 8"" Black, pk 1000",PCE,18,Y
@@ -116,7 +117,7 @@ HD-MS0446,MR95-2RS Radial Ball Bearing Double Sealed Bore Dia. 5mm OD 9mm Width 
 HD-MS0463,"Insul-Fab Fujipoly Thermal Gap Filler, 70 pc sheet",PCE,2,Y
 HD-MS0467,"Oil-Resistant Buna-N O-Ring 3 mm Wide, 11 mm ID",PCE,4,Y
 HD-MS0471,Round compression spring .22OD 21lbs/in D11450,PCE,3,Y
-HD-NT0001,"Metric Zinc-Plated Steel Nylon-Insert Locknut, Class 8, M3 Screw sz, .5MM pitch, 5.5MM W, 4MM H",PCE,16,Y
+HD-NT0001,"Metric Zinc-Plated Steel Nylon-Insert Locknut, Class 8, M3 Screw sz, .5MM pitch, 5.5MM W, 4MM H",PCE,18,Y
 HD-NT0011,"M4 Nut, Steel, Zinc Plated",PCE,2,Y
 HD-NT0044,Post assembly M5 T-nut,PCE,3,Y
 HD-NT0053,"T-Slot Slide in T-nuts for Aluminum Frame, M5",PCE,81,Y
@@ -130,7 +131,7 @@ HD-WA0007,"M5 Washer, Steel, Zinc Plated",PCE,2,Y
 HD-WA0012,"Steel Flat Washer, DIN 125 zinc-plated class 4,M2 screw sz, 5mm OD, .25mm-.35mm thick",PCE,6,Y
 HD-WA0027,"Metric 18-8 Stainless Steel Internal-Tooth Lock Washer, M3 Screw Size, 6MM OD, .4MM Min Thick",PCE,2,Y
 HD-WA0035,"Metric 18-8 Stainless Steel External Serrated Lock Washer, M3 Screw Size, 6mm OD, 0.4mm min Thick",PCE,4,Y
-HD-WA0038,"Black-Oxide 18-8 Steel Flat Washer, M3 Screw Size, 3.2mm ID, 7.0mm OD",PCE,106,Y
+HD-WA0038,"Black-Oxide 18-8 Steel Flat Washer, M3 Screw Size, 3.2mm ID, 7.0mm OD",PCE,105,Y
 HD-WA0040,"Black-Oxide 18-8 Stainless Steel Flat Washer, M5 Screw Size, 5.3mm ID, 10.0mm OD",PCE,106,Y
 PC-BD0111,Dual_Interface PCBA Rev. D,PCE,1,
 PC-BD0114,USB_Reader_Rev_C PCBA,PCE,1,
@@ -167,7 +168,6 @@ PP-GP0367,Y chain pivot mount,PCE,1,Y
 PP-GP0368,Y bump stop,PCE,4,Y
 PP-GP0369,Y belt mount,PCE,1,Y
 PP-GP0370,Y belt clamp,PCE,1,Y
-PP-GP0371,Bed chain mounting bracket,PCE,1,Y
 PP-GP0372,X motor chain mount,PCE,1,Y
 PP-GP0373,X motor,PCE,1,Y
 PP-GP0374,X idler,PCE,1,Y
@@ -212,8 +212,8 @@ PP-GP0419,Blower shroud,PCE,1,Y
 PP-GP0420,Actuator cover,PCE,1,Y
 PP-GP0429,cable channel,PCE,2,Y
 PP-GP0422,Actuator mount,PCE,1,Y
-PP-GP0423,Idler clamp insert side,PCE,2,Y
-PP-GP0424,idler clamp bolt side,PCE,2,Y
+PP-GP0427,idler tube clamp left,PCE,1,Y
+PP-GP0428,idler tube clamp right,PCE,2,Y
 PP-GP0425,Y chain pivot,PCE,1,Y
 PP-GP0426,Sensor cable cover,PCE,2,
 PP-GP0427,idler tube clamp left,PCE,1,
