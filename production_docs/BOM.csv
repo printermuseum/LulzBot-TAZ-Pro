@@ -61,6 +61,7 @@ HD-BT0043,"Metric Class 12.9 Socket Head Cap Screw, Alloy Steel, M3 Thread, 35MM
 HD-BT0012,M3 Set Screw (Grub Screw),PCE,8,Y
 HD-BT0041,"Metric Class 12.9 Socket Head Cap Screw Alloy Steel, M3 Thread, 25mm Length, 0.50mm Pitch",PCE,6,Y
 HD-BT0042,"Metric Class 12.9 Socket Head Cap Screw, Alloy Steel, M3 Thread, 30MM Length, 0.50MM Pitch",PCE,2,Y
+HD-BT0048,"Metric Class 12.9 Socket Head Cap Screw Alloy Steel, M5 Thread, 10mm Length, 0.80mm Pitch",PCE,1,
 HD-BT0049,"Metric Class 12.9 Socket Head Cap Screw, Alloy Steel, M5 thread, 14MM length, 0.80MM pitch",PCE,2,Y
 HD-BT0073,"Class 10.9 Stl Button Head Socket Cap Screw M5 Size, 10 Mm Length, .8 Mm Pitch",PCE,106,Y
 HD-BT0082,"Metric 18-8 SS Flat Head Socket Cap Screw M3 Size, 16mm Length, .50mm Pitch",PCE,4,Y
@@ -98,7 +99,7 @@ HD-EX0090,90 degree Corner Bracket 2 Hole 20mm Slotted Inside Corner Bracket wit
 HD-EX0092,2 Hole Inside Corner Bracket For 20 Series,PCE,1,Y
 HD-EX0093,T-Slot Dust Cover,mm,285,Y
 HD-MS0002-3,"Borosilicate Glass Bed 300mm x 300mm x 1/8""""",PCE,1,Y
-HD-MS0030,"Metric Brass Heat-Set Insert for Plastics Tapered, M3-.5 Internal Thread, 3.8mm Length",PCE,101,Y
+HD-MS0030,"Metric Brass Heat-Set Insert for Plastics Tapered, M3-.5 Internal Thread, 3.8mm Length",PCE,103,Y
 HD-MS0033,"GT2, 16 Teeth, timing pulley, AL",PCE,4,Y
 HD-MS0055,"Metric Press-Fit Plastic Thumb Screw Head Knurled, Black, Fits M5 Screw, 16mm A, 6.5mm B",PCE,4,Y
 HD-MS0058,"Wire Tie, 8"" Black, pk 1000",PCE,18,Y
@@ -167,7 +168,6 @@ PP-GP0367,Y chain pivot mount,PCE,1,Y
 PP-GP0368,Y bump stop,PCE,4,Y
 PP-GP0369,Y belt mount,PCE,1,Y
 PP-GP0370,Y belt clamp,PCE,1,Y
-PP-GP0371,Bed chain mounting bracket,PCE,1,Y
 PP-GP0372,X motor chain mount,PCE,1,Y
 PP-GP0373,X motor,PCE,1,Y
 PP-GP0374,X idler,PCE,1,Y
@@ -212,8 +212,8 @@ PP-GP0419,Blower shroud,PCE,1,Y
 PP-GP0420,Actuator cover,PCE,1,Y
 PP-GP0429,cable channel,PCE,2,Y
 PP-GP0422,Actuator mount,PCE,1,Y
-PP-GP0423,Idler clamp insert side,PCE,2,Y
-PP-GP0424,idler clamp bolt side,PCE,2,Y
+PP-GP0427,idler tube clamp left,PCE,1,Y
+PP-GP0428,idler tube clamp right,PCE,2,Y
 PP-GP0425,Y chain pivot,PCE,1,Y
 PP-GP0426,Sensor cable cover,PCE,2,
 PP-GP0427,idler tube clamp left,PCE,1,
