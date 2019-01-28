@@ -4,7 +4,7 @@
 	url = https://code.alephobjects.com/source/aotctl.git
 [submodule "production_parts/electronics/usb_reader"]
 	path = production_parts/electronics/usb_reader
-	url = https://code.alephobjects.com/source/aotctl.git
+	url = https://code.alephobjects.com/diffusion/GREEN/green.git
 [submodule "production_parts/electronics/Archim"]
 	path = production_parts/electronics/Archim
 	url = https://github.com/ultimachine/Archim.git
