@@ -5,57 +5,57 @@ M107                                      ; disable fans
 G90                                       ; absolute positioning
 M420 S0                                   ; disable previous leveling matrix
 G28					  ; auto home
-G1 Z0 X285 Y-36 F9999			  ; move to bottom right corner 
+G1 Z2 X285 Y-36 F9999			  ; move to bottom right corner 
 G1 X-26 Y291 Z290 F9999			  ; move back up to top left 
-G1 Z0 X285 Y-36 F9999			  ; move to bottom right corner 
+G1 Z2 X285 Y-36 F9999			  ; move to bottom right corner 
 G1 X-26 Y291 Z290 F9999			  ; move back up to top left 
-G1 Z0 X285 Y-36 F9999			  ; move to bottom right corner 
+G1 Z2 X285 Y-36 F9999			  ; move to bottom right corner 
 G1 X-26 Y291 Z290 F9999			  ; move back up to top left 
-G1 Z0 X285 Y-36 F9999			  ; move to bottom right corner 
+G1 Z2 X285 Y-36 F9999			  ; move to bottom right corner 
 G1 X-26 Y291 Z290 F9999			  ; move back up to top left 
-G1 Z0 X285 Y-36 F9999			  ; move to bottom right corner 
+G1 Z2 X285 Y-36 F9999			  ; move to bottom right corner 
 G1 X-26 Y291 Z290 F9999			  ; move back up to top left 
-G1 Z0 X285 Y-36 F9999			  ; move to bottom right corner 
+G1 Z2 X285 Y-36 F9999			  ; move to bottom right corner 
 G1 X-26 Y291 Z290 F9999			  ; move back up to top left 
-G1 Z0 X285 Y-36 F9999			  ; move to bottom right corner 
+G1 Z2 X285 Y-36 F9999			  ; move to bottom right corner 
 G1 X-26 Y291 Z290 F9999			  ; move back up to top left 
-G1 Z0 X285 Y-36 F9999			  ; move to bottom right corner 
+G1 Z2 X285 Y-36 F9999			  ; move to bottom right corner 
 G1 X-26 Y291 Z290 F9999			  ; move back up to top left 
-G1 Z0 X285 Y-36 F9999			  ; move to bottom right corner 
+G1 Z2 X285 Y-36 F9999			  ; move to bottom right corner 
 G1 X-26 Y291 Z290 F9999			  ; move back up to top left 
-G1 Z0 X285 Y-36 F9999			  ; move to bottom right corner 
+G1 Z2 X285 Y-36 F9999			  ; move to bottom right corner 
 G1 X-26 Y291 Z290 F9999			  ; move back up to top left 
-G1 Z0 X285 Y-36 F9999			  ; move to bottom right corner 
+G1 Z2 X285 Y-36 F9999			  ; move to bottom right corner 
 G1 X-26 Y291 Z290 F9999			  ; move back up to top left 
-G1 Z0 X285 Y-36 F9999			  ; move to bottom right corner 
+G1 Z2 X285 Y-36 F9999			  ; move to bottom right corner 
 G1 X-26 Y291 Z290 F9999			  ; move back up to top left 
-G1 Z0 X285 Y-36 F9999			  ; move to bottom right corner 
+G1 Z2 X285 Y-36 F9999			  ; move to bottom right corner 
 G1 X-26 Y291 Z290 F9999			  ; move back up to top left 
-G1 Z0 X285 Y-36 F9999			  ; move to bottom right corner 
+G1 Z2 X285 Y-36 F9999			  ; move to bottom right corner 
 G1 X-26 Y291 Z290 F9999			  ; move back up to top left 
-G1 Z0 X285 Y-36 F9999			  ; move to bottom right corner 
+G1 Z2 X285 Y-36 F9999			  ; move to bottom right corner 
 G1 X-26 Y291 Z290 F9999			  ; move back up to top left 
-G1 Z0 X285 Y-36 F9999			  ; move to bottom right corner 
+G1 Z2 X285 Y-36 F9999			  ; move to bottom right corner 
 G1 X-26 Y291 Z290 F9999			  ; move back up to top left 
-G1 Z0 X285 Y-36 F9999			  ; move to bottom right corner 
+G1 Z2 X285 Y-36 F9999			  ; move to bottom right corner 
 G1 X-26 Y291 Z290 F9999			  ; move back up to top left 
-G1 Z0 X285 Y-36 F9999			  ; move to bottom right corner 
+G1 Z2 X285 Y-36 F9999			  ; move to bottom right corner 
 G1 X-26 Y291 Z290 F9999			  ; move back up to top left 
-G1 Z0 X285 Y-36 F9999			  ; move to bottom right corner 
+G1 Z2 X285 Y-36 F9999			  ; move to bottom right corner 
 G1 X-26 Y291 Z290 F9999			  ; move back up to top left 
-G1 Z0 X285 Y-36 F9999			  ; move to bottom right corner 
+G1 Z2 X285 Y-36 F9999			  ; move to bottom right corner 
 G1 X-26 Y291 Z290 F9999			  ; move back up to top left 
-G1 Z0 X285 Y-36 F9999			  ; move to bottom right corner 
+G1 Z2 X285 Y-36 F9999			  ; move to bottom right corner 
 G1 X-26 Y291 Z290 F9999			  ; move back up to top left 
-G1 Z0 X285 Y-36 F9999			  ; move to bottom right corner 
+G1 Z2 X285 Y-36 F9999			  ; move to bottom right corner 
 G1 X-26 Y291 Z290 F9999			  ; move back up to top left 
-G1 Z0 X285 Y-36 F9999			  ; move to bottom right corner 
+G1 Z2 X285 Y-36 F9999			  ; move to bottom right corner 
 G1 X-26 Y291 Z290 F9999			  ; move back up to top left 
-G1 Z0 X285 Y-36 F9999			  ; move to bottom right corner 
+G1 Z2 X285 Y-36 F9999			  ; move to bottom right corner 
 G1 X-26 Y291 Z290 F9999			  ; move back up to top left 
-G1 Z0 X285 Y-36 F9999			  ; move to bottom right corner 
+G1 Z2 X285 Y-36 F9999			  ; move to bottom right corner 
 G1 X-26 Y291 Z290 F9999			  ; move back up to top left 
-G1 Z0 X285 Y-36 F9999			  ; move to bottom right corner 
+G1 Z2 X285 Y-36 F9999			  ; move to bottom right corner 
 M106 S255				  ; fans a hundy P buddy
 T1					  ; switch to other nozzle
 G1 Z5 F9999				  ; move up in Z a bit
