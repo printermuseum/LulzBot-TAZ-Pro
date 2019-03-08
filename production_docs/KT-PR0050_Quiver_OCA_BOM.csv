@@ -408,8 +408,7 @@ BoM Name,Level,Product Reference,Product Name,Quantity,Unit of Measure,BoM Refer
 ,> > > > > ,PP-GP0361,[PP-GP0361] Z chain bracket,1,PCE,,,,,,,,
 ,> > > > > > ,RM-AB0105,"[RM-AB0105] Chroma Strand ABS Filament, Black 2.85mm, 5 lb reel ",0.0131,"Reel, 5lb",,,,"Chroma Strand Labs, LLC",,"Reel, 5lb",0.02 USD/g,0.59 USD
 ,> > > > ,PP-IS0098,[PP-IS0098] Bed Mount Chassis with Insert,4,PCE,,,,,,,,
-,> > > > > ,PP-GP0223,[PP-GP0223] Bed Mount Chassis v3.3,1,PCE,,,,,,,,
-,> > > > > > ,RM-AB0105,"[RM-AB0105] Chroma Strand ABS Filament, Black 2.85mm, 5 lb reel ",0.0031,"Reel, 5lb",,,,"Chroma Strand Labs, LLC",,"Reel, 5lb",0.02 USD/g,0.14 USD
+,> > > > > ,PP-GP0432,[PP-GP0432] Bed Mount Chassis ,1,PCE,,,,,,,,
 ,> > > > > ,HD-MS0158,"[HD-MS0158] Metric Brass Heat-Set Insert For Plastics Tapered, M5-.8 Internal Thread, 6.7mm Length",1,PCE,,,,Aero-Space Fasteners and Hardware (formerly Colorado Electronic Hardware),PEM IUBB-M5-1 ,PCE,0.07 USD/PCE,0.07 USD
 ,> > > > ,HD-BT0049,"[HD-BT0049] Metric Class 12.9 Socket Head Cap Screw, Alloy Steel, M5 thread, 14MM length, 0.80MM pitch",2,PCE,,,1139539,Fastenal,1139539,PCE,0.02 USD/PCE,0.05 USD
 ,> > > > ,HD-BT0073,"[HD-BT0073] Class 10.9 Stl Button Head Socket Cap Screw M5 Size, 10 Mm Length, .8 Mm Pitch ",84,PCE,,,,Hardware Speciality,ISO7380-10.9-5-10,PCE,0.03 USD/PCE,2.69 USD
@@ -722,4 +721,4 @@ BoM Name,Level,Product Reference,Product Name,Quantity,Unit of Measure,BoM Refer
 ,> ,DC-LB0178,"[DC-LB0178] Quiver NA Serial Number Sticker, Tamper Evident",1,PCE,,,,MyAssetTag.com,,"pkg, 100",0.00 USD/PCE,0.00 USD
 ,> ,EL-MS0523,[EL-MS0523] Power Connector Heavy Duty Retention Clip PP15/45,1,PCE,,Anderson Power Products,110G68,Sager Electronics,110G68,PCE,0.44 USD/PCE,0.44 USD
 ,> ,HD-BT0157,"[HD-BT0157] Black-Oxide Class 12.9 Socket Head Cap Screw, Alloy Steel, M3 Thread, 8mm Length, 0.50mm Pitch",2,PCE,,,,Hardware Speciality,DIN912-12.9-3-8,"pkg, 100",0.00 USD/PCE,0.00 USD
-,,,,,,,,,,,,Total BoM Price:,"1,435.43 USD"
+,,,,,,,,,,,,Total BoM Price:,"1,435.30 USD"
