@@ -21,6 +21,10 @@ BoM Name,Level,Product Reference,Product Name,Quantity,Unit of Measure,BoM Refer
 ,> > > > > > ,PP-MP0066,"[PP-MP0066] Metric Brass Heat-Set Insert for Plastics, Tapered, M2-.4 Internal Thread, 2.9MM Length",2,PCE,,,,Aero-Space Fasteners and Hardware (formerly Colorado Electronic Hardware),PEM ZZIUB-48213,PCE,0.05 USD/PCE,0.10 USD
 ,> > > > > > ,PP-GP0383,[PP-GP0383] USB Mount,1,PCE,,,,,,,,
 ,> > > > > > > ,RM-AB0105,"[RM-AB0105] Chroma Strand ABS Filament, Black 2.85mm, 5 lb reel ",0.0098,"Reel, 5lb",,,,"Chroma Strand Labs, LLC",,"Reel, 5lb",0.02 USD/g,0.44 USD
+,> > > > > ,EL-HR0164,"[EL-HR0164] USB Ground Harness, Assembled",1,PCE,,,,CCX Corp.,,PCE,2.06 USD/PCE,2.06 USD
+,,,,,,,,,CCX,,PCE,2.06 USD/PCE,2.06 USD
+,> > > > > > ,EL-WR0124,[EL-WR0124] 16AWG Stranded – Green w/ yellow stripe,75,mm,,,,Allcable,HU15691626GN,"ft, 1000",0.00 USD/mm,0.02 USD
+,> > > > > > ,EL-MS0246,[EL-MS0246] Conn Ring 16-22 AWG #4 Red PIDG - Reel 5000,2,PCE,,TE Connectivity,2-323758-1,TTI Global Distribution,2-323758-1,PCE,0.41 USD/PCE,0.83 USD
 ,> > > > > ,EL-SW0022,[EL-SW0022] SWITCH BASIC SPDT 3A .110QC 125V,1,PCE,,Omron,SS-3GPT,TTI Global Distribution,SS-3GPT,PCE,0.42 USD/PCE,0.42 USD
 ,> > > > > ,HD-BT0104,"[HD-BT0104] M3 x 8 Bolt, BHCS, SST ",4,PCE,,,MB2510008A20000,Hardware Speciality,ISO7380-A2-3-8,PCE,0.02 USD/PCE,0.08 USD
 ,> > > > > ,HD-BT0107,"[HD-BT0107] Metric Class 12.9 Socket Head Cap Screw Alloy Steel, Black, M2 Thread, 10mm Length, 0.4mm Pitch",2,PCE,,,0134599,Fastenal,0134599,PCE,0.02 USD/PCE,0.04 USD
@@ -213,6 +217,9 @@ BoM Name,Level,Product Reference,Product Name,Quantity,Unit of Measure,BoM Refer
 ,> > > > > ,HD-BT0151,"[HD-BT0151] M5 x 20mm SCHS, Black Oxide",1,PCE,,,,Hardware Speciality,DIN912-12.9-5-20BL,"pkg, 100",0.00 USD/PCE,0.00 USD
 ,> > > > > ,HD-MS0411,[HD-MS0411] 625-2RS Premium Two Side Rubber Sealed Bearing ABEC3,2,PCE,,,,JSB Great Bearings,625-2RS V2+,PCE,0.70 USD/PCE,1.40 USD
 ,> > > > > ,PP-MP0225,[PP-MP0225] YZ Idler,1,PCE,,,,"Precision Metal Manufacturing, LLC",PP-MP0225,PCE,16.73 USD/PCE,16.73 USD
+,> > > > ,AS-PR0153,"[AS-PR0153] Treated Wiper Pad, 25 x 90mm, Standard Mount",2,PCE,,,,,,,,
+,> > > > > ,AS-PR0152,"[AS-PR0152] Treated Wiper Pad, 9"" x 6"" Pad",1,PCE,,,,,,,,
+,> > > > > > ,HD-MS0531,"[HD-MS0531] Scotch-Brite, Light Cleansing Pad, 7445B - 9 x 6"", White, 20 Pack",0.05,PCE,,,,WEBstaurant Store,39998,PCE,68.90 USD/PCE,3.45 USD
 ,> > > > ,PP-IS0088,[PP-IS0088] Y-Belt Clamp with Inserts,1,PCE,,,,,,,,
 ,> > > > > ,HD-MS0030,"[HD-MS0030] Metric Brass Heat-Set Insert for Plastics Tapered, M3-.5 Internal Thread, 3.8mm Length",2,PCE,,,,Aero-Space Fasteners and Hardware (formerly Colorado Electronic Hardware), PEM IUBB-M3-1,PCE,0.04 USD/PCE,0.07 USD
 ,> > > > > ,PP-GP0370,[PP-GP0370] Y Belt Clamp,1,PCE,,,,,,,,
@@ -689,9 +696,7 @@ BoM Name,Level,Product Reference,Product Name,Quantity,Unit of Measure,BoM Refer
 ,> ,DC-LB0183,[DC-LB0183] TAZ-Pro Certification Sticker,1,PCE,,,,,,,,
 ,> ,DC-LB0063,[DC-LB0063] Modification Warning Insert Modification 2.75 x 8.5 on 100 lb. Astrobright Lift Off Lemon Very Bright,1,PCE,,,,Coren Printing Inc.,,PCE,0.09 USD/PCE,0.09 USD
 ,> ,DC-LB0118,[DC-LB0118] Save your TAZ Packaging Sticker,1,PCE,,,,MaverickLabel,,PCE,0.06 USD/PCE,0.06 USD
-,> ,DC-LB0180,"[DC-LB0180] Quiver EU Serial Number Sticker, Tamper Evident",1,PCE,,,,MyAssetTag.com,,"pkg, 100",0.01 USD/PCE,0.01 USD
-,> ,EL-CA0031,[EL-CA0031] 6ft 18AWG England Power Cord Cable - H05VV-F NEMA C13 - Black ,1,PCE,,,,Linvox,21071H518.2,PCE,2.14 USD/PCE,2.14 USD
-,> ,EL-CA0032,[EL-CA0032] 6ft 18AWG European Power Cord Cable - H05VV-F NEMA C13 - Black,1,PCE,,,,Linvox,2171H576,PCE,1.30 USD/PCE,1.30 USD
+,> ,EL-MS0543,"[EL-MS0543] USB Flash drive, 4gb, Green USB, black case, white letters",1,PCE,,,,"Specialty Incentives, Inc",1696-04,PCE,3.83 USD/PCE,3.83 USD
 ,> ,AS-PK0029,[AS-PK0029] Universal Tool Kit,1,PCE,,,,,,,,
 ,> > ,AS-PK0010,[AS-PK0010] 90 mm wiper pad set,1,"PCE, 90mm, 5 pack",,,,,,,,
 ,> > > ,AS-PR0023,[AS-PR0023] 90mm Cut wiper pad,5,"PCE, 90mm",,,,,,,,
@@ -713,6 +718,7 @@ BoM Name,Level,Product Reference,Product Name,Quantity,Unit of Measure,BoM Refer
 ,> > ,TL-HD0050,"[TL-HD0050] 6"" Long Nose Pliers",1,PCE,,,,Electronics Distributors Corp.,,PCE,2.60 USD/PCE,2.60 USD
 ,> > ,TL-HD0468,[TL-HD0468] 7 pc Long Arm Ball Hex Key Wrench Set (Metric) - Red,1,PCE,,Bondhus,03-HD468,Electronics Distributors Corp.,03-HD0468,PCE,5.49 USD/PCE,5.49 USD
 ,> > ,TL-MS0572,[TL-MS0572] Tool bag / Travel Organizer Case,1,PCE,,"Specialty Incentives, Inc",0011-68,"Specialty Incentives, Inc",0011-68,PCE,10.15 USD/PCE,10.15 USD
+,> ,DC-LB0178,"[DC-LB0178] Taz Pro NA Serial Number Sticker, Tamper Evident",1,PCE,,,,MyAssetTag.com,,"pkg, 100",0.00 USD/PCE,0.00 USD
 ,> ,EL-MS0523,[EL-MS0523] Power Connector Heavy Duty Retention Clip PP15/45,1,PCE,,Anderson Power Products,110G68,Sager Electronics,110G68,PCE,0.44 USD/PCE,0.44 USD
 ,> ,HD-BT0157,"[HD-BT0157] Black-Oxide Class 12.9 Socket Head Cap Screw, Alloy Steel, M3 Thread, 8mm Length, 0.50mm Pitch",2,PCE,,,,Hardware Speciality,DIN912-12.9-3-8,"pkg, 100",0.00 USD/PCE,0.00 USD
-,,,,,,,,,,,,Total BoM Price:,"1,498.21 USD"
+,,,,,,,,,,,,Total BoM Price:,"1,502.89 USD"
