@@ -8,3 +8,6 @@
 [submodule "production_parts/electronics/Archim"]
 	path = production_parts/electronics/Archim
 	url = https://github.com/ultimachine/Archim.git
+[submodule "software/firmware/marlin"]
+	path = software/firmware/marlin
+	url = https://code.alephobjects.com/diffusion/MARLIN/marlin.git
