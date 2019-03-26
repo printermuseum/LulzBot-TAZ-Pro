@@ -8,3 +8,16 @@
 [submodule "production_parts/electronics/Archim"]
 	path = production_parts/electronics/Archim
 	url = https://github.com/ultimachine/Archim.git
+[submodule "software/marlin"]
+	path = software/marlin
+	url = https://code.alephobjects.com/diffusion/MARLIN/marlin.git
+	branch = devel
+[submodule "software/cura-lulzbot"]
+	path = software/cura-lulzbot
+	url = https://code.alephobjects.com/source/cura-lulzbot.git
+[submodule "production_parts/electronics/illinois"]
+	path = production_parts/electronics/illinois
+	url = https://code.alephobjects.com/source/illinois.git
+[submodule "production_parts/electronics/kettle"]
+	path = production_parts/electronics/kettle
+	url = https://code.alephobjects.com/source/kettle.git
