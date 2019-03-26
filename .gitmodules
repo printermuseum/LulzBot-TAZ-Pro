@@ -11,3 +11,6 @@
 [submodule "software/firmware/marlin"]
 	path = software/firmware/marlin
 	url = https://code.alephobjects.com/diffusion/MARLIN/marlin.git
+[submodule "production_parts/electronics/extruder_interface_board"]
+	path = production_parts/electronics/extruder_interface_board
+	url = https://code.alephobjects.com/source/illinois.git
