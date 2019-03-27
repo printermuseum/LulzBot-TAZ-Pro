@@ -1,6 +1,6 @@
 ,,,,,,,,,,,,,
 BoM Name,Level,Product Reference,Product Name,Quantity,Unit of Measure,BoM Reference,Manufacturer,Manufacturer Ref.,Distributor,Distributor Ref.,Distr. UOM,Price per Unit,Price per BoM Qty
-"LulzBot TAZ 3D Printer, PRO Boxed for Retail, EU",,KT-PR0050EU,"LulzBot TAZ 3D Printer, PRO Boxed for Retail, EU",1,PCE,,,,,,,,
+"LulzBot TAZ 3D Printer, PRO Boxed for Retail, NA",,KT-PR0050NA,"LulzBot TAZ 3D Printer, PRO Boxed for Retail, NA",1,PCE,,,,,,,,
 ,> ,AS-PR0148,"[AS-PR0148] Quiver, Calibrated",1,PCE,,,,,,,,
 ,> > ,AS-PR0147,"[AS-PR0147] Quiver, Final Assembly",1,PCE,,,,,,,,
 ,> > > ,AS-PR0120,[AS-PR0120] Control Box Assembly,1,PCE,,,,,,,,
@@ -13,7 +13,7 @@ BoM Name,Level,Product Reference,Product Name,Quantity,Unit of Measure,BoM Refer
 ,> > > > > > > ,RM-AB0105,"[RM-AB0105] Chroma Strand ABS Filament, Black 2.85mm, 5 lb reel ",0.0181,"Reel, 5lb",,,,"Chroma Strand Labs, LLC",,"Reel, 5lb",0.02 USD/g,0.81 USD
 ,> > > > > ,EL-MS0496,"[EL-MS0496]  5"" 800 x480 TFT LCD Display&Touch Panel, Standard 40 pin ",1,PCE,,,FT810CB-HY50HD,Hotmcu.com,HY5-LCD-HD,PCE,12.50 USD/PCE,12.50 USD
 ,> > > > > ,HD-BT0234,"[HD-BT0234] 316 Stainless Steel, Button Head - M3 x 0.5mm Thread, 10mm Long",4,PCE,,,,Hardware Speciality,ISO7380A4-3-10,PCE,0.04 USD/PCE,0.17 USD
-,> > > > > ,PC-BD0108,[PC-BD0108] Color_LCD_ Board CLCD2 Rev A (use PC-BD0117),1,PCE,,,,Ultimachine,AO_CLCD2_RevA,PCE,25.88 USD/PCE,25.88 USD
+,> > > > > ,PC-BD0108,[PC-BD0108] Color_LCD_ Board CLCD2 Rev A (use PC-BD0117),1,PCE,,,,Ultimachine,AO_CLCD2_RevA,PCE,30.17 USD/PCE,30.17 USD
 ,> > > > > ,PP-FP0157,"[PP-FP0157] LCD Ground Spacer, conductive foam",1,PCE,,,,InsulFab,ALEO PP-FP0157,PCE,3.71 USD/PCE,3.71 USD
 ,> > > > ,AS-PR0119,[AS-PR0119] USB Reader Assembly,1,PCE,,,,,,,,
 ,> > > > > ,PP-IS0087,[PP-IS0087] USB Mount with Inserts,1,PCE,,,,,,,,
@@ -255,7 +255,7 @@ BoM Name,Level,Product Reference,Product Name,Quantity,Unit of Measure,BoM Refer
 ,> > > > ,HD-BT0104,"[HD-BT0104] M3 x 8 Bolt, BHCS, SST ",2,PCE,,,MB2510008A20000,Hardware Speciality,ISO7380-A2-3-8,PCE,0.02 USD/PCE,0.04 USD
 ,> > > > ,HD-BT0128,"[HD-BT0128] M3 x 6 Bolt, FHCS Black-Oxide",3,PCE,,,40921,Hardware Speciality,DIN7991-10.9-3-6,PCE,0.03 USD/PCE,0.08 USD
 ,> > > > ,HD-BT0148,"[HD-BT0148] Class 10.9 Steel Button-Head Socket Cap Screw, M3 Size, 10 mm Length, .5 mm Pitch",39,PCE,,,91239A115,Hardware Speciality,ISO7380-10.9-3-10,PCE,0.02 USD/PCE,0.86 USD
-,> > > > ,HD-EX0062,"[HD-EX0062] T-Slot Aluminum Frame TPW, Extrusion 20mm x 20mm x 500mm,Tapped M5x0.8 on Both Ends, Black (Ends free of anodize) ",2,PCE,,T-slot,2020M 2 Tap ,In-Position Technologies,2020M 2 Tap ,PCE,6.75 USD/PCE,13.50 USD
+,> > > > ,HD-EX0062,"[HD-EX0062] T-Slot Aluminum Frame TPW, Extrusion 20mm x 20mm x 500mm,Tapped M5x0.8 on Both Ends, Black (Ends free of anodize) ",2,PCE,,T-slot,2020M 2 Tap ,In-Position Technologies,2020M 2 Tap ,PCE,6.89 USD/PCE,13.78 USD
 ,> > > > ,HD-MS0033,"[HD-MS0033] GT2, 16 Teeth, timing pulley, AL",1,PCE,,,,"B & B Manufacturing, Inc",16-2P06M6CA5,PCE,2.90 USD/PCE,2.90 USD
 ,> > > > ,HD-MS0411,[HD-MS0411] 625-2RS Premium Two Side Rubber Sealed Bearing ABEC3,1,PCE,,,,JSB Great Bearings,625-2RS V2+,PCE,0.70 USD/PCE,0.70 USD
 ,> > > > ,HD-NT0053,"[HD-NT0053] T-Slot Slide in T-nuts for Aluminum Frame, M5 ",8,PCE,,T-slot,682888,In-Position Technologies,682888,PCE,0.12 USD/PCE,0.96 USD
@@ -315,7 +315,7 @@ BoM Name,Level,Product Reference,Product Name,Quantity,Unit of Measure,BoM Refer
 ,> > > > > > > ,RM-AB0105,"[RM-AB0105] Chroma Strand ABS Filament, Black 2.85mm, 5 lb reel ",0.0142,"Reel, 5lb",,,,"Chroma Strand Labs, LLC",,"Reel, 5lb",0.02 USD/g,0.63 USD
 ,> > > > > > ,HD-MS0030,"[HD-MS0030] Metric Brass Heat-Set Insert for Plastics Tapered, M3-.5 Internal Thread, 3.8mm Length",2,PCE,,,,Aero-Space Fasteners and Hardware (formerly Colorado Electronic Hardware), PEM IUBB-M3-1,PCE,0.04 USD/PCE,0.07 USD
 ,> > > > > ,EL-MT0029,"[EL-MT0029] NEMA 17 Stepper Motor, Moons'  -  NOT INCLUDING wire harness",1,PCE,,,MS17HD6P4150-01-B,"Moons' Industries (America), Inc. ",MS17HD6P4150-01-B,PCE,8.30 USD/PCE,8.30 USD
-,> > > > > ,EL-MT0056,"[EL-MT0056] Motor, Moons  4118S-08P-07RO",1,PCE,,"Moons' Industries (America), Inc. ",4118S-08P-07RO,"Moons' Industries (America), Inc. ",4118S-08P-07RO,PCE,69.87 USD/PCE,69.87 USD
+,> > > > > ,EL-MT0056,"[EL-MT0056] Motor, Moons  4118S-08P-07RO",1,PCE,,"Moons' Industries (America), Inc. ",4118S-08P-07RO,"Moons' Industries (America), Inc. ",4118S-08P-07RO,PCE,56.00 USD/PCE,56.00 USD
 ,> > > > > ,HD-BT0073,"[HD-BT0073] Class 10.9 Stl Button Head Socket Cap Screw M5 Size, 10 Mm Length, .8 Mm Pitch ",1,PCE,,,,Hardware Speciality,ISO7380-10.9-5-10,PCE,0.03 USD/PCE,0.03 USD
 ,> > > > > ,HD-BT0128,"[HD-BT0128] M3 x 6 Bolt, FHCS Black-Oxide",4,PCE,,,40921,Hardware Speciality,DIN7991-10.9-3-6,PCE,0.03 USD/PCE,0.10 USD
 ,> > > > > ,HD-BT0148,"[HD-BT0148] Class 10.9 Steel Button-Head Socket Cap Screw, M3 Size, 10 mm Length, .5 mm Pitch",10,PCE,,,91239A115,Hardware Speciality,ISO7380-10.9-3-10,PCE,0.02 USD/PCE,0.22 USD
@@ -402,7 +402,7 @@ BoM Name,Level,Product Reference,Product Name,Quantity,Unit of Measure,BoM Refer
 ,> > > > > > ,PP-MP0225,[PP-MP0225] YZ Idler,1,PCE,,,,"Precision Metal Manufacturing, LLC",PP-MP0225,PCE,16.73 USD/PCE,16.73 USD
 ,> > > > > > ,HD-BT0151,"[HD-BT0151] M5 x 20mm SCHS, Black Oxide",1,PCE,,,,Hardware Speciality,DIN912-12.9-5-20BL,"pkg, 100",0.00 USD/PCE,0.00 USD
 ,> > > > > > ,HD-MS0411,[HD-MS0411] 625-2RS Premium Two Side Rubber Sealed Bearing ABEC3,2,PCE,,,,JSB Great Bearings,625-2RS V2+,PCE,0.70 USD/PCE,1.40 USD
-,> > > > > ,EL-MT0056,"[EL-MT0056] Motor, Moons  4118S-08P-07RO",1,PCE,,"Moons' Industries (America), Inc. ",4118S-08P-07RO,"Moons' Industries (America), Inc. ",4118S-08P-07RO,PCE,69.87 USD/PCE,69.87 USD
+,> > > > > ,EL-MT0056,"[EL-MT0056] Motor, Moons  4118S-08P-07RO",1,PCE,,"Moons' Industries (America), Inc. ",4118S-08P-07RO,"Moons' Industries (America), Inc. ",4118S-08P-07RO,PCE,56.00 USD/PCE,56.00 USD
 ,> > > > > ,HD-BT0073,"[HD-BT0073] Class 10.9 Stl Button Head Socket Cap Screw M5 Size, 10 Mm Length, .8 Mm Pitch ",1,PCE,,,,Hardware Speciality,ISO7380-10.9-5-10,PCE,0.03 USD/PCE,0.03 USD
 ,> > > > > ,HD-BT0148,"[HD-BT0148] Class 10.9 Steel Button-Head Socket Cap Screw, M3 Size, 10 mm Length, .5 mm Pitch",7,PCE,,,91239A115,Hardware Speciality,ISO7380-10.9-3-10,PCE,0.02 USD/PCE,0.15 USD
 ,> > > > > ,HD-MS0033,"[HD-MS0033] GT2, 16 Teeth, timing pulley, AL",1,PCE,,,,"B & B Manufacturing, Inc",16-2P06M6CA5,PCE,2.90 USD/PCE,2.90 USD
@@ -449,7 +449,7 @@ BoM Name,Level,Product Reference,Product Name,Quantity,Unit of Measure,BoM Refer
 ,> > > > ,HD-BT0049,"[HD-BT0049] Metric Class 12.9 Socket Head Cap Screw, Alloy Steel, M5 thread, 14MM length, 0.80MM pitch",2,PCE,,,1139539,Fastenal,1139539,PCE,0.02 USD/PCE,0.05 USD
 ,> > > > ,HD-BT0073,"[HD-BT0073] Class 10.9 Stl Button Head Socket Cap Screw M5 Size, 10 Mm Length, .8 Mm Pitch ",84,PCE,,,,Hardware Speciality,ISO7380-10.9-5-10,PCE,0.03 USD/PCE,2.69 USD
 ,> > > > ,HD-BT0225,"[HD-BT0225] 316 Stainless Steel Button Head Hex Drive Screws, M5 x 0.8mm Thread, 10mm Long",1,"pkg, 100",,,,Hardware Speciality,ISO7380-A4-5-10,"pkg, 100","0.07 USD/pkg, 100",0.07 USD
-,> > > > ,HD-EX0062,"[HD-EX0062] T-Slot Aluminum Frame TPW, Extrusion 20mm x 20mm x 500mm,Tapped M5x0.8 on Both Ends, Black (Ends free of anodize) ",4,PCE,,T-slot,2020M 2 Tap ,In-Position Technologies,2020M 2 Tap ,PCE,6.75 USD/PCE,27.00 USD
+,> > > > ,HD-EX0062,"[HD-EX0062] T-Slot Aluminum Frame TPW, Extrusion 20mm x 20mm x 500mm,Tapped M5x0.8 on Both Ends, Black (Ends free of anodize) ",4,PCE,,T-slot,2020M 2 Tap ,In-Position Technologies,2020M 2 Tap ,PCE,6.89 USD/PCE,27.56 USD
 ,> > > > ,HD-EX0086,"[HD-EX0086] T-Slot Extrusion, Aluminum, 20mm x 20mm, 20.866"" 530mm",4,PCE,,In-Position Technologies,650145,In-Position Technologies,650145,PCE,4.67 USD/PCE,18.68 USD
 ,> > > > ,HD-EX0090,[HD-EX0090] 90 degree Corner Bracket 2 Hole 20mm Slotted Inside Corner Bracket with Dual Support for 20 Series,8,PCE,,,,F & L Industrial Solutions,14053,PCE,1.50 USD/PCE,12.00 USD
 ,> > > > ,HD-EX0092,[HD-EX0092] 2 Hole Inside Corner Bracket For 20 Series,1,PCE,,,,F & L Industrial Solutions,20-4119,PCE,2.85 USD/PCE,2.85 USD
@@ -503,8 +503,8 @@ BoM Name,Level,Product Reference,Product Name,Quantity,Unit of Measure,BoM Refer
 ,> > > > > ,RM-AB0105,"[RM-AB0105] Chroma Strand ABS Filament, Black 2.85mm, 5 lb reel ",0.0005,"Reel, 5lb",,,,"Chroma Strand Labs, LLC",,"Reel, 5lb",0.02 USD/g,0.02 USD
 ,> > > ,AS-PR0145,"[AS-PR0145] Quiver, X-Carriage Assembly",1,PCE,,,,,,,,
 ,> > > > ,AS-PR0141,[AS-PR0141] X Double Bearing Holder Sub-Assembly,1,PCE,,,,,,,,
-,> > > > > ,HD-BT0206,"[HD-BT0206] Black-Oxide Alloy Steel Hex Drive Flat Head Screw M3 x 0.5 mm Thread, 25 mm Long",1,PCE,,,,Hardware Speciality,DIN7991-10.9-3-25,"pkg, 50",0.00 USD/PCE,0.00 USD
-,> > > > > ,HD-NT0001,"[HD-NT0001] Metric Zinc-Plated Steel Nylon-Insert Locknut, Class 8, M3 Screw sz, .5MM pitch, 5.5MM W, 4MM H",1,PCE,,,40143,Fastenal,40143,PCE,0.01 USD/PCE,0.01 USD
+,> > > > > ,HD-BT0206,"[HD-BT0206] Black-Oxide Alloy Steel Hex Drive Flat Head Screw M3 x 0.5 mm Thread, 25 mm Long",2,PCE,,,,Hardware Speciality,DIN7991-10.9-3-25,"pkg, 50",0.00 USD/PCE,0.00 USD
+,> > > > > ,HD-NT0001,"[HD-NT0001] Metric Zinc-Plated Steel Nylon-Insert Locknut, Class 8, M3 Screw sz, .5MM pitch, 5.5MM W, 4MM H",2,PCE,,,40143,Fastenal,40143,PCE,0.01 USD/PCE,0.02 USD
 ,> > > > > ,AS-PR0140,[AS-PR0140] X Double Bearing Holder with Bushings,1,PCE,,,,,,,,
 ,> > > > > > ,HD-BU0029,"[HD-BU0029] DryLin® R - Solid Precision Polymer Bearing RJMP-01, 12mm",2,PCE,,"Igus, Inc.",RJMP-01-12,"Igus, Inc.",RJMP-01-12,PCE,1.79 USD/PCE,3.58 USD
 ,> > > > > > ,PP-GP0392,"[PP-GP0392] 12mm Retaining Ring, Taz Pro",2,PCE,,,,,,,,
@@ -764,4 +764,4 @@ BoM Name,Level,Product Reference,Product Name,Quantity,Unit of Measure,BoM Refer
 ,> ,DC-LB0178,"[DC-LB0178] Taz Pro NA Serial Number Sticker, Tamper Evident",1,PCE,,,,MyAssetTag.com,,"pkg, 100",0.00 USD/PCE,0.00 USD
 ,> ,EL-MS0523,[EL-MS0523] Power Connector Heavy Duty Retention Clip PP15/45,1,PCE,,Anderson Power Products,110G68,Sager Electronics,110G68,PCE,0.44 USD/PCE,0.44 USD
 ,> ,HD-BT0157,"[HD-BT0157] Black-Oxide Class 12.9 Socket Head Cap Screw, Alloy Steel, M3 Thread, 8mm Length, 0.50mm Pitch",2,PCE,,,,Hardware Speciality,DIN912-12.9-3-8,"pkg, 100",0.00 USD/PCE,0.00 USD
-,,,,,,,,,,,,Total BoM Price:,"1,502.89 USD"
+,,,,,,,,,,,,Total BoM Price:,"1,480.28 USD"
