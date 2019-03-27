@@ -60,7 +60,7 @@ G1 X0 Y0 Z15 F5000 ; move up off last probe point
 G4 S1 ; pause
 M400 ; wait for moves to finish
 M117 Heating... ; progress indicator message on LCD
-M109 R240 ; wait for extruder to reach printing temp
+M109 R235 ; wait for extruder to reach printing temp
 M190 S110 ; wait for bed to reach printing temp
 G1 Z2 E0 F75 ; prime tiny bit of filament into the nozzle
 M117 TAZ 6 Printing... ; progress indicator message on LCD
@@ -779,7 +779,7 @@ G1 X257.687 Y103.75
 G0 F3857.1 X258.942 Y104.375
 G1 F900 X256.586 Y104.375 E0.09566
 G1 X256.486 Y104.375
-M104 S240
+M104 S235
 G0 F3857.1 X255.181 Y104.488
 G0 X250.968 Y104.375
 G1 F900 X253.323 Y104.375 E0.09561
