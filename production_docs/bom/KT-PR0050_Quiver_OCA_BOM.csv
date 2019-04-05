@@ -116,6 +116,7 @@ BoM Name,Level,Product Reference,Product Name,Quantity,Unit of Measure,BoM Refer
 ,> > > > ,EL-HR0155,"[EL-HR0155] CB Bed Harness, Assembled",1,PCE,,,,FOYE,,PCE,5.72 USD/PCE,5.72 USD
 ,,,,,,,,,"FOYE, LLC",,PCE,5.72 USD/PCE,5.72 USD
 ,> > > > > ,EL-MS0059,[EL-MS0059] Molex-CONN TERM FEMALE 22-24AWG TIN Reels of 20K,8,PCE,,Molex,16-02-0086 ,TTI Global Distribution,16-02-0086,PCE,0.02 USD/PCE,0.13 USD
+,> > > > > ,EL-MS0247,"[EL-MS0247] Heat Shrink Tubing – 0.19-0.09 – Black, 100'",55,mm,,3M,88-01870,Electronics Distributors Corp.,88-01870,"PCE, 100'",0.00 USD/mm,0.04 USD
 ,> > > > > ,EL-MS0141,[EL-MS0141] Term Ring Non Ins 26-22AWG #4  Order Bulk Only,2,PCE,,Panduit,P22-4R-M,TTI Global Distribution,P22-4R-M,PCE,0.06 USD/PCE,0.12 USD
 ,> > > > > ,EL-MS0329,"[EL-MS0329] TVS Diode – 1500W, 5V Reverse Standoff, 6V Breakdown, 9.4V Clamp, 200A Surge",1,PCE,,Vishay,1N6373-E3/54 ,Digi-Key Corp,1N6373-E3/54 ,PCE,0.36 USD/PCE,0.36 USD
 ,> > > > > ,EL-MS0416,"[EL-MS0416] Solder Sleeve B155-9002, Clear 0.105"" one step",1,PCE,,TE Connectivity,B-155-9002,TTI Global Distribution,B-155-9002,PCE,0.29 USD/PCE,0.29 USD
@@ -540,7 +541,7 @@ BoM Name,Level,Product Reference,Product Name,Quantity,Unit of Measure,BoM Refer
 ,> > > > > > ,EL-MS0480,[EL-MS0480] CONN TERM MALE 20-24AWG TIN (Micro-Fit 3.0™) 12K REEL,7,PCE,,Molex,0430310001,TTI Global Distribution,43031-0001,PCE,0.02 USD/PCE,0.12 USD
 ,> > > > > > ,EL-WR0103,[EL-WR0103] 24AWG Stranded – Red,20,cm,,,,Allcable,HU1569247RD,"ft, 1000",0.00 USD/mm,0.02 USD
 ,> > > > > > ,EL-WR0107,[EL-WR0107] 24AWG Stranded – White,10,cm,,,,Allcable,HU1569247WE,"ft, 1000",0.00 USD/mm,0.01 USD
-,> > > > > > ,EL-WR0119,[EL-WR0119] 24AWG Stranded Wire – Green,14.5,cm,,,,Allcable,HU1569247GN,"ft, 1000",0.00 USD/mm,0.01 USD
+,> > > > > > ,EL-WR0119,[EL-WR0119] 24AWG Stranded Wire – Green,10,cm,,,,Allcable,HU1569247GN,"ft, 1000",0.00 USD/mm,0.01 USD
 ,> > > > > > ,EL-MS0059,[EL-MS0059] Molex-CONN TERM FEMALE 22-24AWG TIN Reels of 20K,2,PCE,,Molex,16-02-0086 ,TTI Global Distribution,16-02-0086,PCE,0.02 USD/PCE,0.03 USD
 ,> > > > > > ,EL-WR0105,[EL-WR0105] 24AWG Stranded – Black,20,cm,,,,Allcable,HU1569247BK,"ft, 1000",0.00 USD/mm,0.02 USD
 ,> > > > > > ,PC-CN0001,[PC-CN0001]  Molex-Conn Housing 2POS .100 W/Latch,1,PCE,,Molex,050579402,Sager Electronics,050579402,PCE,0.06 USD/PCE,0.06 USD
@@ -703,9 +704,9 @@ BoM Name,Level,Product Reference,Product Name,Quantity,Unit of Measure,BoM Refer
 ,> ,SH-PA0064,"[SH-PA0064] TazPro, Print Head Stabilizer Foam, 1.7# Density Polyethylene Foam, Black - Part B",1,PCE,,,,"Preferred Packaging Products, Inc. ",SH-PA0064,PCE,2.99 USD/PCE,2.99 USD
 ,> ,AS-PK0029,[AS-PK0029] Universal Tool Kit,1,PCE,,,,,,,,
 ,> > ,AS-PK0010,[AS-PK0010] 90 mm wiper pad set,1,"PCE, 90mm, 5 pack",,,,,,,,
-,> > > ,AS-PR0023,[AS-PR0023] 90mm Cut wiper pad,5,"PCE, 90mm",,,,,,,,
-,> > > > ,PP-FP0087,[PP-FP0087] LulzBot Wiper Pads,90,mm,,,,eNTWORKS Ltd. ,,"ft, 25",0.01 USD/mm,0.63 USD
-,> > > > ,SR-MN0007,[SR-MN0007] Service for Cutting Wiper Pad AS-PR0023,1,PCE,,,,CCX Corp.,WIPERKIT,PCE,0.01 USD/PCE,0.01 USD
+,> > > ,AS-PR0153,"[AS-PR0153] Treated Wiper Pad, 25 x 90mm, Standard Mount",5,PCE,,,,,,,,
+,> > > > ,HD-MS0531,"[HD-MS0531] Scotch-Brite, Light Cleansing Pad, 7445B - 9 x 6"", White, 20 Pack",1,PCE,,,,WEBstaurant Store,39998,"pkg, 20",3.45 USD/PCE,3.45 USD
+,> > > ,SH-PG0005,"[SH-PG0005] 3 x 5"" 2 Mil Reclosable Polypropylene Bags",1,PCE,,,,Uline,S-1293,"pkg, 1000",0.02 USD/PCE,0.02 USD
 ,> > ,AS-PK0027,[AS-PK0027] Clam knife with label,1,PCE,,,,,,,,
 ,> > > ,DC-LB0062,"[DC-LB0062] Clam Knife Sheath Sticker - Caution Sharp Blade! (1""x2.5"" Rectangle) ",1,PCE,,,,Sticker Giant,,PCE,0.04 USD/PCE,0.04 USD
 ,> > > ,TL-HD0359,"[TL-HD0359] 7 1/2"" Nylon Handle Clam Knife - Laser Etched with ""Sharp"" Icon",1,PCE,,,,"Printed Solid, Inc.",,PCE,0.65 USD/PCE,0.65 USD
@@ -725,4 +726,4 @@ BoM Name,Level,Product Reference,Product Name,Quantity,Unit of Measure,BoM Refer
 ,> ,DC-LB0178,"[DC-LB0178] Taz Pro NA Serial Number Sticker, Tamper Evident",1,PCE,,,,MyAssetTag.com,,"pkg, 100",0.00 USD/PCE,0.00 USD
 ,> ,EL-MS0523,[EL-MS0523] Power Connector Heavy Duty Retention Clip PP15/45,1,PCE,,Anderson Power Products,879-110G68,Sager Electronics,110G68,PCE,0.45 USD/PCE,0.45 USD
 ,> ,HD-BT0157,"[HD-BT0157] Black-Oxide Class 12.9 Socket Head Cap Screw, Alloy Steel, M3 Thread, 8mm Length, 0.50mm Pitch",2,PCE,,,,Hardware Speciality,DIN912-12.9-3-8,"pkg, 100",0.00 USD/PCE,0.00 USD
-,,,,,,,,,,,,Total BoM Price:,"1,549.46 USD"
+,,,,,,,,,,,,Total BoM Price:,"1,552.32 USD"
