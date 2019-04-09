@@ -220,7 +220,7 @@ BoM Name,Level,Product Reference,Product Name,Quantity,Unit of Measure,BoM Refer
 ,> > > > > ,HD-MS0411,[HD-MS0411] 625-2RS Premium Two Side Rubber Sealed Bearing ABEC3,2,PCE,,,,JSB Great Bearings,625-2RS V2+,PCE,0.70 USD/PCE,1.40 USD
 ,> > > > > ,PP-MP0225,[PP-MP0225] YZ Idler,1,PCE,,,,"Precision Metal Manufacturing, LLC",PP-MP0225,PCE,16.73 USD/PCE,16.73 USD
 ,> > > > ,AS-PR0153,"[AS-PR0153] Treated Wiper Pad, 25 x 90mm, Standard Mount",2,PCE,,,,,,,,
-,> > > > > ,HD-MS0531,"[HD-MS0531] Scotch-Brite, Light Cleansing Pad, 7445B - 9 x 6"", White, 20 Pack",1,PCE,,,,WEBstaurant Store,39998,"pkg, 20",3.45 USD/PCE,3.45 USD
+,> > > > > ,HD-MS0531,"[HD-MS0531] Scotch-Brite, Light Cleansing Pad, 7445B - 9 x 6"", White",1,PCE,,,,Amazon,,"pkg, 20",3.33 USD/PCE,3.33 USD
 ,> > > > ,PP-IS0088,[PP-IS0088] Y-Belt Clamp with Inserts,1,PCE,,,,,,,,
 ,> > > > > ,HD-MS0030,"[HD-MS0030] Metric Brass Heat-Set Insert for Plastics Tapered, M3-.5 Internal Thread, 3.8mm Length",2,PCE,,,,Aero-Space Fasteners and Hardware (formerly Colorado Electronic Hardware), PEM IUBB-M3-1,PCE,0.04 USD/PCE,0.07 USD
 ,> > > > > ,PP-GP0370,[PP-GP0370] Y Belt Clamp,1,PCE,,,,,,,,
@@ -501,7 +501,7 @@ BoM Name,Level,Product Reference,Product Name,Quantity,Unit of Measure,BoM Refer
 ,> > > > ,HD-MS0030,"[HD-MS0030] Metric Brass Heat-Set Insert for Plastics Tapered, M3-.5 Internal Thread, 3.8mm Length",1,PCE,,,,Aero-Space Fasteners and Hardware (formerly Colorado Electronic Hardware), PEM IUBB-M3-1,PCE,0.04 USD/PCE,0.04 USD
 ,> > > > ,PP-GP0380,[PP-GP0380] X Belt Clamp,1,PCE,,,,,,,,
 ,> > > > > ,RM-AB0105,"[RM-AB0105] Chroma Strand ABS Filament, Black 2.85mm, 5 lb reel ",0.0009,"Reel, 5lb",,,,"Chroma Strand Labs, LLC",,"Reel, 5lb",0.02 USD/g,0.04 USD
-,> > > ,AS-TH0074,[AS-TH0074] ServoDual Toolhead,1,PCE,,,,,,,,
+,> > > ,AS-TH0074,[AS-TH0074] TAZ Pro Toolhead,1,PCE,,,,,,,,
 ,> > > > ,AS-TH0073,[AS-TH0073] Motor Mounts Sub-Assembly,1,PCE,,,,,,,,
 ,> > > > > ,EL-MS0536,"[EL-MS0536] PQ12-100-6-R-Alep, Micro Linear Servo w/custom cable and connector",2,PCE,,Actuonix Motion Devices,PQ12-100-6-R-Alep ,Actuonix Motion Devices,PQ12-100-6-R-Alep,PCE,29.50 USD/PCE,59.00 USD
 ,> > > > > ,HD-BT0042,"[HD-BT0042] Metric Class 12.9 Socket Head Cap Screw, Alloy Steel, M3 Thread, 30MM Length, 0.50MM Pitch",2,PCE,,,,Hardware Speciality,DIN912-12.9-3-30,PCE,0.03 USD/PCE,0.06 USD
@@ -548,9 +548,7 @@ BoM Name,Level,Product Reference,Product Name,Quantity,Unit of Measure,BoM Refer
 ,> > > > > > ,EL-MS0141,[EL-MS0141] Term Ring Non Ins 26-22AWG #4  Order Bulk Only,1,PCE,,Panduit,P22-4R-M,TTI Global Distribution,P22-4R-M,PCE,0.06 USD/PCE,0.06 USD
 ,> > > > > > ,EL-WR0155,"[EL-WR0155] Wire - Single Conductor 20AWG Stranded, PTFE, RED ",18.5,cm,,Thermax,M16878/4BGE,Allcable,M16878/4BGE,"ft, 500",0.00 USD/mm,0.18 USD
 ,> > > > > ,EL-WR0157,"[EL-WR0157] SELF-WRAPPING BRAIDED SLEEVING - 1/4"" - BLACK - 200 FT SPOOL",0.01,"ft, 200",,Wirecare,F6N0.25BK,Wirecare,F6N0.25BK,"ft, 200",0.00 USD/mm,0.14 USD
-,> > > > > ,HD-MS0058,"[HD-MS0058] Wire Tie, 8"" Black, pk 1000",2,PCE,,,APU-08-18-0-M,Electronics Distributors Corp.,17-01125,"pkg, 1000",0.02 USD/PCE,0.04 USD
 ,> > > > ,EL-HR0166,[EL-HR0166] Mirrored Aero Extruder Harness,1,PCE,,,,,,,,
-,> > > > > ,HD-MS0058,"[HD-MS0058] Wire Tie, 8"" Black, pk 1000",2,PCE,,,APU-08-18-0-M,Electronics Distributors Corp.,17-01125,"pkg, 1000",0.02 USD/PCE,0.04 USD
 ,> > > > > ,EL-WR0157,"[EL-WR0157] SELF-WRAPPING BRAIDED SLEEVING - 1/4"" - BLACK - 200 FT SPOOL",0.01,"ft, 200",,Wirecare,F6N0.25BK,Wirecare,F6N0.25BK,"ft, 200",0.00 USD/mm,0.26 USD
 ,> > > > > ,EL-HR0161,"[EL-HR0161] E2 Extruder Motor Harness, Assembled",1,PCE,,,,CCX Corp.,,PCE,4.97 USD/PCE,4.97 USD
 ,,,,,,,,,CCX,,PCE,4.97 USD/PCE,4.97 USD
@@ -600,14 +598,14 @@ BoM Name,Level,Product Reference,Product Name,Quantity,Unit of Measure,BoM Refer
 ,> > > > ,HD-BT0041,"[HD-BT0041] Metric Class 12.9 Socket Head Cap Screw Alloy Steel, M3 Thread, 25mm Length, 0.50mm Pitch",2,PCE,,,39508,Fastenal,39508,PCE,0.03 USD/PCE,0.06 USD
 ,> > > > ,HD-BT0042,"[HD-BT0042] Metric Class 12.9 Socket Head Cap Screw, Alloy Steel, M3 Thread, 30MM Length, 0.50MM Pitch",4,PCE,,,,Hardware Speciality,DIN912-12.9-3-30,PCE,0.03 USD/PCE,0.13 USD
 ,> > > > ,HD-BT0043,"[HD-BT0043] Metric Class 12.9 Socket Head Cap Screw, Alloy Steel, M3 Thread, 35MM Length, 0.50MM Pitch",6,PCE,,,,Hardware Speciality,DIN912-12.9-3-35,PCE,0.04 USD/PCE,0.26 USD
-,> > > > ,HD-BT0157,"[HD-BT0157] Black-Oxide Class 12.9 Socket Head Cap Screw, Alloy Steel, M3 Thread, 8mm Length, 0.50mm Pitch",4,PCE,,,,Hardware Speciality,DIN912-12.9-3-8,"pkg, 100",0.00 USD/PCE,0.00 USD
+,> > > > ,HD-BT0157,"[HD-BT0157] Black-Oxide Class 12.9 Socket Head Cap Screw, Alloy Steel, M3 Thread, 8mm Length, 0.50mm Pitch",4,PCE,,,,Hardware Speciality,DIN912-12.9-3-8,PCE,0.03 USD/PCE,0.13 USD
 ,> > > > ,HD-BT0128,"[HD-BT0128] M3 x 6 Bolt, FHCS Black-Oxide",4,PCE,,,40921,Hardware Speciality,DIN7991-10.9-3-6,PCE,0.03 USD/PCE,0.10 USD
 ,> > > > ,HD-BT0146,"[HD-BT0146] M3 x 12 BHCS, Black Oxide, Class 10.9 Steel",2,PCE,,,,Hardware Speciality,ISO7380-10.9-3-12,PCE,0.02 USD/PCE,0.05 USD
 ,> > > > ,HD-BT0162,"[HD-BT0162] Alloy Steel Cup Point Set Screw, M3 Size, 4mm Long, 0.5mm Pitch",2,PCE,,,,Hardware Speciality,DIN916ST3-4,PCE,0.04 USD/PCE,0.08 USD
 ,> > > > ,HD-BT0171,"[HD-BT0171] Black Oxide Class 10.9 Steel Button-Head Socket Cap Screw M3 Size, 20 mm Length, .5 mm Pitch, pkg 100 ",1,PCE,,,,Hardware Speciality,ISO7380-10.9-3-20,PCE,0.04 USD/PCE,0.04 USD
 ,> > > > ,HD-BT0197,[HD-BT0197] M4 Thumb Screw for Aero,2,PCE,,E3D-online,TITAN-THUMBWHEEL,E3D-online,TITAN-THUMBWHEEL,PCE,1.82 USD/PCE,3.64 USD
 ,> > > > ,HD-BT0204,"[HD-BT0204] Black-Oxide Alloy Steel Hex Drive Flat Head Screw M3 x 0.5 mm Thread, 22 mm Long",8,PCE,,,,Hardware Speciality,DIN7991-10.9-3-22,PCE,0.05 USD/PCE,0.38 USD
-,> > > > ,HD-MS0058,"[HD-MS0058] Wire Tie, 8"" Black, pk 1000",3,PCE,,,APU-08-18-0-M,Electronics Distributors Corp.,17-01125,"pkg, 1000",0.02 USD/PCE,0.06 USD
+,> > > > ,HD-MS0058,"[HD-MS0058] Wire Tie, 8"" Black, pk 1000",7,PCE,,,APU-08-18-0-M,Electronics Distributors Corp.,17-01125,"pkg, 1000",0.02 USD/PCE,0.13 USD
 ,> > > > ,HD-MS0430,"[HD-MS0430] E3D, Idler Spring for Aero",2,PCE,,E3D-online,TITAN-Spring,E3D-online,TITAN-SPRING,PCE,0.25 USD/PCE,0.50 USD
 ,> > > > ,HD-MS0446,[HD-MS0446] MR95-2RS Radial Ball Bearing Double Sealed Bore Dia. 5mm OD 9mm Width 3mm,4,PCE,,,,JSB Great Bearings,,PCE,0.45 USD/PCE,1.80 USD
 ,> > > > ,HD-NT0011,"[HD-NT0011] M4 Nut, Steel, Zinc Plated",2,PCE,,,40303,Fastenal,40303,PCE,0.01 USD/PCE,0.01 USD
@@ -674,7 +672,7 @@ BoM Name,Level,Product Reference,Product Name,Quantity,Unit of Measure,BoM Refer
 ,> > > ,HD-MS0002-3,"[HD-MS0002-3] Borosilicate Glass Bed 300mm x 300mm x 1/8""",1,PCE,,,,"Allen Scientific Glass, Inc.",HD-MS0002-3,PCE,13.50 USD/PCE,13.50 USD
 ,> > ,AS-HB0006,"[AS-HB0006] TAZ Etched Modular Print Bed Heater, no felt",1,PCE,,,,TEMPCO ELECTRIC HEATER CORP,SHS80989,PCE,55.10 USD/PCE,55.10 USD
 ,> > ,DC-LB0154,[DC-LB0154] Caution Hot Sticker,2,PCE,,,,,,,,
-,> > ,HD-BT0157,"[HD-BT0157] Black-Oxide Class 12.9 Socket Head Cap Screw, Alloy Steel, M3 Thread, 8mm Length, 0.50mm Pitch",3,PCE,,,,Hardware Speciality,DIN912-12.9-3-8,"pkg, 100",0.00 USD/PCE,0.00 USD
+,> > ,HD-BT0157,"[HD-BT0157] Black-Oxide Class 12.9 Socket Head Cap Screw, Alloy Steel, M3 Thread, 8mm Length, 0.50mm Pitch",3,PCE,,,,Hardware Speciality,DIN912-12.9-3-8,PCE,0.03 USD/PCE,0.10 USD
 ,> > ,HD-WA0038,"[HD-WA0038] Black-Oxide 18-8 Steel Flat Washer, M3 Screw Size, 3.2mm ID, 7.0mm OD",3,PCE,,,,Hardware Speciality,DIN125A-A2-3BL,PCE,0.01 USD/PCE,0.03 USD
 ,> > ,EL-CA0030,"[EL-CA0030] North American - 6ft 18AWG Power Cord Cable w/ 3 Conductor PC Power Connector Socket (C13/5-15P) - Black, 5279",1,PCE,,,3271V86,Linvox,3271V86,PCE,1.33 USD/PCE,1.33 USD
 ,> > ,HD-BT0082,"[HD-BT0082] Metric 18-8 SS Flat Head Socket Cap Screw M3 Size, 16mm Length, .50mm Pitch",4,PCE,,,,Hardware Speciality,DIN7991A2-3-16,PCE,0.02 USD/PCE,0.10 USD
@@ -705,7 +703,7 @@ BoM Name,Level,Product Reference,Product Name,Quantity,Unit of Measure,BoM Refer
 ,> ,AS-PK0029,[AS-PK0029] Universal Tool Kit,1,PCE,,,,,,,,
 ,> > ,AS-PK0010,[AS-PK0010] 90 mm wiper pad set,1,"PCE, 90mm, 5 pack",,,,,,,,
 ,> > > ,AS-PR0153,"[AS-PR0153] Treated Wiper Pad, 25 x 90mm, Standard Mount",5,PCE,,,,,,,,
-,> > > > ,HD-MS0531,"[HD-MS0531] Scotch-Brite, Light Cleansing Pad, 7445B - 9 x 6"", White, 20 Pack",1,PCE,,,,WEBstaurant Store,39998,"pkg, 20",3.45 USD/PCE,3.45 USD
+,> > > > ,HD-MS0531,"[HD-MS0531] Scotch-Brite, Light Cleansing Pad, 7445B - 9 x 6"", White",1,PCE,,,,Amazon,,"pkg, 20",3.33 USD/PCE,3.33 USD
 ,> > > ,SH-PG0005,"[SH-PG0005] 3 x 5"" 2 Mil Reclosable Polypropylene Bags",1,PCE,,,,Uline,S-1293,"pkg, 1000",0.02 USD/PCE,0.02 USD
 ,> > ,AS-PK0027,[AS-PK0027] Clam knife with label,1,PCE,,,,,,,,
 ,> > > ,DC-LB0062,"[DC-LB0062] Clam Knife Sheath Sticker - Caution Sharp Blade! (1""x2.5"" Rectangle) ",1,PCE,,,,Sticker Giant,,PCE,0.04 USD/PCE,0.04 USD
@@ -725,5 +723,5 @@ BoM Name,Level,Product Reference,Product Name,Quantity,Unit of Measure,BoM Refer
 ,> > ,TL-MS0572,[TL-MS0572] Tool bag / Travel Organizer Case,1,PCE,,"Specialty Incentives, Inc",0011-68,"Specialty Incentives, Inc",0011-68,PCE,10.15 USD/PCE,10.15 USD
 ,> ,DC-LB0178,"[DC-LB0178] Taz Pro NA Serial Number Sticker, Tamper Evident",1,PCE,,,,MyAssetTag.com,,"pkg, 100",0.00 USD/PCE,0.00 USD
 ,> ,EL-MS0523,[EL-MS0523] Power Connector Heavy Duty Retention Clip PP15/45,1,PCE,,Anderson Power Products,879-110G68,Sager Electronics,110G68,PCE,0.45 USD/PCE,0.45 USD
-,> ,HD-BT0157,"[HD-BT0157] Black-Oxide Class 12.9 Socket Head Cap Screw, Alloy Steel, M3 Thread, 8mm Length, 0.50mm Pitch",2,PCE,,,,Hardware Speciality,DIN912-12.9-3-8,"pkg, 100",0.00 USD/PCE,0.00 USD
-,,,,,,,,,,,,Total BoM Price:,"1,552.32 USD"
+,> ,HD-BT0157,"[HD-BT0157] Black-Oxide Class 12.9 Socket Head Cap Screw, Alloy Steel, M3 Thread, 8mm Length, 0.50mm Pitch",2,PCE,,,,Hardware Speciality,DIN912-12.9-3-8,PCE,0.03 USD/PCE,0.06 USD
+,,,,,,,,,,,,Total BoM Price:,"1,552.38 USD"
