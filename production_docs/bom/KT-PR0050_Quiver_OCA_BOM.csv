@@ -105,7 +105,7 @@ BoM Name,Level,Product Reference,Product Name,Quantity,Unit of Measure,BoM Refer
 ,> > > > > ,EL-WR0120,[EL-WR0120] 24AWG Stranded Wire – Purple,16.5,cm,,,,Allcable,HU1569247VT,"ft, 1000",0.00 USD/mm,0.01 USD
 ,> > > > > ,EL-WR0109,[EL-WR0109] 24AWG Stranded – Yellow,46,cm,,,,Allcable,HU1569247YW,"ft, 1000",0.00 USD/mm,0.03 USD
 ,> > > > > ,EL-MS0540,[EL-MS0540] Ferrite Core277 OHM Hinged,1,PCE,,Laird Technologies,28A0434-0A2,Digi-Key Corp,240-2344-ND ,PCE,0.72 USD/PCE,0.72 USD
-,> > > > > ,EL-MS0418,[EL-MS0418] Conn Housing 10Pos .100 Dual,1,PCE,,Molex,0022552101,Digi-Key Corp,0022552101,PCE,0.82 USD/PCE,0.82 USD
+,> > > > > ,EL-MS0418,[EL-MS0418] Conn Housing 10Pos .100 Dual,1,PCE,,Molex,0022552101,Sager Electronics,0022552101,PCE,0.38 USD/PCE,0.38 USD
 ,> > > > ,EL-HR0154,"[EL-HR0154] DC Power Harness, Assembled",1,PCE,,,,CCX Corp.,,PCE,9.18 USD/PCE,9.18 USD
 ,,,,,,,,,CCX,,PCE,9.18 USD/PCE,9.18 USD
 ,> > > > > ,EL-MS0361,[EL-MS0361] 16 AWG 6.0mm Pin Length Power Phase Black Single Wire - Insulated Ferrule ,6,PCE,,Panduit,FSD78-6-D,TTI Global Distribution,FSD78-6-D,PCE,0.17 USD/PCE,1.01 USD
@@ -129,7 +129,7 @@ BoM Name,Level,Product Reference,Product Name,Quantity,Unit of Measure,BoM Refer
 ,> > > > > ,PC-CN0118,[PC-CN0118] CONN HOUSING 6POS .100 W/LATCH,1,PCE,,Molex,50-57-9406,Sager Electronics,50-57-9406 ,PCE,0.12 USD/PCE,0.12 USD
 ,> > > > ,EL-HR0156,"[EL-HR0156] CB Erase Switch Harness, Assembled",1,PCE,,,,CCX Corp.,,PCE,2.25 USD/PCE,2.25 USD
 ,,,,,,,,,CCX,,PCE,2.25 USD/PCE,2.25 USD
-,> > > > > ,EL-MS0418,[EL-MS0418] Conn Housing 10Pos .100 Dual,1,PCE,,Molex,0022552101,Digi-Key Corp,0022552101,PCE,0.82 USD/PCE,0.82 USD
+,> > > > > ,EL-MS0418,[EL-MS0418] Conn Housing 10Pos .100 Dual,1,PCE,,Molex,0022552101,Sager Electronics,0022552101,PCE,0.38 USD/PCE,0.38 USD
 ,> > > > > ,EL-MS0059,[EL-MS0059] Molex-CONN TERM FEMALE 22-24AWG TIN Reels of 20K,6,PCE,,Molex,16-02-0086 ,TTI Global Distribution,16-02-0086,PCE,0.02 USD/PCE,0.10 USD
 ,> > > > > ,EL-MS0142,[EL-MS0142] Conn Recept Faston 22-26AWG .110 - Reel of 3K,2,PCE,,,7-520365-2,TTI Global Distribution,7-520365-2,PCE,0.09 USD/PCE,0.18 USD
 ,> > > > > ,EL-WR0120,[EL-WR0120] 24AWG Stranded Wire – Purple,40,cm,,,,Allcable,HU1569247VT,"ft, 1000",0.00 USD/mm,0.03 USD
@@ -227,7 +227,7 @@ BoM Name,Level,Product Reference,Product Name,Quantity,Unit of Measure,BoM Refer
 ,> > > > > > ,RM-AB0105,"[RM-AB0105] Chroma Strand ABS Filament, Black 2.85mm, 5 lb reel ",0.0014,"Reel, 5lb",,,,"Chroma Strand Labs, LLC",,"Reel, 5lb",0.02 USD/g,0.06 USD
 ,> > > > ,PP-IS0089,[PP-IS0089] Y-Corner Left with Inserts,2,PCE,,,,,,,,
 ,> > > > > ,HD-MS0030,"[HD-MS0030] Metric Brass Heat-Set Insert for Plastics Tapered, M3-.5 Internal Thread, 3.8mm Length",1,PCE,,,,Aero-Space Fasteners and Hardware (formerly Colorado Electronic Hardware), PEM IUBB-M3-1,PCE,0.04 USD/PCE,0.04 USD
-,> > > > > ,HD-MS0060,"[HD-MS0060] Metric Brass Heat-Set Insert For Plastics Tapered, M5-.8 Internal Thread, 11.1mm Length",1,PCE,,,,Aero-Space Fasteners and Hardware (formerly Colorado Electronic Hardware),PEM IUBB-M5-2,PCE,0.10 USD/PCE,0.10 USD
+,> > > > > ,HD-MS0158,"[HD-MS0158] Metric Brass Heat-Set Insert For Plastics Tapered, M5-.8 Internal Thread, 6.7mm Length",1,PCE,,,,Aero-Space Fasteners and Hardware (formerly Colorado Electronic Hardware),PEM IUBB-M5-1 ,PCE,0.07 USD/PCE,0.07 USD
 ,> > > > > ,PP-GP0365,[PP-GP0365] Y Corner Left,1,PCE,,,,,,,,
 ,> > > > > > ,RM-AB0105,"[RM-AB0105] Chroma Strand ABS Filament, Black 2.85mm, 5 lb reel ",0.008,"Reel, 5lb",,,,"Chroma Strand Labs, LLC",,"Reel, 5lb",0.02 USD/g,0.36 USD
 ,> > > > ,PP-IS0090,[PP-IS0090] Y-Corner Right with Inserts,2,PCE,,,,,,,,
@@ -431,7 +431,7 @@ BoM Name,Level,Product Reference,Product Name,Quantity,Unit of Measure,BoM Refer
 ,> > > > > ,PP-GP0415,[PP-GP0415] Dual Tube Clamp,1,PCE,,,,,,,,
 ,> > > > > > ,RM-AB0105,"[RM-AB0105] Chroma Strand ABS Filament, Black 2.85mm, 5 lb reel ",0.008,"Reel, 5lb",,,,"Chroma Strand Labs, LLC",,"Reel, 5lb",0.02 USD/g,0.36 USD
 ,> > > > > ,HD-MS0030,"[HD-MS0030] Metric Brass Heat-Set Insert for Plastics Tapered, M3-.5 Internal Thread, 3.8mm Length",10,PCE,,,,Aero-Space Fasteners and Hardware (formerly Colorado Electronic Hardware), PEM IUBB-M3-1,PCE,0.04 USD/PCE,0.35 USD
-,> > > > ,PP-IS0109,[PP-IS0109] Sensor Idler with Inserts,1,PCE,,,,,,,,
+,> > > > ,PP-IS0109,[PP-IS0109] Sensor Idler with Inserts,2,PCE,,,,,,,,
 ,> > > > > ,PP-GP0413,[PP-GP0413] Sensor Idler,1,PCE,,,,,,,,
 ,> > > > > > ,RM-AB0105,"[RM-AB0105] Chroma Strand ABS Filament, Black 2.85mm, 5 lb reel ",0.0014,"Reel, 5lb",,,,"Chroma Strand Labs, LLC",,"Reel, 5lb",0.02 USD/g,0.06 USD
 ,> > > > > ,HD-MS0030,"[HD-MS0030] Metric Brass Heat-Set Insert for Plastics Tapered, M3-.5 Internal Thread, 3.8mm Length",1,PCE,,,,Aero-Space Fasteners and Hardware (formerly Colorado Electronic Hardware), PEM IUBB-M3-1,PCE,0.04 USD/PCE,0.04 USD
@@ -724,4 +724,4 @@ BoM Name,Level,Product Reference,Product Name,Quantity,Unit of Measure,BoM Refer
 ,> ,DC-LB0178,"[DC-LB0178] Taz Pro NA Serial Number Sticker, Tamper Evident",1,PCE,,,,MyAssetTag.com,,"pkg, 100",0.00 USD/PCE,0.00 USD
 ,> ,EL-MS0523,[EL-MS0523] Power Connector Heavy Duty Retention Clip PP15/45,1,PCE,,Anderson Power Products,879-110G68,Sager Electronics,110G68,PCE,0.45 USD/PCE,0.45 USD
 ,> ,HD-BT0157,"[HD-BT0157] Black-Oxide Class 12.9 Socket Head Cap Screw, Alloy Steel, M3 Thread, 8mm Length, 0.50mm Pitch",2,PCE,,,,Hardware Speciality,DIN912-12.9-3-8,PCE,0.03 USD/PCE,0.06 USD
-,,,,,,,,,,,,Total BoM Price:,"1,552.40 USD"
+,,,,,,,,,,,,Total BoM Price:,"1,551.49 USD"
