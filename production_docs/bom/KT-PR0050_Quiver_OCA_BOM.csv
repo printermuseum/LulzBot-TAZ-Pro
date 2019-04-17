@@ -193,6 +193,7 @@ BoM Name,Level,Product Reference,Product Name,Quantity,Unit of Measure,BoM Refer
 ,> > > > ,HD-MS0058,"[HD-MS0058] Wire Tie, 8"" Black, pk 1000",6,PCE,,,APU-08-18-0-M,Electronics Distributors Corp.,17-01125,"pkg, 1000",0.02 USD/PCE,0.11 USD
 ,> > > > ,HD-MS0249,"[HD-MS0249] UV-Resistant Cable Tie Holder, Adhesive Back/Screw Mount, 4-Way, for.18"" Maximum Tie, Black",6,PCE,,,56-07035,Hardware Speciality,ABM100-AT-D0FTH-7A-RT-UVB-M,"pkg, 500",0.00 USD/PCE,0.01 USD
 ,> > > > ,EL-PS0031,"[EL-PS0031] AC-DC POWER SUPPLY, Enclosed with Fan, 500 W, Single Output, 24 V@21 A ",1,PCE,,Mean Well,RSP-500-24,Sager Electronics,RSP-500-24,PCE,61.00 USD/PCE,61.00 USD
+,> > > ,DC-LB0154,[DC-LB0154] Caution Hot Sticker,2,PCE,,,,,,,,
 ,> > > ,AS-PR0125,[AS-PR0125] Y-Axis Assembly,1,PCE,,,,,,,,
 ,> > > > ,AS-PR0121,[AS-PR0121] Y-Bearing Holder Assembly,4,PCE,,,,,,,,
 ,> > > > > ,HD-BU0030,[HD-BU0030] DryLin® R - Solid Polymer Bearing RJMP-01-10mm ,1,PCE,,"Igus, Inc.",RJMP-01-10,"Igus, Inc.",RJMP-01-10,PCE,1.29 USD/PCE,1.29 USD
@@ -479,6 +480,7 @@ BoM Name,Level,Product Reference,Product Name,Quantity,Unit of Measure,BoM Refer
 ,> > > > > > ,PP-GP0392,[PP-GP0392] 12mm Retaining Ring,1,PCE,,,,,,,,
 ,> > > > > > > ,RM-AB0104,"[RM-AB0104] Chroma Strand ABS Filament, Lulzbot Green 2.85mm, 5 lb reel",0.0002,"Reel, 5lb",,"Chroma Strand Labs, LLC",,"Chroma Strand Labs, LLC",,"Reel, 5lb",0.02 USD/g,0.00 USD
 ,> > > > > > ,RM-AB0105,"[RM-AB0105] Chroma Strand ABS Filament, Black 2.85mm, 5 lb reel ",0.0185,"Reel, 5lb",,,,"Chroma Strand Labs, LLC",,"Reel, 5lb","45.00 USD/Reel, 5lb",0.83 USD
+,> > > > > ,HD-MS0030,"[HD-MS0030] Metric Brass Heat-Set Insert for Plastics Tapered, M3-.5 Internal Thread, 3.8mm Length",2,PCE,,,,Aero-Space Fasteners and Hardware (formerly Colorado Electronic Hardware), PEM IUBB-M3-1,PCE,0.04 USD/PCE,0.07 USD
 ,> > > > ,PP-IS0099,[PP-IS0099] Interface Board Mount with Inserts,1,PCE,,,,,,,,
 ,> > > > > ,HD-MS0030,"[HD-MS0030] Metric Brass Heat-Set Insert for Plastics Tapered, M3-.5 Internal Thread, 3.8mm Length",4,PCE,,,,Aero-Space Fasteners and Hardware (formerly Colorado Electronic Hardware), PEM IUBB-M3-1,PCE,0.04 USD/PCE,0.14 USD
 ,> > > > > ,PP-GP0387,[PP-GP0387] Interface Board Mount,1,PCE,,,,,,,,
@@ -671,7 +673,6 @@ BoM Name,Level,Product Reference,Product Name,Quantity,Unit of Measure,BoM Refer
 ,> > > > ,HD-MS0311,[HD-MS0311] SULT1000NA.010X26.000X90FT - 0.010 X 26.000 WIDE X 90 FT NAT ULTEM 1000 FILM,1024,cm²,,,,Polymershapes LLC ,70325327,"Roll, 26"" x 1080""",0.00 USD/cm²,4.88 USD
 ,> > > ,HD-MS0002-3,"[HD-MS0002-3] Borosilicate Glass Bed 300mm x 300mm x 1/8""",1,PCE,,,,"Allen Scientific Glass, Inc.",HD-MS0002-3,PCE,13.50 USD/PCE,13.50 USD
 ,> > ,AS-HB0006,"[AS-HB0006] TAZ Etched Modular Print Bed Heater, no felt",1,PCE,,,,TEMPCO ELECTRIC HEATER CORP,SHS80989,PCE,55.10 USD/PCE,55.10 USD
-,> > ,DC-LB0154,[DC-LB0154] Caution Hot Sticker,2,PCE,,,,,,,,
 ,> > ,HD-BT0157,"[HD-BT0157] Black-Oxide Class 12.9 Socket Head Cap Screw, Alloy Steel, M3 Thread, 8mm Length, 0.50mm Pitch",3,PCE,,,,Hardware Speciality,DIN912-12.9-3-8,PCE,0.03 USD/PCE,0.10 USD
 ,> > ,HD-WA0038,"[HD-WA0038] Black-Oxide 18-8 Steel Flat Washer, M3 Screw Size, 3.2mm ID, 7.0mm OD",3,PCE,,,,Hardware Speciality,DIN125A-A2-3BL,PCE,0.01 USD/PCE,0.03 USD
 ,> > ,EL-CA0030,"[EL-CA0030] North American - 6ft 18AWG Power Cord Cable w/ 3 Conductor PC Power Connector Socket (C13/5-15P) - Black, 5279",1,PCE,,,3271V86,Linvox,3271V86,PCE,1.33 USD/PCE,1.33 USD
@@ -724,4 +725,4 @@ BoM Name,Level,Product Reference,Product Name,Quantity,Unit of Measure,BoM Refer
 ,> ,DC-LB0178,"[DC-LB0178] Taz Pro NA Serial Number Sticker, Tamper Evident",1,PCE,,,,MyAssetTag.com,,"pkg, 100",0.00 USD/PCE,0.00 USD
 ,> ,EL-MS0523,[EL-MS0523] Power Connector Heavy Duty Retention Clip PP15/45,1,PCE,,Anderson Power Products,879-110G68,Sager Electronics,110G68,PCE,0.45 USD/PCE,0.45 USD
 ,> ,HD-BT0157,"[HD-BT0157] Black-Oxide Class 12.9 Socket Head Cap Screw, Alloy Steel, M3 Thread, 8mm Length, 0.50mm Pitch",2,PCE,,,,Hardware Speciality,DIN912-12.9-3-8,PCE,0.03 USD/PCE,0.06 USD
-,,,,,,,,,,,,Total BoM Price:,"1,551.49 USD"
+,,,,,,,,,,,,Total BoM Price:,"1,551.56 USD"
