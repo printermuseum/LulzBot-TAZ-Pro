@@ -65,7 +65,7 @@ M190 S51 ; wait for bed to reach printing temp
 G1 Z2 E0 F75 ; prime tiny bit of filament into the nozzle
 M117 TAZ 6 Printing... ; progress indicator message on LCD
 
-
+M83 ;relative extrusion mode
 G92 E0
 G1 F240 E-2
 ;LAYER_COUNT:101
@@ -343,7 +343,7 @@ G1 F240 E-2
 
 
 G92 E0
-M83 ;relative extrusion mode
+
 G1 F240 E-2
 ;LAYER_COUNT:101
 ;LAYER:0
