@@ -63,7 +63,7 @@ M109 R235 ; wait for extruder to reach printing temp
 M190 S51 ; wait for bed to reach printing temp
 G1 Z2 E0 F75 ; prime tiny bit of filament into the nozzle
 M117 TAZ 6 Printing... ; progress indicator message on LCD
-
+M83 ;relative extrusion mode
 G92 E0
 G0 F2400 X15.114 Y11.807 Z0.4
 ;TYPE:SKIRT
@@ -434,7 +434,7 @@ G0 X18.587 Y14.648
 
 G92 E0
 M221 S100
-M83 ;relative extrusion mode
+
 ;LAYER_COUNT:16
 ;LAYER:0
 M107
