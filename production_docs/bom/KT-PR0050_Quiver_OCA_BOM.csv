@@ -252,7 +252,7 @@ BoM Name,Level,Product Reference,Product Name,Quantity,Unit of Measure,BoM Refer
 ,> > > > ,HD-BT0073,"[HD-BT0073] Class 10.9 Stl Button Head Socket Cap Screw M5 Size, 10 Mm Length, .8 Mm Pitch ",17,PCE,,,,Hardware Speciality,ISO7380-10.9-5-10,PCE,0.03 USD/PCE,0.54 USD
 ,> > > > ,HD-BT0104,"[HD-BT0104] M3 x 8 Bolt, BHCS, SST ",2,PCE,,,MB2510008A20000,Hardware Speciality,ISO7380-A2-3-8,PCE,0.02 USD/PCE,0.04 USD
 ,> > > > ,HD-BT0128,"[HD-BT0128] M3 x 6 Bolt, FHCS Black-Oxide",4,PCE,,,40921,Hardware Speciality,DIN7991-10.9-3-6,PCE,0.03 USD/PCE,0.10 USD
-,> > > > ,HD-BT0148,"[HD-BT0148] Class 10.9 Steel Button-Head Socket Cap Screw, M3 Size, 10 mm Length, .5 mm Pitch",39,PCE,,,91239A115,Hardware Speciality,ISO7380-10.9-3-10,PCE,0.02 USD/PCE,0.86 USD
+,> > > > ,HD-BT0148,"[HD-BT0148] Class 10.9 Steel Button-Head Socket Cap Screw, M3 Size, 10 mm Length, .5 mm Pitch",41,PCE,,,91239A115,Hardware Speciality,ISO7380-10.9-3-10,PCE,0.02 USD/PCE,0.90 USD
 ,> > > > ,HD-EX0062,"[HD-EX0062] T-Slot Aluminum Frame TPW, Extrusion 20mm x 20mm x 500mm,Tapped M5x0.8 on Both Ends, Black (Ends free of anodize) ",2,PCE,,T-slot,2020M 2 Tap ,In-Position Technologies,2020M 2 Tap ,PCE,6.89 USD/PCE,13.78 USD
 ,> > > > ,HD-MS0033,"[HD-MS0033] GT2, 16 Teeth, timing pulley, AL",1,PCE,,,,"B & B Manufacturing, Inc",16-2P06M6CA5,PCE,2.90 USD/PCE,2.90 USD
 ,> > > > ,HD-MS0411,[HD-MS0411] 625-2RS Premium Two Side Rubber Sealed Bearing ABEC3,1,PCE,,,,JSB Great Bearings,625-2RS V2+,PCE,0.70 USD/PCE,0.70 USD
@@ -748,4 +748,4 @@ BoM Name,Level,Product Reference,Product Name,Quantity,Unit of Measure,BoM Refer
 ,> > > ,HD-MS0531,"[HD-MS0531] Scotch-Brite, Light Cleansing Pad, 7445B - 9 x 6"", White",1,PCE,,,,Amazon,,"pkg, 20",3.33 USD/PCE,3.33 USD
 ,> > ,SH-PG0005,"[SH-PG0005] 3 x 5"" 2 Mil Reclosable Polypropylene Bags",1,PCE,,,,Uline,S-1293,"pkg, 1000",0.02 USD/PCE,0.02 USD
 ,> ,DC-LB0178,"[DC-LB0178] Taz Pro NA Serial Number Sticker, Tamper Evident",1,PCE,,,,MyAssetTag.com,,"pkg, 100",0.00 USD/PCE,0.00 USD
-,,,,,,,,,,,,Total BoM Price:,"1,576.78 USD"
+,,,,,,,,,,,,Total BoM Price:,"1,576.82 USD"
