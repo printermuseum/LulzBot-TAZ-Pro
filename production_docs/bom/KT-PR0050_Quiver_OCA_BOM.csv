@@ -38,12 +38,14 @@ BoM Name,Level,Product Reference,Product Name,Quantity,Unit of Measure,BoM Refer
 ,> > > > ,EL-HR0144,"[EL-HR0144] Filament Sensor Harness, Assembled",1,PCE,,,,CCX Corp.(DO NOT USE),,PCE,11.07 USD/PCE,11.07 USD
 ,> > > > > ,EL-MS0059,[EL-MS0059] Molex-CONN TERM FEMALE 22-24AWG TIN Reels of 20K,6,PCE,,Molex,16-02-0086 ,TTI Global Distribution,16-02-0086,PCE,0.02 USD/PCE,0.10 USD
 ,> > > > > ,EL-MS0205,[EL-MS0205] Molex-CONN TERM MALE 22-24AWG TIN - Reels of 20K,5,PCE,,Molex,16-02-0107,TTI Global Distribution,16-02-0107,PCE,0.02 USD/PCE,0.09 USD
-,> > > > > ,EL-MS0247,"[EL-MS0247] Heat Shrink Tubing – 0.19-0.09 – Black, 100'",250,mm,,3M,88-01870,Electronics Distributors Corp.,88-01870,"PCE, 100'",0.00 USD/mm,0.18 USD
+,> > > > > ,EL-MS0247,"[EL-MS0247] Heat Shrink Tubing – 0.19-0.09 – Black, 100'",230,mm,,3M,88-01870,Electronics Distributors Corp.,88-01870,"PCE, 100'",0.00 USD/mm,0.17 USD
 ,> > > > > ,EL-MS0416,"[EL-MS0416] Solder Sleeve B155-9002, Clear 0.105"" one step",2,PCE,,TE Connectivity,B-155-9002,TTI Global Distribution,B-155-9002,PCE,0.29 USD/PCE,0.58 USD
-,> > > > > ,EL-WR0099,[EL-WR0099] Shielded 22AWG UL2464 4 COND,1200,cm,,,,Allcable,C0762A.41.10,"ft, 1000",0.01 USD/cm,12.13 USD
+,> > > > > ,EL-WR0099,[EL-WR0099] Shielded 22AWG UL2464 4 COND,120,cm,,,,Allcable,C0762A.41.10,"ft, 1000",0.00 USD/mm,1.21 USD
 ,> > > > > ,EL-WR0157,"[EL-WR0157] SELF-WRAPPING BRAIDED SLEEVING - 1/4"" - BLACK - 200 FT SPOOL ",1120,mm,,,,Allcable,F6N0.25BK ,"ft, 200",0.00 USD/mm,2.65 USD
 ,> > > > > ,PC-CN0003,[PC-CN0003] Molex - CONN HOUSING 3POS .100 W/LATCH,2,PCE,,Molex,50-57-9403,TTI Global Distribution,0050579403,PCE,0.06 USD/PCE,0.12 USD
 ,> > > > > ,PC-CN0119,[PC-CN0119] CONN HOUSING MALE 6POS .100,1,PCE,,Molex,70107-0005,Sager Electronics,,PCE,0.37 USD/PCE,0.37 USD
+,> > > > > ,EL-WR0103,[EL-WR0103] 24AWG Stranded – Red,31.6,cm,,,,Allcable,HU1569247RD,"ft, 1000",0.00 USD/mm,0.02 USD
+,> > > > > ,EL-WR0105,[EL-WR0105] 24AWG Stranded – Black,31.6,cm,,,,Allcable,HU1569247BK,"ft, 1000",0.00 USD/mm,0.02 USD
 ,> > > > ,EL-HR0143,"[EL-HR0143] Y-Z Harness, Assembled",1,PCE,,,,"FOYE, LLC",,PCE,11.91 USD/PCE,11.91 USD
 ,> > > > > ,EL-MS0205,[EL-MS0205] Molex-CONN TERM MALE 22-24AWG TIN - Reels of 20K,16,PCE,,Molex,16-02-0107,TTI Global Distribution,16-02-0107,PCE,0.02 USD/PCE,0.30 USD
 ,> > > > > ,PC-CN0057,[PC-CN0057] Male 16 pin Molex Connector Housing,1,PCE,,,70107-0015,Sager Electronics,70107-0015,PCE,0.63 USD/PCE,0.63 USD
@@ -60,7 +62,7 @@ BoM Name,Level,Product Reference,Product Name,Quantity,Unit of Measure,BoM Refer
 ,> > > > ,EL-HR0149,"[EL-HR0149] CB Y-Z Harness, Assembled",1,PCE,,,,"FOYE, LLC",,PCE,8.02 USD/PCE,8.02 USD
 ,> > > > > ,EL-WR0099,[EL-WR0099] Shielded 22AWG UL2464 4 COND,75,cm,,,,Allcable,C0762A.41.10,"ft, 1000",0.00 USD/mm,0.76 USD
 ,> > > > > ,EL-MS0434,"[EL-MS0434] Heat Shrink Tubing – 0.19-0.09 – Red, 250'",25,mm,,,88-01872 ,Electronics Distributors Corp.,88-01872 ,"ft, 250",0.00 USD/mm,0.02 USD
-,> > > > > ,EL-MS0062,[EL-MS0062] MOLEX-CONN HOUSING 4POS .100 W/LATCH,3,PCE,,,050579404,Sager Electronics,050579404,PCE,0.06 USD/PCE,0.17 USD
+,> > > > > ,EL-MS0062,[EL-MS0062] MOLEX-CONN HOUSING 4POS .100 W/LATCH,3,PCE,,,050579404,Sager Electronics,050579404,PCE,0.06 USD/PCE,0.18 USD
 ,> > > > > ,PC-CN0058,[PC-CN0058] Female 16 pin Molex connector housing,1,PCE,,,50-57-9416,TTI Global Distribution,50-57-9416,PCE,0.33 USD/PCE,0.33 USD
 ,> > > > > ,EL-WR0105,[EL-WR0105] 24AWG Stranded – Black,46.5,cm,,,,Allcable,HU1569247BK,"ft, 1000",0.00 USD/mm,0.04 USD
 ,> > > > > ,EL-MS0141,[EL-MS0141] Term Ring Non Ins 26-22AWG #4  Order Bulk Only,3,PCE,,Panduit,P22-4R-M,TTI Global Distribution,P22-4R-M,PCE,0.06 USD/PCE,0.18 USD
@@ -84,7 +86,7 @@ BoM Name,Level,Product Reference,Product Name,Quantity,Unit of Measure,BoM Refer
 ,> > > > > ,EL-MS0497,[EL-MS0497] CONN SPADE TERM 16-22AWG #6 RED,1,PCE,,TE Connectivity,2-34541-1,TTI Global Distribution,2-34541-1,PCE,0.10 USD/PCE,0.10 USD
 ,> > > > ,EL-HR0153,"[EL-HR0153] CB Extruder Sensor Harness, Assembled",1,PCE,,,,CCX Corp.(DO NOT USE),,PCE,15.69 USD/PCE,15.69 USD
 ,> > > > > ,EL-MS0141,[EL-MS0141] Term Ring Non Ins 26-22AWG #4  Order Bulk Only,3,PCE,,Panduit,P22-4R-M,TTI Global Distribution,P22-4R-M,PCE,0.06 USD/PCE,0.18 USD
-,> > > > > ,EL-MS0062,[EL-MS0062] MOLEX-CONN HOUSING 4POS .100 W/LATCH,3,PCE,,,050579404,Sager Electronics,050579404,PCE,0.06 USD/PCE,0.17 USD
+,> > > > > ,EL-MS0062,[EL-MS0062] MOLEX-CONN HOUSING 4POS .100 W/LATCH,3,PCE,,,050579404,Sager Electronics,050579404,PCE,0.06 USD/PCE,0.18 USD
 ,> > > > > ,EL-MS0059,[EL-MS0059] Molex-CONN TERM FEMALE 22-24AWG TIN Reels of 20K,46,PCE,,Molex,16-02-0086 ,TTI Global Distribution,16-02-0086,PCE,0.02 USD/PCE,0.74 USD
 ,> > > > > ,PC-CN0032,[PC-CN0032] Term Block Plug 2POS STR 5.08MM,3,PCE,,Molex,0395300002,TTI Global Distribution,0395300002,PCE,0.41 USD/PCE,1.22 USD
 ,> > > > > ,EL-MS0362,[EL-MS0362] 24 AWG 6.0mm Pin Length Single Wire - Insulated Ferrule,3,PCE,,Panduit,FSD73-6-D,Digi-Key Corp,FSD74-8-D,PCE,0.18 USD/PCE,0.53 USD
@@ -719,20 +721,15 @@ BoM Name,Level,Product Reference,Product Name,Quantity,Unit of Measure,BoM Refer
 ,> > ,AS-PK0037,"[AS-PK0037] Polylite Sample Kit, TAZ Pro",1,PCE,,,,,,,,
 ,> > > ,RM-PL0134,"[RM-PL0134] PolyLite PLA LulzBot Green,  2.85mm 3kg Reel – Polymaker",0.01,"Reel, 3kg",,JF Polymers (Suzhou) Co. Ltd ,,JF Polymers (Suzhou) Co. Ltd ,,"Reel, 3kg","30.00 USD/Reel, 3kg",0.22 USD
 ,,,,,,,,,Polymaker N. America,,"Reel, 3kg","30.00 USD/Reel, 3kg",0.22 USD
-,> > > ,RM-PL0137,[RM-PL0137] PolyLite PLA True Black  2.85mm 3kg Reel – Polymaker,0.01,"Reel, 3kg",,JF Polymers (Suzhou) Co. Ltd ,,JF Polymers (Suzhou) Co. Ltd ,,"Reel, 3kg","30.00 USD/Reel, 3kg",0.22 USD
+,> > > ,RM-PL0121,"[RM-PL0121] PolyLite PLA True Black,  2.85mm 1kg Reel - Polymaker",0.03,"Reel, 1kg",,JF Polymers (Suzhou) Co. Ltd ,,JF Polymers (Suzhou) Co. Ltd ,,"Reel, 1kg","10.30 USD/Reel, 1kg",0.23 USD
 ,> > > ,SH-PG0030,[SH-PG0030] 8X10 2MIL RECLOSABLE BAG 1M/CT,1,PCE,,,,Uline,S-1700,"pkg, 1000",0.05 USD/PCE,0.05 USD
+,> > > ,DC-LB0187,[DC-LB0187] Label - TAZ Filament Sample Bags,1,PCE,,,,Sticker Giant,,PCE,0.20 USD/PCE,0.20 USD
 ,> > ,SH-PG0083,"[SH-PG0083] 9 x 12"" 8 Mil Reclosable Bags",1,PCE,,,,Uline,S-13440,"pkg, 500",0.29 USD/PCE,0.29 USD
 ,> ,SH-PG0019,"[SH-PG0019] Avery® White Shipping Labels for Laser Printers with TrueBlock Technology, 2 Inches x 4 Inches (5963)",1,PCE,,,S-3845,Amazon,B00006HP6D ,"pkg, 2500",0.02 USD/PCE,0.02 USD
 ,> ,DC-LB0174,[DC-LB0174] P65 Warning Label,1,PCE,,,,Amazon,B07G4KF2P2 ,PCE,13.29 USD/PCE,13.29 USD
 ,> ,SH-BX0498,[SH-BX0498] TAZ - Product Box,1,PCE,,,,"Preferred Packaging Products, Inc. ",SH-BX0498,PCE,7.67 USD/PCE,7.67 USD
 ,> ,DC-MS0079,"[DC-MS0079] EC Declaration of Conformity, TAZ Pro",1,PCE,,,,Coren Printing Inc.,,PCE,0.19 USD/PCE,0.19 USD
 ,> ,DC-MS0080,"[DC-MS0080] Safety Warnings sheet, TAZ Pro",1,PCE,,,,Coren Printing Inc.,,PCE,0.10 USD/PCE,0.10 USD
-,> ,DC-MS0081,"[DC-MS0081] Y-Axis Quality Assurance Record, TAZ Pro",1,PCE,,,,Coren Printing Inc.,,PCE,0.19 USD/PCE,0.19 USD
-,> ,DC-MS0083,"[DC-MS0083] Filament Sensory Assembly Quality Assurance Record, TAZ Pro",1,PCE,,,,Coren Printing Inc.,,PCE,0.19 USD/PCE,0.19 USD
-,> ,DC-MS0084,"[DC-MS0084] Control Box Quality Assurance Record, TAZ Pro",1,PCE,,,,Coren Printing Inc.,,PCE,0.19 USD/PCE,0.19 USD
-,> ,DC-MS0085,"[DC-MS0085] Tool Head Quality Assurance Record, TAZ Pro",1,PCE,,,,Coren Printing Inc.,,PCE,0.19 USD/PCE,0.19 USD
-,> ,DC-MS0086,"[DC-MS0086] Frame Quality Assurance Record, TAZ Pro",1,PCE,,,,Coren Printing Inc.,,PCE,0.19 USD/PCE,0.19 USD
-,> ,DC-MS0087,"[DC-MS0087] Final Quality Assurance Record, TAZ Pro",1,PCE,,,,Coren Printing Inc.,,PCE,0.59 USD/PCE,0.59 USD
 ,> ,DC-MS0088,"[DC-MS0088] Packing List, TAZ Pro",1,PCE,,,,Coren Printing Inc.,,PCE,0.19 USD/PCE,0.19 USD
 ,> ,DC-LB0183,[DC-LB0183] TAZ-Pro Certification Sticker,1,PCE,,,,MyAssetTag.com,,PCE,1.32 USD/PCE,1.32 USD
 ,> ,DC-LB0063,[DC-LB0063] Modification Warning Insert Modification 2.75 x 8.5 on 100 lb. Astrobright Lift Off Lemon Very Bright,1,PCE,,,,Coren Printing Inc.,,PCE,0.09 USD/PCE,0.09 USD
@@ -748,4 +745,4 @@ BoM Name,Level,Product Reference,Product Name,Quantity,Unit of Measure,BoM Refer
 ,> > > ,HD-MS0531,"[HD-MS0531] Scotch-Brite, Light Cleansing Pad, 7445B - 9 x 6"", White",1,PCE,,,,Amazon,,"pkg, 20",3.33 USD/PCE,3.33 USD
 ,> > ,SH-PG0005,"[SH-PG0005] 3 x 5"" 2 Mil Reclosable Polypropylene Bags",1,PCE,,,,Uline,S-1293,"pkg, 1000",0.02 USD/PCE,0.02 USD
 ,> ,DC-LB0178,"[DC-LB0178] Taz Pro NA Serial Number Sticker, Tamper Evident",1,PCE,,,,MyAssetTag.com,,"pkg, 100",0.00 USD/PCE,0.00 USD
-,,,,,,,,,,,,Total BoM Price:,"1,576.82 USD"
+,,,,,,,,,,,,Total BoM Price:,"1,564.63 USD"
