@@ -147,7 +147,8 @@ M82					  ; set to absolute mode
 M400                                      ; clear buffer
 M117 TAZ Printing...                      ; LCD status message
 
-M220 S150                                 ; Increase speed of print
+M220 S125                                 ; Increase speed of print
+M425 F1 S0                                ; Enable backlash throughout the whole print
 
 G92 E0
 G1 F900 E-2
@@ -1669,7 +1670,7 @@ G0 F10800 X156.533 Y121.177 Z1.4
 ;TIME_ELAPSED:522.974656
 
 T1
-G92 E13.00217
+G92 E27.70884
 M105
 M109 S225
 M104 T0 S175
