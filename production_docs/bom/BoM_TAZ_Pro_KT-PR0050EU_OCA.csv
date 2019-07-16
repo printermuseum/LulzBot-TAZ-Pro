@@ -1,7 +1,7 @@
 ,,,,,,,,,,,,,
 BoM Name,Level,Product Reference,Product Name,Quantity,Unit of Measure,BoM Reference,Manufacturer,Manufacturer Ref.,Distributor,Distributor Ref.,Distr. UOM,Price per Unit,Price per BoM Qty
-"LulzBot TAZ 3D Printer, PRO Boxed for Retail, NA",,KT-PR0050NA,"LulzBot TAZ 3D Printer, PRO Boxed for Retail, NA",1,PCE,CO0047 6/26/2019,,,,,,,
-,> ,AS-PR0148,"[AS-PR0148] Taz Pro, Calibrated",1,PCE,CO0047 6/26/2019,,,,,,,
+"LulzBot TAZ 3D Printer, PRO Boxed for Retail, EU",,KT-PR0050EU,"LulzBot TAZ 3D Printer, PRO Boxed for Retail, EU",1,PCE,CO0064- Updated 7/8/19,,,,,,,
+,> ,AS-PR0148,"[AS-PR0148] Taz Pro, Calibrated",1,PCE,CO0064- Updated 7/8/19,,,,,,,
 ,> > ,AS-PR0147,[AS-PR0147] Final Assembly,1,PCE,,,,,,,,
 ,> > > ,AS-PR0120,[AS-PR0120] Control Box Assembly,1,PCE,,,,,,,,
 ,> > > > ,AS-PR0118,[AS-PR0118] TouchScreen Assembly,1,PCE,,,,,,,,
@@ -193,7 +193,7 @@ BoM Name,Level,Product Reference,Product Name,Quantity,Unit of Measure,BoM Refer
 ,> > > > ,HD-BT0234,"[HD-BT0234] 316 Stainless Steel, Button Head - M3 x 0.5mm Thread, 10mm Long",1,PCE,,,,Hardware Speciality,ISO7380A4-3-10,PCE,0.04 USD/PCE,0.04 USD
 ,> > > > ,HD-MS0058,"[HD-MS0058] Wire Tie, 8"" Black, pk 1000",6,PCE,,,APU-08-18-0-M,Electronics Distributors Corp.,17-01125,"pkg, 1000",0.02 USD/PCE,0.11 USD
 ,> > > > ,HD-MS0249,"[HD-MS0249] UV-Resistant Cable Tie Holder, Adhesive Back/Screw Mount, 4-Way, for.18"" Maximum Tie, Black",6,PCE,,,56-07035,Hardware Speciality,ABM100-AT-D0FTH-7A-RT-UVB-M,"pkg, 500",0.00 USD/PCE,0.01 USD
-,> > > > ,EL-PS0031,"[EL-PS0031] AC-DC POWER SUPPLY, Enclosed with Fan, 500 W, Single Output, 24 V@21 A ",1,PCE,,Mean Well,RSP-500-24,Sager Electronics,RSP-500-24,PCE,61.00 USD/PCE,61.00 USD
+,> > > > ,EL-PS0031,"[EL-PS0031] AC-DC POWER SUPPLY, Enclosed with Fan, 500 W, Single Output, 24 V@21 A ",1,PCE,,Mean Well,RSP-500-24,Sager Electronics,RSP-500-24,PCE,66.95 USD/PCE,66.95 USD
 ,> > > > ,HD-BT0116,"[HD-BT0116] Black Alloy Steel Flat-Head Socket Cap Screw, Class 10.9, M3 Size, 10mm Length, .50mm Pitch",2,PCE,,,,Hardware Speciality,DIN7991-10.9-3-10,PCE,0.03 USD/PCE,0.05 USD
 ,> > > ,DC-LB0154,[DC-LB0154] Caution Hot Sticker,2,PCE,,,,,,,,
 ,> > > ,HD-BT0225,"[HD-BT0225] 316 Stainless Steel Button Head Hex Drive Screws, M5 x 0.8mm Thread, 10mm Long",1,PCE,,,,Hardware Speciality,ISO7380-A4-5-10,"pkg, 100",0.07 USD/PCE,0.07 USD
@@ -686,13 +686,10 @@ BoM Name,Level,Product Reference,Product Name,Quantity,Unit of Measure,BoM Refer
 ,> > ,HD-BT0082,"[HD-BT0082] Metric 18-8 SS Flat Head Socket Cap Screw M3 Size, 16mm Length, .50mm Pitch",4,PCE,,,,Hardware Speciality,DIN7991A2-3-16,PCE,0.02 USD/PCE,0.10 USD
 ,> > ,HD-MS0287,"[HD-MS0287] Metric 18-8 Stainless Steel Unthreaded Spacer, 8mm OD, 10mm Length, M3 Screw Size",4,PCE,,,,Hardware Speciality,M0599-3-SS,PCE,0.46 USD/PCE,1.84 USD
 ,> > ,PP-MP0082,"[PP-MP0082] Bed Leveling Washer, 303 SST",4,PCE,,,,"Precision Metal Manufacturing, LLC",,PCE,0.92 USD/PCE,3.68 USD
-,> ,AS-PK0039,"[AS-PK0039] Quick Start Quide kit, TAZ Pro",1,PCE,CO0047 6/26/2019,,,,,,,
-,> > ,SH-PG0084,"[SH-PG0084] 6 x 10"" 6 Mil Reclosable Bags",1,PCE,,,,Uline,S-17767,"pkg, 1000",0.18 USD/PCE,0.18 USD
-,> > ,DC-LB0095,"[DC-LB0095] LulzBot Logo Sticker, 3 - Inch",1,PCE,,,,Sticker Giant,,PCE,0.25 USD/PCE,0.25 USD
-,> > ,DC-MN0019,"[DC-MN0019] Quick Start Guide, TAZ Pro",1,PCE,,,,Coren Printing Inc.,,PCE,2.55 USD/PCE,2.55 USD
-,> > ,DC-MS0076,[DC-MS0076] Cura Update Insert Card 02,1,PCE,,,,Coren Printing Inc.,,PCE,0.13 USD/PCE,0.13 USD
-,> ,SH-PG0069,"[SH-PG0069] 3M 8898 Economy Strapping Tape - 1⁄2"" x 60 yards",700,mm,CO0047 6/26/2019,,,"Preferred Packaging Products, Inc. ",RG-300 .5”,"yd, 60",0.00 USD/mm,0.02 USD
-,> ,AS-PK0038,"[AS-PK0038] Accessories kit, TAZ Pro",1,PCE,CO0047 6/26/2019,,,,,,,
+,> > ,EL-CA0063,[EL-CA0063] 6ft Tripp Lite - USB 2.0 A/B Gold Device Cable Ferrite Chokes A Male B Male,1,PCE,,,U023-006,Electronics Distributors Corp.,U023-006,PCE,3.21 USD/PCE,3.21 USD
+,> ,EL-CA0031,[EL-CA0031] 6ft 18AWG England Power Cord Cable - H05VV-F NEMA C13 - Black ,1,PCE,CO0064- Updated 7/8/19,,,Linvox,21071H518.2,PCE,2.14 USD/PCE,2.14 USD
+,> ,EL-CA0032,[EL-CA0032] 6ft 18AWG European Power Cord Cable - H05VV-F NEMA C13 - Black,1,PCE,CO0064- Updated 7/8/19,,,Linvox,2171H576,PCE,1.30 USD/PCE,1.30 USD
+,> ,AS-PK0038,"[AS-PK0038] Accessories kit, TAZ Pro",1,PCE,CO0064- Updated 7/8/19,,,,,,,
 ,> > ,EL-MS0523,[EL-MS0523] Power Connector Heavy Duty Retention Clip PP15/45,1,PCE,,Anderson Power Products,879-110G68,Sager Electronics,110G68,PCE,0.45 USD/PCE,0.45 USD
 ,> > ,HD-BT0157,"[HD-BT0157] Black-Oxide Class 12.9 Socket Head Cap Screw, Alloy Steel, M3 Thread, 8mm Length, 0.50mm Pitch",2,PCE,,,,Hardware Speciality,DIN912-12.9-3-8,PCE,0.03 USD/PCE,0.06 USD
 ,> > ,PP-IS0083,[PP-IS0083] Idler Clamp Right with Inserts,1,PCE,,,,,,,,
@@ -700,7 +697,7 @@ BoM Name,Level,Product Reference,Product Name,Quantity,Unit of Measure,BoM Refer
 ,> > > ,PP-GP0428,[PP-GP0428] Idler Tube Clamp Right,1,PCE,,,,,,,,
 ,> > > > ,RM-AB0105,"[RM-AB0105] Chroma Strand ABS Filament, Black 2.85mm, 5 lb reel ",0.0015,"Reel, 5lb",,,,"Chroma Strand Labs, LLC",,"Reel, 5lb","45.00 USD/Reel, 5lb",0.07 USD
 ,> > ,SH-PG0002,"[SH-PG0002] 3 x 4"" 2 Mil Reclosable Polypropylene Bags",1,PCE,,,S-1292,Uline,S-1292,"pkg, 1000",0.02 USD/PCE,0.02 USD
-,> ,AS-PK0029,[AS-PK0029] Universal Tool Kit,1,PCE,CO0047 6/26/2019,,,,,,,
+,> ,AS-PK0029,[AS-PK0029] Universal Tool Kit,1,PCE,CO0064- Updated 7/8/19,,,,,,,
 ,> > ,AS-PK0010,[AS-PK0010] 90 mm wiper pad set,1,"PCE, 90mm, 5 pack",,,,,,,,
 ,> > > ,AS-PR0023,[AS-PR0023] 90mm Cut wiper pad,5,"PCE, 90mm",,,,,,,,
 ,> > > > ,HD-MS0550,"[HD-MS0550] Synthetic Felt Plain Backing, 1"" Wide, 1/4"" Thick - 50 ft",600,inch(es),,,,McMaster-Carr,88085K311,"ft, 50",0.04 USD/inch(es),24.00 USD
@@ -722,31 +719,39 @@ BoM Name,Level,Product Reference,Product Name,Quantity,Unit of Measure,BoM Refer
 ,> > ,TL-HD0050,"[TL-HD0050] 6"" Long Nose Pliers",1,PCE,,,,Electronics Distributors Corp.,,PCE,2.60 USD/PCE,2.60 USD
 ,> > ,TL-HD0468,[TL-HD0468] 7 pc Long Arm Ball Hex Key Wrench Set (Metric) - Red,1,PCE,,Bondhus,03-HD468,Electronics Distributors Corp.,03-HD0468,PCE,5.49 USD/PCE,5.49 USD
 ,> > ,TL-MS0572,[TL-MS0572] Tool bag / Travel Organizer Case,1,PCE,,"Specialty Incentives, Inc",0011-68,"Specialty Incentives, Inc",0011-68,PCE,10.15 USD/PCE,10.15 USD
-,> ,SH-PG0131,"[SH-PG0131] #260 White Reinforced Gummed Tape with LulzBot Printed Logo, 10 Pack",3660,mm,CO0047 6/26/2019,"Preferred Packaging Products, Inc. ",0815,"Preferred Packaging Products, Inc. ",0815,Roll 450' - 10pk,0.00 USD/mm,0.35 USD
-,> ,AS-PK0037,"[AS-PK0037] Polylite Sample Kit, TAZ Pro",1,PCE,CO0047 6/26/2019,,,,,,,
-,> > ,DC-LB0187,[DC-LB0187] Label - TAZ Filament Sample Bags,1,PCE,,,,Sticker Giant,,PCE,0.20 USD/PCE,0.20 USD
-,> > ,RM-PL0121,"[RM-PL0121] PolyLite PLA True Black,  2.85mm 1kg Reel - Polymaker",0.03,"Reel, 1kg",,JF Polymers (Suzhou) Co. Ltd ,,JF Polymers (Suzhou) Co. Ltd ,,"Reel, 1kg","10.30 USD/Reel, 1kg",0.23 USD
-,> > ,RM-PL0134,"[RM-PL0134] PolyLite PLA LulzBot Green,  2.85mm 3kg Reel – Polymaker",0.01,"Reel, 3kg",,JF Polymers (Suzhou) Co. Ltd ,,JF Polymers (Suzhou) Co. Ltd ,,"Reel, 3kg","30.00 USD/Reel, 3kg",0.22 USD
-,> > ,SH-PG0030,[SH-PG0030] 8X10 2MIL RECLOSABLE BAG 1M/CT,1,PCE,,,,Uline,S-1700,"pkg, 1000",0.05 USD/PCE,0.05 USD
+,> ,AS-PK0035,"[AS-PK0035] Documentation Bag, TAZ Pro",1,PCE,CO0064- Updated 7/8/19,,,,,,,
+,> > ,AS-PK0037,"[AS-PK0037] Polylite Sample Kit, TAZ Pro",1,PCE,,,,,,,,
+,> > > ,DC-LB0187,[DC-LB0187] Label - TAZ Filament Sample Bags,1,PCE,,,,Sticker Giant,,PCE,0.20 USD/PCE,0.20 USD
+,> > > ,RM-PL0121,"[RM-PL0121] PolyLite PLA True Black,  2.85mm 1kg Reel - Polymaker",0.03,"Reel, 1kg",,JF Polymers (Suzhou) Co. Ltd ,,Polymaker N. America,,"Reel, 1kg","13.05 USD/Reel, 1kg",0.29 USD
+,> > > ,RM-PL0134,"[RM-PL0134] PolyLite PLA LulzBot Green,  2.85mm 3kg Reel – Polymaker",0.01,"Reel, 3kg",,JF Polymers (Suzhou) Co. Ltd ,,Polymaker N. America,,"Reel, 3kg","38.28 USD/Reel, 3kg",0.28 USD
+,> > > ,SH-PG0030,[SH-PG0030] 8X10 2MIL RECLOSABLE BAG 1M/CT,1,PCE,,,,Uline,S-1700,"pkg, 1000",0.05 USD/PCE,0.05 USD
+,> > > ,SH-PG0083,"[SH-PG0083] 9 x 12"" 8 Mil Reclosable Bags",1,PCE,,,,Uline,S-13440,"pkg, 500",0.29 USD/PCE,0.29 USD
 ,> > ,SH-PG0083,"[SH-PG0083] 9 x 12"" 8 Mil Reclosable Bags",1,PCE,,,,Uline,S-13440,"pkg, 500",0.29 USD/PCE,0.29 USD
-,> ,SH-PG0019,"[SH-PG0019] Avery® White Shipping Labels for Laser Printers with TrueBlock Technology, 2 Inches x 4 Inches (5963)",1,PCE,CO0047 6/26/2019,,S-3845,Amazon,B00006HP6D ,"pkg, 2500",0.02 USD/PCE,0.02 USD
-,> ,DC-LB0174,[DC-LB0174] P65 Warning Label,1,PCE,CO0047 6/26/2019,,,Amazon,B07G4KF2P2 ,PCE,13.29 USD/PCE,13.29 USD
-,> ,SH-BX0498,[SH-BX0498] TAZ - Product Box,1,PCE,CO0047 6/26/2019,,,"Preferred Packaging Products, Inc. ",SH-BX0498,PCE,7.67 USD/PCE,7.67 USD
-,> ,DC-MS0079,"[DC-MS0079] EC Declaration of Conformity, TAZ Pro",1,PCE,CO0047 6/26/2019,,,Coren Printing Inc.,,PCE,0.19 USD/PCE,0.19 USD
-,> ,DC-MS0080,"[DC-MS0080] Safety Warnings sheet, TAZ Pro",1,PCE,CO0047 6/26/2019,,,Coren Printing Inc.,,PCE,0.10 USD/PCE,0.10 USD
-,> ,DC-MS0088,"[DC-MS0088] Packing List, TAZ Pro",1,PCE,CO0047 6/26/2019,,,Coren Printing Inc.,,PCE,0.19 USD/PCE,0.19 USD
-,> ,DC-LB0183,[DC-LB0183] TAZ-Pro Certification Sticker,1,PCE,CO0047 6/26/2019,,,MyAssetTag.com,,PCE,1.32 USD/PCE,1.32 USD
-,> ,DC-LB0063,[DC-LB0063] Modification Warning Insert Modification 2.75 x 8.5 on 100 lb. Astrobright Lift Off Lemon Very Bright,1,PCE,CO0047 6/26/2019,,,Coren Printing Inc.,,PCE,0.09 USD/PCE,0.09 USD
-,> ,DC-LB0118,[DC-LB0118] Save your TAZ Packaging Sticker,1,PCE,CO0047 6/26/2019,,,MaverickLabel,,PCE,0.06 USD/PCE,0.06 USD
-,> ,EL-MS0543,"[EL-MS0543] USB Flash drive, 4gb, Green USB, black case, white letters",1,PCE,CO0047 6/26/2019,,,Amazon,,PCE,2.86 USD/PCE,2.86 USD
-,> ,SH-PA0060,"[SH-PA0060] TazPro, Top Endcap Foam, 1.7 lb. Density Polyethylene Foam, Black",1,PCE,CO0047 6/26/2019,,,"Preferred Packaging Products, Inc. ",SH-PA0060,PCE,14.23 USD/PCE,14.23 USD
-,> ,SH-PA0061,"[SH-PA0061] TazPro, Bottom Endcap Foam, 1.7# Density Polyethylene Foam, Black",1,PCE,CO0047 6/26/2019,,,"Preferred Packaging Products, Inc. ",SH-PA0061,PCE,14.23 USD/PCE,14.23 USD
-,> ,SH-PA0062,"[SH-PA0062] TazPro, Print Head Stabilizer Foam, 1.7# Density Polyethylene Foam, Black - Part A",1,PCE,CO0047 6/26/2019,,,"Preferred Packaging Products, Inc. ",SH-PA0062,PCE,3.57 USD/PCE,3.57 USD
-,> ,SH-PA0063,"[SH-PA0063] TazPro, Corrugated Sleeve",1,PCE,CO0047 6/26/2019,,,"Preferred Packaging Products, Inc. ",SH-PA0063,PCE,2.13 USD/PCE,2.13 USD
-,> ,SH-PA0064,"[SH-PA0064] TazPro, Print Head Stabilizer Foam, 1.7# Density Polyethylene Foam, Black - Part B",1,PCE,CO0047 6/26/2019,,,"Preferred Packaging Products, Inc. ",SH-PA0064,PCE,2.99 USD/PCE,2.99 USD
-,> ,AS-PK0036,[AS-PK0036] Scotch Brite Wiper Pad Set,1,"pkg, 5",CO0047 6/26/2019,,,,,,,
+,> ,AS-PK0036,[AS-PK0036] Scotch Brite Wiper Pad Set,1,"pkg, 5",CO0064- Updated 7/8/19,,,,,,,
 ,> > ,AS-PR0153,"[AS-PR0153] Treated Wiper Pad, 25 x 90mm, Standard Mount",5,PCE,,,,,,,,
 ,> > > ,HD-MS0531,"[HD-MS0531] Scotch-Brite, Light Cleansing Pad, 7445B - 9 x 6"", White",1,PCE,,,,WEBstaurant Store,39998,"pkg, 20",3.45 USD/PCE,3.45 USD
 ,> > ,SH-PG0005,"[SH-PG0005] 3 x 5"" 2 Mil Reclosable Polypropylene Bags",1,PCE,,,,Uline,S-1293,"pkg, 1000",0.02 USD/PCE,0.02 USD
-,> ,DC-LB0178,"[DC-LB0178] Taz Pro NA Serial Number Sticker, Tamper Evident",1,PCE,CO0047 6/26/2019,,,MyAssetTag.com,,"pkg, 100",0.00 USD/PCE,0.00 USD
-,,,,,,,,,,,,Total BoM Price:,"1,562.32 USD"
+,> ,AS-PK0039,"[AS-PK0039] Quick Start Quide kit, TAZ Pro",1,PCE,CO0064- Updated 7/8/19,,,,,,,
+,> > ,SH-PG0084,"[SH-PG0084] 6 x 10"" 6 Mil Reclosable Bags",1,PCE,,,,Uline,S-17767,"pkg, 1000",0.18 USD/PCE,0.18 USD
+,> > ,DC-LB0095,"[DC-LB0095] LulzBot Logo Sticker, 3 - Inch",1,PCE,,,,Sticker Giant,,PCE,0.25 USD/PCE,0.25 USD
+,> > ,DC-MN0019,"[DC-MN0019] Quick Start Guide, TAZ Pro",1,PCE,,,,Coren Printing Inc.,,PCE,2.55 USD/PCE,2.55 USD
+,> > ,DC-MS0076,[DC-MS0076] Cura Update Insert Card 02,1,PCE,,,,Coren Printing Inc.,,PCE,0.13 USD/PCE,0.13 USD
+,> ,SH-PG0069,"[SH-PG0069] 3M 8898 Economy Strapping Tape - 1⁄2"" x 60 yards",700,mm,CO0064- Updated 7/8/19,,,"Preferred Packaging Products, Inc. ",RG-300 .5”,"yd, 60",0.00 USD/mm,0.02 USD
+,> ,SH-PG0131,"[SH-PG0131] #260 White Reinforced Gummed Tape with LulzBot Printed Logo, 10 Pack",3660,mm,CO0064- Updated 7/8/19,"Preferred Packaging Products, Inc. ",0815,"Preferred Packaging Products, Inc. ",0815,Roll 450' - 10pk,0.00 USD/mm,0.35 USD
+,> ,SH-PG0019,"[SH-PG0019] Avery® White Shipping Labels for Laser Printers with TrueBlock Technology, 2 Inches x 4 Inches (5963)",1,PCE,CO0064- Updated 7/8/19,,S-3845,Amazon,B00006HP6D ,"pkg, 2500",0.02 USD/PCE,0.02 USD
+,> ,DC-LB0174,[DC-LB0174] P65 Warning Label,1,PCE,CO0064- Updated 7/8/19,,,Amazon,B07G4KF2P2 ,PCE,13.29 USD/PCE,13.29 USD
+,> ,SH-BX0498,[SH-BX0498] TAZ - Product Box,1,PCE,CO0064- Updated 7/8/19,,,"Preferred Packaging Products, Inc. ",SH-BX0498,PCE,7.67 USD/PCE,7.67 USD
+,> ,DC-MS0079,"[DC-MS0079] EC Declaration of Conformity, TAZ Pro",1,PCE,CO0064- Updated 7/8/19,,,Coren Printing Inc.,,PCE,0.19 USD/PCE,0.19 USD
+,> ,DC-MS0080,"[DC-MS0080] Safety Warnings sheet, TAZ Pro",1,PCE,CO0064- Updated 7/8/19,,,Coren Printing Inc.,,PCE,0.10 USD/PCE,0.10 USD
+,> ,DC-MS0088,"[DC-MS0088] Packing List, TAZ Pro",1,PCE,CO0064- Updated 7/8/19,,,Coren Printing Inc.,,PCE,0.19 USD/PCE,0.19 USD
+,> ,DC-LB0183,[DC-LB0183] TAZ-Pro Certification Sticker,1,PCE,CO0064- Updated 7/8/19,,,MyAssetTag.com,,PCE,1.32 USD/PCE,1.32 USD
+,> ,DC-LB0063,[DC-LB0063] Modification Warning Insert Modification 2.75 x 8.5 on 100 lb. Astrobright Lift Off Lemon Very Bright,1,PCE,CO0064- Updated 7/8/19,,,Coren Printing Inc.,,PCE,0.09 USD/PCE,0.09 USD
+,> ,DC-LB0118,[DC-LB0118] Save your TAZ Packaging Sticker,1,PCE,CO0064- Updated 7/8/19,,,MaverickLabel,,PCE,0.06 USD/PCE,0.06 USD
+,> ,EL-MS0562,[EL-MS0562] 16GB USB 2.0 DataTraveler SE9 (Metal casing) US,1,PCE,CO0064- Updated 7/8/19,,,Kingston,DTSE9H/16GBZ,PCE,4.99 USD/PCE,4.99 USD
+,> ,SH-PA0060,"[SH-PA0060] TazPro, Top Endcap Foam, 1.7 lb. Density Polyethylene Foam, Black",1,PCE,CO0064- Updated 7/8/19,,,"Preferred Packaging Products, Inc. ",SH-PA0060,PCE,14.23 USD/PCE,14.23 USD
+,> ,SH-PA0061,"[SH-PA0061] TazPro, Bottom Endcap Foam, 1.7# Density Polyethylene Foam, Black",1,PCE,CO0064- Updated 7/8/19,,,"Preferred Packaging Products, Inc. ",SH-PA0061,PCE,14.23 USD/PCE,14.23 USD
+,> ,SH-PA0062,"[SH-PA0062] TazPro, Print Head Stabilizer Foam, 1.7# Density Polyethylene Foam, Black - Part A",1,PCE,CO0064- Updated 7/8/19,,,"Preferred Packaging Products, Inc. ",SH-PA0062,PCE,3.57 USD/PCE,3.57 USD
+,> ,SH-PA0063,"[SH-PA0063] TazPro, Corrugated Sleeve",1,PCE,CO0064- Updated 7/8/19,,,"Preferred Packaging Products, Inc. ",SH-PA0063,PCE,2.13 USD/PCE,2.13 USD
+,> ,SH-PA0064,"[SH-PA0064] TazPro, Print Head Stabilizer Foam, 1.7# Density Polyethylene Foam, Black - Part B",1,PCE,CO0064- Updated 7/8/19,,,"Preferred Packaging Products, Inc. ",SH-PA0064,PCE,2.99 USD/PCE,2.99 USD
+,> ,DC-LB0180,"[DC-LB0180] Quiver EU Serial Number Sticker, Tamper Evident",1,PCE,CO0064- Updated 7/8/19,,,MyAssetTag.com,,"pkg, 100",0.01 USD/PCE,0.01 USD
+,,,,,,,,,,,,Total BoM Price:,"1,577.48 USD"
