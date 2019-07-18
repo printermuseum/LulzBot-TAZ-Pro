@@ -3,7 +3,7 @@ BoM Name,Level,Product Reference,Product Name,Quantity,Unit of Measure,BoM Refer
 "LulzBot TAZ 3D Printer, PRO Boxed for Retail, AU",,KT-PR0050AU,"LulzBot TAZ 3D Printer, PRO Boxed for Retail, AU",1,PCE,CO0064- Updated 7/8/19,,,,,,,
 ,> ,AS-PR0148,"[AS-PR0148] Taz Pro, Calibrated",1,PCE,CO0064- Updated 7/8/19,,,,,,,
 ,> > ,AS-PR0147,[AS-PR0147] Final Assembly,1,PCE,,,,,,,,
-,> > > ,AS-PR0120,[AS-PR0120] Control Box Assembly,1,PCE,,,,,,,,
+,> > > ,AS-PR0120,[AS-PR0120] Control Box Assembly,1,PCE,CO0055/Updated 6-26-19,,,,,,,
 ,> > > > ,AS-PR0118,[AS-PR0118] TouchScreen Assembly,1,PCE,,,,,,,,
 ,> > > > > ,PP-GP0385,[PP-GP0385] LCD Center,1,PCE,,,,,,,,
 ,> > > > > > ,RM-AB0105,"[RM-AB0105] Chroma Strand ABS Filament, Black 2.85mm, 5 lb reel ",0.0049,"Reel, 5lb",,,,"Chroma Strand Labs, LLC",,"Reel, 5lb","45.00 USD/Reel, 5lb",0.22 USD
@@ -195,9 +195,9 @@ BoM Name,Level,Product Reference,Product Name,Quantity,Unit of Measure,BoM Refer
 ,> > > > ,HD-MS0249,"[HD-MS0249] UV-Resistant Cable Tie Holder, Adhesive Back/Screw Mount, 4-Way, for.18"" Maximum Tie, Black",6,PCE,,,56-07035,Hardware Speciality,ABM100-AT-D0FTH-7A-RT-UVB-M,"pkg, 500",0.00 USD/PCE,0.01 USD
 ,> > > > ,EL-PS0031,"[EL-PS0031] AC-DC POWER SUPPLY, Enclosed with Fan, 500 W, Single Output, 24 V@21 A ",1,PCE,,Mean Well,RSP-500-24,Sager Electronics,RSP-500-24,PCE,66.95 USD/PCE,66.95 USD
 ,> > > > ,HD-BT0116,"[HD-BT0116] Black Alloy Steel Flat-Head Socket Cap Screw, Class 10.9, M3 Size, 10mm Length, .50mm Pitch",2,PCE,,,,Hardware Speciality,DIN7991-10.9-3-10,PCE,0.03 USD/PCE,0.05 USD
-,> > > ,DC-LB0154,[DC-LB0154] Caution Hot Sticker,2,PCE,,,,,,,,
-,> > > ,HD-BT0225,"[HD-BT0225] 316 Stainless Steel Button Head Hex Drive Screws, M5 x 0.8mm Thread, 10mm Long",1,PCE,,,,Hardware Speciality,ISO7380-A4-5-10,"pkg, 100",0.07 USD/PCE,0.07 USD
-,> > > ,AS-PR0125,[AS-PR0125] Y-Axis Assembly,1,PCE,,,,,,,,
+,> > > ,DC-LB0154,[DC-LB0154] Caution Hot Sticker,2,PCE,CO0055/Updated 6-26-19,,,,,,,
+,> > > ,HD-BT0225,"[HD-BT0225] 316 Stainless Steel Button Head Hex Drive Screws, M5 x 0.8mm Thread, 10mm Long",1,PCE,CO0055/Updated 6-26-19,,,Hardware Speciality,ISO7380-A4-5-10,"pkg, 100",0.07 USD/PCE,0.07 USD
+,> > > ,AS-PR0125,[AS-PR0125] Y-Axis Assembly,1,PCE,CO0055/Updated 6-26-19,,,,,,,
 ,> > > > ,AS-PR0121,[AS-PR0121] Y-Bearing Holder Assembly,4,PCE,,,,,,,,
 ,> > > > > ,HD-BU0030,[HD-BU0030] DryLin® R - Solid Polymer Bearing RJMP-01-10mm ,1,PCE,,"Igus, Inc.",RJMP-01-10,"Igus, Inc.",RJMP-01-10,PCE,1.29 USD/PCE,1.29 USD
 ,> > > > > ,PP-GP0393,[PP-GP0393] 10mm Retaining Ring,1,PCE,,,,,,,,
@@ -286,7 +286,7 @@ BoM Name,Level,Product Reference,Product Name,Quantity,Unit of Measure,BoM Refer
 ,> > > > > ,RM-TE0002,"[RM-TE0002] Midnight NinjaFlex™ TPE Filament, 3mm, 0.75kg Fenner Drives",0.01,"Reel, 0.75kg",,Fenner Drives,3D3011290 Midnight,Fenner Drives,3D3011290A,"Reel, 0.75kg",0.05 USD/g,0.02 USD
 ,> > > > ,PP-MP0216,"[PP-MP0216] Bed Plate, 6061",1,PCE,,,,Epocs Manufacturing,,PCE,27.00 USD/PCE,27.00 USD
 ,> > > > ,PP-MP0227,[PP-MP0227] XY Calibration Cube,1,PCE,,,,"Precision Metal Manufacturing, LLC",PP-MP0227,PCE,13.89 USD/PCE,13.89 USD
-,> > > ,AS-PR0139,[AS-PR0139] Frame Assembly,1,PCE,,,,,,,,
+,> > > ,AS-PR0139,[AS-PR0139] Frame Assembly,1,PCE,CO0055/Updated 6-26-19,,,,,,,
 ,> > > > ,AS-PR0136,[AS-PR0136] X-End Left Assembly,1,PCE,,,,,,,,
 ,> > > > > ,AS-PR0129,[AS-PR0129] Z Idler Assembly,1,PCE,,,,,,,,
 ,> > > > > > ,HD-BL0023,[HD-BL0023] 866-2P-06 POWERHOUSE™ BELT,1,PCE,,"B & B Manufacturing, Inc",866-2P-06,"B & B Manufacturing, Inc",866-2P-06,PCE,3.37 USD/PCE,3.37 USD
@@ -432,7 +432,7 @@ BoM Name,Level,Product Reference,Product Name,Quantity,Unit of Measure,BoM Refer
 ,> > > > > ,RM-AB0105,"[RM-AB0105] Chroma Strand ABS Filament, Black 2.85mm, 5 lb reel ",0.0013,"Reel, 5lb",,,,"Chroma Strand Labs, LLC",,"Reel, 5lb","45.00 USD/Reel, 5lb",0.06 USD
 ,> > > > ,PP-GP0411,[PP-GP0411] Electronic Chassis Mount-Back,2,PCE,,,,,,,,
 ,> > > > > ,RM-AB0105,"[RM-AB0105] Chroma Strand ABS Filament, Black 2.85mm, 5 lb reel ",0.0013,"Reel, 5lb",,,,"Chroma Strand Labs, LLC",,"Reel, 5lb","45.00 USD/Reel, 5lb",0.06 USD
-,> > > ,AS-PR0144,[AS-PR0144] Filament Sensor Assembly,1,PCE,,,,,,,,
+,> > > ,AS-PR0144,[AS-PR0144] Filament Sensor Assembly,1,PCE,CO0055/Updated 6-26-19,,,,,,,
 ,> > > > ,PP-IS0108,[PP-IS0108] Dual Tube Clamp with Inserts,1,PCE,,,,,,,,
 ,> > > > > ,PP-GP0415,[PP-GP0415] Dual Tube Clamp,1,PCE,,,,,,,,
 ,> > > > > > ,RM-AB0105,"[RM-AB0105] Chroma Strand ABS Filament, Black 2.85mm, 5 lb reel ",0.0079,"Reel, 5lb",,,,"Chroma Strand Labs, LLC",,"Reel, 5lb","45.00 USD/Reel, 5lb",0.36 USD
@@ -467,7 +467,7 @@ BoM Name,Level,Product Reference,Product Name,Quantity,Unit of Measure,BoM Refer
 ,> > > > > ,RM-AB0105,"[RM-AB0105] Chroma Strand ABS Filament, Black 2.85mm, 5 lb reel ",0.0015,"Reel, 5lb",,,,"Chroma Strand Labs, LLC",,"Reel, 5lb","45.00 USD/Reel, 5lb",0.07 USD
 ,> > > > ,PP-GP0417,[PP-GP0417] Sensor Cover 1,1,PCE,,,,,,,,
 ,> > > > > ,RM-AB0104,"[RM-AB0104] Chroma Strand ABS Filament, Lulzbot Green 2.85mm, 5 lb reel",0.0015,"Reel, 5lb",,"Chroma Strand Labs, LLC",,"Chroma Strand Labs, LLC",,"Reel, 5lb","45.00 USD/Reel, 5lb",0.07 USD
-,> > > ,AS-PR0145,[AS-PR0145] X-Carriage Assembly,1,PCE,,,,,,,,
+,> > > ,AS-PR0145,[AS-PR0145] X-Carriage Assembly,1,PCE,CO0055/Updated 6-26-19,,,,,,,
 ,> > > > ,AS-PR0141,[AS-PR0141] X Double Bearing Holder Sub-Assembly,1,PCE,,,,,,,,
 ,> > > > > ,HD-BT0206,"[HD-BT0206] Black-Oxide Alloy Steel Hex Drive Flat Head Screw M3 x 0.5 mm Thread, 25 mm Long",2,PCE,,,,Hardware Speciality,DIN7991-10.9-3-25,"pkg, 50",0.00 USD/PCE,0.00 USD
 ,> > > > > ,HD-NT0001,"[HD-NT0001] Metric Zinc-Plated Steel Nylon-Insert Locknut, Class 8, M3 Screw sz, .5MM pitch, 5.5MM W, 4MM H",2,PCE,,,40143,Fastenal,40143,PCE,0.01 USD/PCE,0.02 USD
@@ -502,13 +502,13 @@ BoM Name,Level,Product Reference,Product Name,Quantity,Unit of Measure,BoM Refer
 ,> > > > ,HD-BT0043,"[HD-BT0043] Metric Class 12.9 Socket Head Cap Screw, Alloy Steel, M3 Thread, 35MM Length, 0.50MM Pitch",2,PCE,,,,Hardware Speciality,DIN912-12.9-3-35,PCE,0.04 USD/PCE,0.09 USD
 ,> > > > ,PP-GP0379,[PP-GP0379] X Tensioner Clamp,1,PCE,,,,,,,,
 ,> > > > > ,RM-AB0105,"[RM-AB0105] Chroma Strand ABS Filament, Black 2.85mm, 5 lb reel ",0.0003,"Reel, 5lb",,,,"Chroma Strand Labs, LLC",,"Reel, 5lb","45.00 USD/Reel, 5lb",0.01 USD
-,> > > ,AS-PR0149,[AS-PR0149] PTFE  Feed Tube (Cut),2,PCE,,,,,,,,
+,> > > ,AS-PR0149,[AS-PR0149] PTFE  Feed Tube (Cut),2,PCE,CO0055/Updated 6-26-19,,,,,,,
 ,> > > > ,HD-TB0007,"[HD-TB0007] Feed Tube, 0.187 ID X .250 OD NAT PTFE Tube",80,cm,,Zeus,15798,Professional Plastics,0.187 ID X .250 OD NAT PTFE TUBE ,"ft, 500",0.00 USD/mm,0.01 USD
-,> > > ,PP-IS0100,[PP-IS0100] X-Belt Clamp with Insert,1,PCE,,,,,,,,
+,> > > ,PP-IS0100,[PP-IS0100] X-Belt Clamp with Insert,1,PCE,CO0055/Updated 6-26-19,,,,,,,
 ,> > > > ,HD-MS0030,"[HD-MS0030] Metric Brass Heat-Set Tapered Insert, M3-.5 Internal Thread, 3.8mm Length",1,PCE,,,,Aero-Space Fasteners and Hardware (formerly Colorado Electronic Hardware), PEM IUBB-M3-1,PCE,0.04 USD/PCE,0.04 USD
 ,> > > > ,PP-GP0380,[PP-GP0380] X Belt Clamp,1,PCE,,,,,,,,
 ,> > > > > ,RM-AB0105,"[RM-AB0105] Chroma Strand ABS Filament, Black 2.85mm, 5 lb reel ",0.0004,"Reel, 5lb",,,,"Chroma Strand Labs, LLC",,"Reel, 5lb","45.00 USD/Reel, 5lb",0.02 USD
-,> > > ,AS-TH0074,[AS-TH0074] TAZ Pro Toolhead,1,PCE,,,,,,,,
+,> > > ,AS-TH0074,[AS-TH0074] TAZ Pro Toolhead,1,PCE,CO0055/Updated 6-26-19,,,,,,,
 ,> > > > ,AS-TH0073,[AS-TH0073] Motor Mounts Sub-Assembly,1,PCE,Updated 6/24/19-CO0061 &CO0060,,,,,,,
 ,> > > > > ,PP-IS0084,[PP-IS0084] Actuator Mount with Inserts,1,PCE,,,,,,,,
 ,> > > > > > ,HD-MS0030,"[HD-MS0030] Metric Brass Heat-Set Tapered Insert, M3-.5 Internal Thread, 3.8mm Length",2,PCE,,,,Aero-Space Fasteners and Hardware (formerly Colorado Electronic Hardware), PEM IUBB-M3-1,PCE,0.04 USD/PCE,0.07 USD
@@ -631,41 +631,41 @@ BoM Name,Level,Product Reference,Product Name,Quantity,Unit of Measure,BoM Refer
 ,> > > > ,PP-MP0204,[PP-MP0204] Aero Mirrored Body w/ Threaded Insert,1,PCE,Updated 6/24/19-CO0061 &CO0060,E3D-online,TITAN-BODY-LH,E3D-online,TITAN-BODY-LH,PCE,0.74 USD/PCE,0.74 USD
 ,> > > > ,PP-MP0205,[PP-MP0205] E3D Aero Steel Pinion Gear w/ set screw,2,PCE,Updated 6/24/19-CO0061 &CO0060,E3D-online,TITAN-GEAR-SMALL,E3D-online,TITAN-GEAR-SMALL,PCE,0.98 USD/PCE,1.96 USD
 ,> > > > ,PP-MP0233,[PP-MP0233] Aero Standard Body w/ Threaded Insert,1,PCE,Updated 6/24/19-CO0061 &CO0060,E3D-online,,E3D-online,,PCE,0.74 USD/PCE,0.74 USD
-,> > > ,PP-IS0101,[PP-IS0101] Interface Board Cover with Insert,1,PCE,,,,,,,,
+,> > > ,PP-IS0101,[PP-IS0101] Interface Board Cover with Insert,1,PCE,CO0055/Updated 6-26-19,,,,,,,
 ,> > > > ,HD-MS0030,"[HD-MS0030] Metric Brass Heat-Set Tapered Insert, M3-.5 Internal Thread, 3.8mm Length",1,PCE,,,,Aero-Space Fasteners and Hardware (formerly Colorado Electronic Hardware), PEM IUBB-M3-1,PCE,0.04 USD/PCE,0.04 USD
 ,> > > > ,PP-GP0388,[PP-GP0388] Interface Board Cover,1,PCE,,,,,,,,
 ,> > > > > ,RM-AB0105,"[RM-AB0105] Chroma Strand ABS Filament, Black 2.85mm, 5 lb reel ",0.0099,"Reel, 5lb",,,,"Chroma Strand Labs, LLC",,"Reel, 5lb","45.00 USD/Reel, 5lb",0.45 USD
-,> > > ,PP-IS0103,[PP-IS0103] Y Chain to Bed Mount with Inserts,1,PCE,,,,,,,,
+,> > > ,PP-IS0103,[PP-IS0103] Y Chain to Bed Mount with Inserts,1,PCE,CO0055/Updated 6-26-19,,,,,,,
 ,> > > > ,HD-MS0030,"[HD-MS0030] Metric Brass Heat-Set Tapered Insert, M3-.5 Internal Thread, 3.8mm Length",2,PCE,,,,Aero-Space Fasteners and Hardware (formerly Colorado Electronic Hardware), PEM IUBB-M3-1,PCE,0.04 USD/PCE,0.07 USD
 ,> > > > ,PP-GP0366,[PP-GP0366] Y Chain to Bed Mount,1,PCE,,,,,,,,
 ,> > > > > ,RM-AB0105,"[RM-AB0105] Chroma Strand ABS Filament, Black 2.85mm, 5 lb reel ",0.0051,"Reel, 5lb",,,,"Chroma Strand Labs, LLC",,"Reel, 5lb","45.00 USD/Reel, 5lb",0.23 USD
 ,> > > > ,HD-MS0158,"[HD-MS0158] Metric Brass Heat-Set Insert For Plastics Tapered, M5-.8 Internal Thread, 6.7mm Length",1,PCE,,,,Aero-Space Fasteners and Hardware (formerly Colorado Electronic Hardware),PEM IUBB-M5-1 ,PCE,0.07 USD/PCE,0.07 USD
-,> > > ,HD-BT0073,"[HD-BT0073] Class 10.9 Stl Button Head Socket Cap Screw M5 Size, 10 Mm Length, .8 Mm Pitch ",3,PCE,,,,Hardware Speciality,ISO7380-10.9-5-10,PCE,0.03 USD/PCE,0.10 USD
-,> > > ,HD-BT0104,"[HD-BT0104] M3 x 8 Bolt, BHCS, SST ",2,PCE,,,MB2510008A20000,Hardware Speciality,ISO7380-A2-3-8,PCE,0.02 USD/PCE,0.04 USD
-,> > > ,HD-BT0128,"[HD-BT0128] M3 x 6 Bolt, FHCS Black-Oxide",14,PCE,,,40921,Hardware Speciality,DIN7991-10.9-3-6,PCE,0.03 USD/PCE,0.36 USD
-,> > > ,HD-BT0185,"[HD-BT0185] Black-Oxide Alloy Steel Socket Head Screw M3 x 0.5 mm Thread, 16 mm Long",1,PCE,,,,Fastenal,1139506,PCE,0.04 USD/PCE,0.04 USD
-,> > > ,HD-BT0196,"[HD-BT0196] Black-Oxide Alloy Steel Socket Head Screw M5 x 0.8 mm Thread, 25 mm Long",1,PCE,,,,Hardware Speciality,,PCE,0.27 USD/PCE,0.27 USD
-,> > > ,HD-BT0206,"[HD-BT0206] Black-Oxide Alloy Steel Hex Drive Flat Head Screw M3 x 0.5 mm Thread, 25 mm Long",1,PCE,,,,Hardware Speciality,DIN7991-10.9-3-25,"pkg, 50",0.00 USD/PCE,0.00 USD
-,> > > ,HD-BT0222,"[HD-BT0222] Blue-Dyed Zinc-Plated Alloy Steel Socket Head Screw M3 x 0.5 mm Thread, 50 mm Long",1,PCE,,,,Hardware Speciality,DIN912-12.9-3-50ZPTBLUE,PCE,0.34 USD/PCE,0.34 USD
-,> > > ,HD-BT0223,"[HD-BT0223] Blue-Dyed Zinc-Plated Alloy Steel Socket Head Screw M3 x 0.5 mm Thread, 16 mm Long",2,PCE,,,,Hardware Speciality,DIN912-12.9-3-16ZPTBLUE,PCE,0.12 USD/PCE,0.24 USD
-,> > > ,HD-BT0231,"[HD-BT0231] METRIC, 12.9 SOCKET HEAD CAP SCREW, ALLOY STEEL, M5 THREAD, 14MM LENGTH, 0.80MM PITCH w/ METRIC PRESS-FIT PLASTIC THUMB SCREW HEAD KNURLED",4,PCE,,,,Hardware Speciality,,PCE,0.26 USD/PCE,1.03 USD
-,> > > ,HD-MS0058,"[HD-MS0058] Wire Tie, 8"" Black, pk 1000",2,PCE,,,APU-08-18-0-M,Electronics Distributors Corp.,17-01125,"pkg, 1000",0.02 USD/PCE,0.04 USD
-,> > > ,HD-RD0066,"[HD-RD0066] 12mm Smooth Rod, Stainless Steel, 540mm EWMR-12-540x ",2,PCE,,"Igus, Inc.",EWMR-12-540x ,"Igus, Inc.",EWMR-12-540x ,PCE,10.57 USD/PCE,21.14 USD
-,> > > ,HD-WA0007,"[HD-WA0007] M5 Washer, Steel, Zinc Plated",1,PCE,,,1140354,Fastenal,1140354,PCE,0.00 USD/PCE,0.00 USD
-,> > > ,HD-WA0038,"[HD-WA0038] Black-Oxide 18-8 Steel Flat Washer, M3 Screw Size, 3.2mm ID, 7.0mm OD",7,PCE,,,,Hardware Speciality,DIN125A-A2-3BL,PCE,0.01 USD/PCE,0.07 USD
-,> > > ,HD-WA0040,"[HD-WA0040] Black-Oxide 18-8 Stainless Steel Washer, M5 Size, 5.3mm ID, 10.0mm OD",3,PCE,,,,Hardware Speciality,DIN125A-A2-5BL,PCE,0.01 USD/PCE,0.04 USD
-,> > > ,PC-BD0111,[PC-BD0111] Dual_Interface Rev_ D  PCBA,1,PCE,,,,Ultimachine,Quiver_Dual Interface_RevD,PCE,12.86 USD/PCE,12.86 USD
-,> > > ,PP-GP0377,[PP-GP0377] X Bump Stop,1,PCE,,,,,,,,
+,> > > ,HD-BT0073,"[HD-BT0073] Class 10.9 Stl Button Head Socket Cap Screw M5 Size, 10 Mm Length, .8 Mm Pitch ",3,PCE,CO0055/Updated 6-26-19,,,Hardware Speciality,ISO7380-10.9-5-10,PCE,0.03 USD/PCE,0.10 USD
+,> > > ,HD-BT0104,"[HD-BT0104] M3 x 8 Bolt, BHCS, SST ",2,PCE,CO0055/Updated 6-26-19,,MB2510008A20000,Hardware Speciality,ISO7380-A2-3-8,PCE,0.02 USD/PCE,0.04 USD
+,> > > ,HD-BT0128,"[HD-BT0128] M3 x 6 Bolt, FHCS Black-Oxide",14,PCE,CO0055/Updated 6-26-19,,40921,Hardware Speciality,DIN7991-10.9-3-6,PCE,0.03 USD/PCE,0.36 USD
+,> > > ,HD-BT0185,"[HD-BT0185] Black-Oxide Alloy Steel Socket Head Screw M3 x 0.5 mm Thread, 16 mm Long",1,PCE,CO0055/Updated 6-26-19,,,Fastenal,1139506,PCE,0.04 USD/PCE,0.04 USD
+,> > > ,HD-BT0196,"[HD-BT0196] Black-Oxide Alloy Steel Socket Head Screw M5 x 0.8 mm Thread, 25 mm Long",1,PCE,CO0055/Updated 6-26-19,,,Hardware Speciality,,PCE,0.27 USD/PCE,0.27 USD
+,> > > ,HD-BT0206,"[HD-BT0206] Black-Oxide Alloy Steel Hex Drive Flat Head Screw M3 x 0.5 mm Thread, 25 mm Long",1,PCE,CO0055/Updated 6-26-19,,,Hardware Speciality,DIN7991-10.9-3-25,"pkg, 50",0.00 USD/PCE,0.00 USD
+,> > > ,HD-BT0248,"[HD-BT0248] 18-8 Stainless Steel, Socket Head Screw, M3 x 0.50 mm Thread, 55 mm Long",1,PCE,CO0055/Updated 6-26-19,,,McMaster-Carr,91292A314,PCE,0.33 USD/PCE,0.33 USD
+,> > > ,HD-BT0249,"[HD-BT0249] 18-8 Stainless Steel, Socket Head Screw, M3 x 0.5 mm Thread, 16 mm Long",2,PCE,CO0055/Updated 6-26-19,,,McMaster-Carr,91292A115,PCE,0.06 USD/PCE,0.11 USD
+,> > > ,HD-BT0231,"[HD-BT0231] METRIC, 12.9 SOCKET HEAD CAP SCREW, ALLOY STEEL, M5 THREAD, 14MM LENGTH, 0.80MM PITCH w/ METRIC PRESS-FIT PLASTIC THUMB SCREW HEAD KNURLED",4,PCE,CO0055/Updated 6-26-19,,,Hardware Speciality,,PCE,0.26 USD/PCE,1.03 USD
+,> > > ,HD-MS0058,"[HD-MS0058] Wire Tie, 8"" Black, pk 1000",2,PCE,CO0055/Updated 6-26-19,,APU-08-18-0-M,Electronics Distributors Corp.,17-01125,"pkg, 1000",0.02 USD/PCE,0.04 USD
+,> > > ,HD-RD0066,"[HD-RD0066] 12mm Smooth Rod, Stainless Steel, 540mm EWMR-12-540x ",2,PCE,CO0055/Updated 6-26-19,"Igus, Inc.",EWMR-12-540x ,"Igus, Inc.",EWMR-12-540x ,PCE,10.57 USD/PCE,21.14 USD
+,> > > ,HD-WA0007,"[HD-WA0007] M5 Washer, Steel, Zinc Plated",1,PCE,CO0055/Updated 6-26-19,,1140354,Fastenal,1140354,PCE,0.00 USD/PCE,0.00 USD
+,> > > ,HD-WA0038,"[HD-WA0038] Black-Oxide 18-8 Steel Flat Washer, M3 Screw Size, 3.2mm ID, 7.0mm OD",7,PCE,CO0055/Updated 6-26-19,,,Hardware Speciality,DIN125A-A2-3BL,PCE,0.01 USD/PCE,0.07 USD
+,> > > ,HD-WA0040,"[HD-WA0040] Black-Oxide 18-8 Stainless Steel Washer, M5 Size, 5.3mm ID, 10.0mm OD",3,PCE,CO0055/Updated 6-26-19,,,Hardware Speciality,DIN125A-A2-5BL,PCE,0.01 USD/PCE,0.04 USD
+,> > > ,PC-BD0111,[PC-BD0111] Dual_Interface Rev_ D  PCBA,1,PCE,CO0055/Updated 6-26-19,,,Ultimachine,Quiver_Dual Interface_RevD,PCE,12.86 USD/PCE,12.86 USD
+,> > > ,PP-GP0377,[PP-GP0377] X Bump Stop,1,PCE,CO0055/Updated 6-26-19,,,,,,,
 ,> > > > ,RM-TE0002,"[RM-TE0002] Midnight NinjaFlex™ TPE Filament, 3mm, 0.75kg Fenner Drives",0.01,"Reel, 0.75kg",,Fenner Drives,3D3011290 Midnight,Fenner Drives,3D3011290A,"Reel, 0.75kg",0.05 USD/g,0.32 USD
-,> > > ,PP-GP0390,[PP-GP0390] Cable Clip,5,PCE,,,,,,,,
+,> > > ,PP-GP0390,[PP-GP0390] Cable Clip,5,PCE,CO0055/Updated 6-26-19,,,,,,,
 ,> > > > ,RM-AB0105,"[RM-AB0105] Chroma Strand ABS Filament, Black 2.85mm, 5 lb reel ",0.0011,"Reel, 5lb",,,,"Chroma Strand Labs, LLC",,"Reel, 5lb","45.00 USD/Reel, 5lb",0.05 USD
-,> > > ,PP-GP0405,[PP-GP0405] Z Endstop Cable Cover,1,PCE,,,,,,,,
+,> > > ,PP-GP0405,[PP-GP0405] Z Endstop Cable Cover,1,PCE,CO0055/Updated 6-26-19,,,,,,,
 ,> > > > ,RM-AB0105,"[RM-AB0105] Chroma Strand ABS Filament, Black 2.85mm, 5 lb reel ",0.002,"Reel, 5lb",,,,"Chroma Strand Labs, LLC",,"Reel, 5lb","45.00 USD/Reel, 5lb",0.09 USD
-,> > > ,PP-GP0426,[PP-GP0426] Sensor Cable Cover,2,PCE,,,,,,,,
+,> > > ,PP-GP0426,[PP-GP0426] Sensor Cable Cover,2,PCE,CO0055/Updated 6-26-19,,,,,,,
 ,> > > > ,RM-AB0105,"[RM-AB0105] Chroma Strand ABS Filament, Black 2.85mm, 5 lb reel ",0.0011,"Reel, 5lb",,,,"Chroma Strand Labs, LLC",,"Reel, 5lb","45.00 USD/Reel, 5lb",0.05 USD
-,> > > ,PP-GP0430,[PP-GP0430] Tube Collar 1,1,PCE,,,,,,,,
+,> > > ,PP-GP0430,[PP-GP0430] Tube Collar 1,1,PCE,CO0055/Updated 6-26-19,,,,,,,
 ,> > > > ,RM-TE0027,"[RM-TE0027] LulzBot Green NinjaFlex TPE Filament, 3mm. 0.75kg Fenner Drives",0.01,"Reel, 0.75kg",,,,Fenner Drives,3D3261290A,"Reel, 0.75kg",0.05 USD/g,0.05 USD
-,> > > ,PP-GP0431,[PP-GP0431] Tube Collar 2,1,PCE,,,,,,,,
+,> > > ,PP-GP0431,[PP-GP0431] Tube Collar 2,1,PCE,CO0055/Updated 6-26-19,,,,,,,
 ,> > > > ,RM-TE0002,"[RM-TE0002] Midnight NinjaFlex™ TPE Filament, 3mm, 0.75kg Fenner Drives",0.01,"Reel, 0.75kg",,Fenner Drives,3D3011290 Midnight,Fenner Drives,3D3011290A,"Reel, 0.75kg",0.05 USD/g,0.05 USD
 ,> > ,AS-PR0146,[AS-PR0146] Extruder Cap with Plaque,1,PCE,,,,,,,,
 ,> > > ,HD-BT0137,"[HD-BT0137] M3 x 8 Bolt, BHCS, Black-Oxide",2,PCE,,,40868,Hardware Speciality,ISO7380-10.9-3-8,PCE,0.03 USD/PCE,0.05 USD
@@ -753,4 +753,4 @@ BoM Name,Level,Product Reference,Product Name,Quantity,Unit of Measure,BoM Refer
 ,> > > ,HD-MS0531,"[HD-MS0531] Scotch-Brite, Light Cleansing Pad, 7445B - 9 x 6"", White",1,PCE,,,,WEBstaurant Store,39998,"pkg, 20",3.45 USD/PCE,3.45 USD
 ,> > ,SH-PG0005,"[SH-PG0005] 3 x 5"" 2 Mil Reclosable Polypropylene Bags",1,PCE,,,,Uline,S-1293,"pkg, 1000",0.02 USD/PCE,0.02 USD
 ,> ,DC-LB0179,"[DC-LB0179] Taz Pro AU Serial Number Sticker, Tamper Evident",1,PCE,CO0064- Updated 7/8/19,,,MyAssetTag.com,,"pkg, 100",0.01 USD/PCE,0.01 USD
-,,,,,,,,,,,,Total BoM Price:,"1,575.86 USD"
+,,,,,,,,,,,,Total BoM Price:,"1,575.72 USD"
