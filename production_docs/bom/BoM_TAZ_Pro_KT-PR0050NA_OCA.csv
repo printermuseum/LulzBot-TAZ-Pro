@@ -1,20 +1,20 @@
 ,,,,,,,,,,,,,
 BoM Name,Level,Product Reference,Product Name,Quantity,Unit of Measure,BoM Reference,Manufacturer,Manufacturer Ref.,Distributor,Distributor Ref.,Distr. UOM,Price per Unit,Price per BoM Qty
-"LulzBot TAZ 3D Printer, PRO Boxed for Retail, NA",,KT-PR0050NA,"LulzBot TAZ 3D Printer, PRO Boxed for Retail, NA",1,PCE,CO0064- Updated 7/8/19,,,,,,,
-,> ,AS-PR0148,"[AS-PR0148] Taz Pro, Calibrated",1,PCE,CO0064- Updated 7/8/19,,,,,,,
+"LulzBot TAZ 3D Printer, PRO Boxed for Retail, NA",,KT-PR0050NA,"LulzBot TAZ 3D Printer, PRO Boxed for Retail, NA",1,PCE,CO0047 6/26/2019,,,,,,,
+,> ,AS-PR0148,"[AS-PR0148] Taz Pro, Calibrated",1,PCE,CO0047 6/26/2019,,,,,,,
 ,> > ,AS-PR0147,[AS-PR0147] Final Assembly,1,PCE,,,,,,,,
 ,> > > ,AS-PR0120,[AS-PR0120] Control Box Assembly,1,PCE,CO0055/Updated 6-26-19,,,,,,,
 ,> > > > ,AS-PR0118,[AS-PR0118] TouchScreen Assembly,1,PCE,,,,,,,,
-,> > > > > ,PP-GP0385,[PP-GP0385] LCD Center,1,PCE,,,,,,,,
+,> > > > > ,PP-GP0385,[PP-GP0385] LCD Center,1,PCE,CO0045-Updated 5/20/19,,,,,,,
 ,> > > > > > ,RM-AB0105,"[RM-AB0105] Chroma Strand ABS Filament, Black 2.85mm, 5 lb reel ",0.0049,"Reel, 5lb",,,,"Chroma Strand Labs, LLC",,"Reel, 5lb","45.00 USD/Reel, 5lb",0.22 USD
-,> > > > > ,PP-IS0086,[PP-IS0086] TouchScreen Back with Inserts,1,PCE,,,,,,,,
+,> > > > > ,PP-IS0086,[PP-IS0086] TouchScreen Back with Inserts,1,PCE,CO0045-Updated 5/20/19,,,,,,,
 ,> > > > > > ,HD-MS0030,"[HD-MS0030] Metric Brass Heat-Set Tapered Insert, M3-.5 Internal Thread, 3.8mm Length",4,PCE,,,,Aero-Space Fasteners and Hardware (formerly Colorado Electronic Hardware), PEM IUBB-M3-1,PCE,0.04 USD/PCE,0.14 USD
 ,> > > > > > ,PP-GP0386,[PP-GP0386] LCD Back,1,PCE,,,,,,,,
 ,> > > > > > > ,RM-AB0105,"[RM-AB0105] Chroma Strand ABS Filament, Black 2.85mm, 5 lb reel ",0.017,"Reel, 5lb",,,,"Chroma Strand Labs, LLC",,"Reel, 5lb","45.00 USD/Reel, 5lb",0.77 USD
-,> > > > > ,EL-MS0552,"[EL-MS0552] Display, 5"" BOE VTFT050MRNT01, WVGA TFT with resistive touch panel",1,PCE,,BOE ,VTFT050MRNT01,BOE,VTFT050MRNT01,PCE,17.80 USD/PCE,17.80 USD
-,> > > > > ,HD-BT0234,"[HD-BT0234] 316 Stainless Steel, Button Head - M3 x 0.5mm Thread, 10mm Long",4,PCE,,,,Hardware Speciality,ISO7380A4-3-10,PCE,0.04 USD/PCE,0.17 USD
-,> > > > > ,PC-BD0108,[PC-BD0108] Color_LCD_ Board CLCD2 Rev A (use PC-BD0117),1,PCE,,,,Ultimachine,AO_CLCD2_RevA,PCE,30.17 USD/PCE,30.17 USD
-,> > > > > ,PP-FP0157,"[PP-FP0157] LCD Ground Spacer, conductive foam",1,PCE,,,,InsulFab,ALEO PP-FP0157,PCE,3.71 USD/PCE,3.71 USD
+,> > > > > ,EL-MS0552,"[EL-MS0552] Display, 5"" BOE VTFT050MRNT01, WVGA TFT with resistive touch panel",1,PCE,CO0045-Updated 5/20/19,BOE ,VTFT050MRNT01,BOE,VTFT050MRNT01,PCE,17.80 USD/PCE,17.80 USD
+,> > > > > ,HD-BT0234,"[HD-BT0234] 316 Stainless Steel, Button Head - M3 x 0.5mm Thread, 10mm Long",4,PCE,CO0045-Updated 5/20/19,,,Hardware Speciality,ISO7380A4-3-10,PCE,0.04 USD/PCE,0.17 USD
+,> > > > > ,PC-BD0117,[PC-BD0117] Color_LCD_ Board CLCD2 Rev B,1,PCE,CO0045-Updated 5/20/19,,,Ultimachine,AO_CLCD2 revision B,PCE,24.42 USD/PCE,24.42 USD
+,> > > > > ,PP-FP0157,"[PP-FP0157] LCD Ground Spacer, conductive foam",1,PCE,CO0045-Updated 5/20/19,,,InsulFab,ALEO PP-FP0157,PCE,3.71 USD/PCE,3.71 USD
 ,> > > > ,AS-PR0119,[AS-PR0119] USB Reader Assembly,1,PCE,,,,,,,,
 ,> > > > > ,PP-IS0087,[PP-IS0087] USB Mount with Inserts,1,PCE,,,,,,,,
 ,> > > > > > ,HD-MS0030,"[HD-MS0030] Metric Brass Heat-Set Tapered Insert, M3-.5 Internal Thread, 3.8mm Length",8,PCE,,,,Aero-Space Fasteners and Hardware (formerly Colorado Electronic Hardware), PEM IUBB-M3-1,PCE,0.04 USD/PCE,0.28 USD
@@ -28,6 +28,7 @@ BoM Name,Level,Product Reference,Product Name,Quantity,Unit of Measure,BoM Refer
 ,> > > > > ,HD-BT0104,"[HD-BT0104] M3 x 8 Bolt, BHCS, SST ",4,PCE,,,MB2510008A20000,Hardware Speciality,ISO7380-A2-3-8,PCE,0.02 USD/PCE,0.08 USD
 ,> > > > > ,HD-BT0107,"[HD-BT0107] Metric Class 12.9 Socket Head Cap Screw Alloy Steel, Black, M2 Thread, 10mm Length, 0.4mm Pitch",2,PCE,,,0134599,Fastenal,0134599,PCE,0.02 USD/PCE,0.04 USD
 ,> > > > > ,HD-WA0012,"[HD-WA0012] Steel Flat Washer, DIN 125 zinc-plated class 4,M2 screw sz, 5mm OD, .25mm-.35mm thick",2,PCE,,,40350,Hardware Speciality,DIN125A-ST2ZPT,PCE,0.01 USD/PCE,0.02 USD
+,,,,,,,,,Hardware Speciality (DO NOT USE),,PCE,0.01 USD/PCE,0.02 USD
 ,> > > > > ,PC-BD0114,[PC-BD0114] USB_Reader_Rev_C PCBA ,1,PCE,,,,Ultimachine,USB_Reader_Rev_C,PCE,13.97 USD/PCE,13.97 USD
 ,> > > > ,EL-FA0061,[EL-FA0061]  CB Case Fan Assembly ,1,PCE,,,,FOYE,,PCE,19.89 USD/PCE,19.89 USD
 ,,,,,,,,,"FOYE, LLC",,PCE,19.89 USD/PCE,19.89 USD
@@ -43,14 +44,14 @@ BoM Name,Level,Product Reference,Product Name,Quantity,Unit of Measure,BoM Refer
 ,> > > > > ,EL-WR0099,[EL-WR0099] Shielded 22AWG UL2464 4 COND,120,cm,,,,Allcable,C0762A.41.10,"ft, 1000",0.00 USD/mm,1.21 USD
 ,> > > > > ,EL-WR0103,[EL-WR0103] 24AWG Stranded – Red,31.6,cm,,,,Allcable,HU1569247RD,"ft, 1000",0.00 USD/mm,0.02 USD
 ,> > > > > ,EL-WR0105,[EL-WR0105] 24AWG Stranded – Black,31.6,cm,,,,Allcable,HU1569247BK,"ft, 1000",0.00 USD/mm,0.02 USD
-,> > > > > ,EL-WR0157,"[EL-WR0157] SELF-WRAPPING BRAIDED SLEEVING - 1/4"" - BLACK - 200 FT SPOOL ",1120,mm,,,,Allcable,F6N0.25BK ,"ft, 200 (fixed)",0.00 USD/mm,1.33 USD
+,> > > > > ,EL-WR0157,"[EL-WR0157] SELF-WRAPPING BRAIDED SLEEVING - 1/4"" - BLACK - 200 FT SPOOL (DO NOT USE)",1120,mm,,,,Allcable,F6N0.25BK ,"ft, 200 (fixed)",0.00 USD/mm,1.33 USD
 ,> > > > > ,PC-CN0003,[PC-CN0003] Molex - CONN HOUSING 3POS .100 W/LATCH,2,PCE,,Molex,50-57-9403,TTI Global Distribution,0050579403,PCE,0.06 USD/PCE,0.12 USD
 ,> > > > > ,PC-CN0119,[PC-CN0119] CONN HOUSING MALE 6POS .100,1,PCE,,Molex,70107-0005,Sager Electronics,0701070005 ,PCE,0.35 USD/PCE,0.35 USD
 ,> > > > ,EL-HR0143,"[EL-HR0143] Y-Z Harness, Assembled",1,PCE,,,,CCX Corp.(DO NOT USE),,PCE,15.37 USD/PCE,15.37 USD
 ,> > > > > ,EL-MS0205,[EL-MS0205] Molex-CONN TERM MALE 22-24AWG TIN - Reels of 20K,16,PCE,,Molex,16-02-0107,TTI Global Distribution,16-02-0107,PCE,0.02 USD/PCE,0.30 USD
-,> > > > > ,PC-CN0057,[PC-CN0057] Male 16 pin Molex Connector Housing,1,PCE,,,70107-0015,Sager Electronics,70107-0015,PCE,0.63 USD/PCE,0.63 USD
+,> > > > > ,PC-CN0057,[PC-CN0057] Male 16 pin Molex Connector Housing,1,PCE,,,70107-0015,Sager Electronics,70107-0015,PCE,0.65 USD/PCE,0.65 USD
 ,> > > > > ,EL-WR0099,[EL-WR0099] Shielded 22AWG UL2464 4 COND,147,cm,,,,Allcable,C0762A.41.10,"ft, 1000",0.00 USD/mm,1.49 USD
-,> > > > > ,EL-WR0157,"[EL-WR0157] SELF-WRAPPING BRAIDED SLEEVING - 1/4"" - BLACK - 200 FT SPOOL ",1410,mm,,,,Allcable,F6N0.25BK ,"ft, 200 (fixed)",0.00 USD/mm,1.67 USD
+,> > > > > ,EL-WR0157,"[EL-WR0157] SELF-WRAPPING BRAIDED SLEEVING - 1/4"" - BLACK - 200 FT SPOOL (DO NOT USE)",1410,mm,,,,Allcable,F6N0.25BK ,"ft, 200 (fixed)",0.00 USD/mm,1.67 USD
 ,> > > > > ,EL-MS0355,[EL-MS0355] CONN HOUSING PH 6POS 2MM WHITE,3,PCE,,JST Sales America,PHR-6,Future Electronics,PHR-6,PCE,0.04 USD/PCE,0.12 USD
 ,> > > > > ,EL-MS0351,"[EL-MS0351] JST - CONN TERM CRIMP PH 24-30AWG - 8,000 Unit Reel",12,PCE,,JST Sales America,SPH-002T-P0.5S,Future Electronics,,PCE,0.01 USD/PCE,0.15 USD
 ,> > > > > ,EL-MS0141,[EL-MS0141] Term Ring Non Ins 26-22AWG #4  Order Bulk Only,2,PCE,,Panduit,P22-4R-M,TTI Global Distribution,P22-4R-M,PCE,0.06 USD/PCE,0.12 USD
@@ -163,7 +164,7 @@ BoM Name,Level,Product Reference,Product Name,Quantity,Unit of Measure,BoM Refer
 ,> > > > ,PC-BD0113,[PC-BD0113] Archim2.2b PCBA ,1,PCE,,,,Ultimachine,Archim2.2b,PCE,82.97 USD/PCE,82.97 USD
 ,> > > > ,PP-FP0149,"[PP-FP0149] TAZ Electronics Chassis, HD, Touchscreen, Quiver",1,PCE,,"Weiser Engineering, Inc.",,"Precision Metal Manufacturing, LLC",PP-FP0149,PCE,87.27 USD/PCE,87.27 USD
 ,> > > > ,PP-FP0150,"[PP-FP0150] TAZ Electronics Cover, Quiver",1,PCE,,,,Epocs Manufacturing,,PCE,17.75 USD/PCE,17.75 USD
-,> > > > ,PP-FP0153,"[PP-FP0153] TAZ Interconnect Cover, Quiver",1,PCE,,,,"Precision Metal Manufacturing, LLC",PP-FP0153,PCE,4.50 USD/PCE,4.50 USD
+,> > > > ,PP-FP0153,"[PP-FP0153] TAZ Interconnect Cover, Quiver",1,PCE,,,,"Precision Metal Manufacturing, LLC",PP-FP0153,PCE,4.74 USD/PCE,4.74 USD
 ,> > > > ,PP-GP0382,[PP-GP0382] USB Bezel,1,PCE,,,,,,,,
 ,> > > > > ,RM-AB0105,"[RM-AB0105] Chroma Strand ABS Filament, Black 2.85mm, 5 lb reel ",0.0002,"Reel, 5lb",,,,"Chroma Strand Labs, LLC",,"Reel, 5lb","45.00 USD/Reel, 5lb",0.01 USD
 ,> > > > ,PP-GP0384,[PP-GP0384] LCD Bezel,1,PCE,,,,,,,,
@@ -174,7 +175,7 @@ BoM Name,Level,Product Reference,Product Name,Quantity,Unit of Measure,BoM Refer
 ,> > > > > ,RM-AB0105,"[RM-AB0105] Chroma Strand ABS Filament, Black 2.85mm, 5 lb reel ",0.0207,"Reel, 5lb",,,,"Chroma Strand Labs, LLC",,"Reel, 5lb","45.00 USD/Reel, 5lb",0.93 USD
 ,> > > > ,PP-MP0234,[PP-MP0234] Archim Board Heatsink,1,PCE,,,,"Precision Metal Manufacturing, LLC",PP-MP0234,PCE,2.12 USD/PCE,2.12 USD
 ,> > > > ,EL-HR0141,"[EL-HR0141] Extruder X Harness, Assembled",1,PCE,,,,"Igus, Inc.",,PCE,78.73 USD/PCE,78.73 USD
-,> > > > ,EL-HR0148,"[EL-HR0148] CB Bed Power Harness, Assembled",1,PCE,,,,CCX Corp.(DO NOT USE),,PCE,6.92 USD/PCE,6.92 USD
+,> > > > ,EL-HR0148,"[EL-HR0148] CB Bed Power Harness, Assembled",1,PCE,,,,CCX Corp.*,,PCE,6.92 USD/PCE,6.92 USD
 ,> > > > > ,EL-MS0008,"[EL-MS0008] Anderson-Heavy Duty Power Connectors HOUSING ONLY, BLACK-BULK POWERPOLE 15/45",2,PCE,,Anderson Power Products,879-1327G6-BK,Sager Electronics,879-1327G6-BK,PCE,0.19 USD/PCE,0.38 USD
 ,> > > > > ,EL-WR0123,[EL-WR0123] 16AWG Stranded Wire – White,60,cm,,,,Allcable,HU15691626WE,"ft, 1000",0.00 USD/mm,0.17 USD
 ,> > > > > ,EL-MS0010,[EL-MS0010] Heavy Duty Power Connectors POWERPOLE 15A CONT,2,PCE,,Anderson Power Products,1332-BK,Sager Electronics,1332-BK,PCE,0.11 USD/PCE,0.23 USD
@@ -199,7 +200,7 @@ BoM Name,Level,Product Reference,Product Name,Quantity,Unit of Measure,BoM Refer
 ,> > > > ,AS-PR0122,[AS-PR0122] Y-Idler Mount Assembly,1,PCE,,,,,,,,
 ,> > > > > ,HD-BT0148,"[HD-BT0148] Class 10.9 Steel Button-Head Socket Cap Screw, M3 Size, 10 mm Length, .5 mm Pitch",4,PCE,,,91239A115,Hardware Speciality,ISO7380-10.9-3-10,PCE,0.02 USD/PCE,0.09 USD
 ,> > > > > ,HD-WA0038,"[HD-WA0038] Black-Oxide 18-8 Steel Flat Washer, M3 Screw Size, 3.2mm ID, 7.0mm OD",4,PCE,,,,Hardware Speciality,DIN125A-A2-3BL,PCE,0.01 USD/PCE,0.04 USD
-,> > > > > ,PP-FP0151,[PP-FP0151] Y Endplate,1,PCE,,,,"Precision Metal Manufacturing, LLC",PP-FP0151,PCE,3.60 USD/PCE,3.60 USD
+,> > > > > ,PP-FP0151,[PP-FP0151] Y Endplate,1,PCE,,,,Epocs Manufacturing,,PCE,5.00 USD/PCE,5.00 USD
 ,> > > > > ,PP-IS0091,[PP-IS0091] Y-Idler Housing with Inserts,1,PCE,,,,,,,,
 ,> > > > > > ,HD-MS0030,"[HD-MS0030] Metric Brass Heat-Set Tapered Insert, M3-.5 Internal Thread, 3.8mm Length",4,PCE,,,,Aero-Space Fasteners and Hardware (formerly Colorado Electronic Hardware), PEM IUBB-M3-1,PCE,0.04 USD/PCE,0.14 USD
 ,> > > > > > ,PP-GP0363,[PP-GP0363] Y Idler Housing,1,PCE,,,,,,,,
@@ -207,12 +208,12 @@ BoM Name,Level,Product Reference,Product Name,Quantity,Unit of Measure,BoM Refer
 ,> > > > ,AS-PR0123,[AS-PR0123] Y-Motor Mount Assembly,1,PCE,,,,,,,,
 ,> > > > > ,HD-BT0148,"[HD-BT0148] Class 10.9 Steel Button-Head Socket Cap Screw, M3 Size, 10 mm Length, .5 mm Pitch",4,PCE,,,91239A115,Hardware Speciality,ISO7380-10.9-3-10,PCE,0.02 USD/PCE,0.09 USD
 ,> > > > > ,HD-WA0038,"[HD-WA0038] Black-Oxide 18-8 Steel Flat Washer, M3 Screw Size, 3.2mm ID, 7.0mm OD",4,PCE,,,,Hardware Speciality,DIN125A-A2-3BL,PCE,0.01 USD/PCE,0.04 USD
-,> > > > > ,PP-FP0151,[PP-FP0151] Y Endplate,1,PCE,,,,"Precision Metal Manufacturing, LLC",PP-FP0151,PCE,3.60 USD/PCE,3.60 USD
+,> > > > > ,PP-FP0151,[PP-FP0151] Y Endplate,1,PCE,,,,Epocs Manufacturing,,PCE,5.00 USD/PCE,5.00 USD
 ,> > > > > ,PP-GP0362,[PP-GP0362] Y Motor Mount,1,PCE,,,,,,,,
 ,> > > > > > ,RM-AB0105,"[RM-AB0105] Chroma Strand ABS Filament, Black 2.85mm, 5 lb reel ",0.0174,"Reel, 5lb",,,,"Chroma Strand Labs, LLC",,"Reel, 5lb","45.00 USD/Reel, 5lb",0.78 USD
 ,> > > > > ,HD-NT0001,"[HD-NT0001] Metric Zinc-Plated Steel Nylon-Insert Locknut, Class 8, M3 Screw sz, .5MM pitch, 5.5MM W, 4MM H",4,PCE,,,40143,Fastenal,40143,PCE,0.01 USD/PCE,0.05 USD
 ,> > > > ,AS-PR0124,[AS-PR0124] Y Idler Assembly,1,PCE,,,,,,,,
-,> > > > > ,HD-BL0028,[HD-BL0028] 956-2P-06 POWERHOUSE BELT,1,PCE,,"B & B Manufacturing, Inc",956-2P-06,"B & B Manufacturing, Inc",866-2P-06,PCE,2.90 USD/PCE,2.90 USD
+,> > > > > ,HD-BL0028,[HD-BL0028] 956-2P-06 POWERHOUSE BELT,1,PCE,,"B & B Manufacturing, Inc",956-2P-06,"B & B Manufacturing, Inc",866-2P-06,PCE,3.02 USD/PCE,3.02 USD
 ,> > > > > ,HD-BT0151,"[HD-BT0151] M5 x 20mm SCHS, Black Oxide",1,PCE,,,,Hardware Speciality,DIN912-12.9-5-20BL,"pkg, 100",0.00 USD/PCE,0.00 USD
 ,> > > > > ,HD-MS0411,[HD-MS0411] 625-2RS Premium Two Side Rubber Sealed Bearing ABEC3,2,PCE,,,,JSB Great Bearings,625-2RS V2+,PCE,0.70 USD/PCE,1.40 USD
 ,> > > > > ,PP-MP0225,[PP-MP0225] YZ Idler,1,PCE,,,,"Precision Metal Manufacturing, LLC",PP-MP0225,PCE,16.73 USD/PCE,16.73 USD
@@ -288,6 +289,7 @@ BoM Name,Level,Product Reference,Product Name,Quantity,Unit of Measure,BoM Refer
 ,> > > > > ,AS-PR0133,[AS-PR0133] X-End Motor Sub-Assembly,1,PCE,,,,,,,,
 ,> > > > > > ,HD-BT0012,[HD-BT0012] M3 Set Screw (Grub Screw),2,PCE,,,40818,Fastenal,40818,PCE,0.03 USD/PCE,0.05 USD
 ,> > > > > > ,HD-BT0185,"[HD-BT0185] Black-Oxide Alloy Steel Socket Head Screw M3 x 0.5 mm Thread, 16 mm Long",2,PCE,,,,Fastenal,1139506,PCE,0.04 USD/PCE,0.08 USD
+,,,,,,,,,Hardware Speciality (DO NOT USE),,PCE,0.04 USD/PCE,0.08 USD
 ,> > > > > > ,HD-NT0001,"[HD-NT0001] Metric Zinc-Plated Steel Nylon-Insert Locknut, Class 8, M3 Screw sz, .5MM pitch, 5.5MM W, 4MM H",2,PCE,,,40143,Fastenal,40143,PCE,0.01 USD/PCE,0.02 USD
 ,> > > > > > ,HD-WA0038,"[HD-WA0038] Black-Oxide 18-8 Steel Flat Washer, M3 Screw Size, 3.2mm ID, 7.0mm OD",2,PCE,,,,Hardware Speciality,DIN125A-A2-3BL,PCE,0.01 USD/PCE,0.02 USD
 ,> > > > > > ,AS-PR0132,[AS-PR0132] X-Motor with Bushings,1,PCE,,,,,,,,
@@ -308,7 +310,8 @@ BoM Name,Level,Product Reference,Product Name,Quantity,Unit of Measure,BoM Refer
 ,> > > > > > ,HD-BT0107,"[HD-BT0107] Metric Class 12.9 Socket Head Cap Screw Alloy Steel, Black, M2 Thread, 10mm Length, 0.4mm Pitch",2,PCE,,,0134599,Fastenal,0134599,PCE,0.02 USD/PCE,0.04 USD
 ,> > > > > > ,HD-BT0116,"[HD-BT0116] Black Alloy Steel Flat-Head Socket Cap Screw, Class 10.9, M3 Size, 10mm Length, .50mm Pitch",4,PCE,,,,Hardware Speciality,DIN7991-10.9-3-10,PCE,0.03 USD/PCE,0.10 USD
 ,> > > > > > ,HD-WA0012,"[HD-WA0012] Steel Flat Washer, DIN 125 zinc-plated class 4,M2 screw sz, 5mm OD, .25mm-.35mm thick",2,PCE,,,40350,Hardware Speciality,DIN125A-ST2ZPT,PCE,0.01 USD/PCE,0.02 USD
-,> > > > > > ,PP-FP0156,[PP-FP0156] Z Upper Top Plate,1,PCE,,,,"Precision Metal Manufacturing, LLC",PP-FP0156,PCE,5.98 USD/PCE,5.98 USD
+,,,,,,,,,Hardware Speciality (DO NOT USE),,PCE,0.01 USD/PCE,0.02 USD
+,> > > > > > ,PP-FP0156,[PP-FP0156] Z Upper Top Plate,1,PCE,,,,"Precision Metal Manufacturing, LLC",PP-FP0156,PCE,9.69 USD/PCE,9.69 USD
 ,> > > > > ,PP-IS0111,[PP-IS0111] X Motor Chain Mount with Inserts,1,PCE,,,,,,,,
 ,> > > > > > ,PP-GP0372,[PP-GP0372] X Motor Chain Mount,1,PCE,,,,,,,,
 ,> > > > > > > ,RM-AB0105,"[RM-AB0105] Chroma Strand ABS Filament, Black 2.85mm, 5 lb reel ",0.013,"Reel, 5lb",,,,"Chroma Strand Labs, LLC",,"Reel, 5lb","45.00 USD/Reel, 5lb",0.59 USD
@@ -331,6 +334,7 @@ BoM Name,Level,Product Reference,Product Name,Quantity,Unit of Measure,BoM Refer
 ,> > > > > ,AS-PR0127,[AS-PR0127] X-End Idler Assembly,1,PCE,,,,,,,,
 ,> > > > > > ,HD-BT0012,[HD-BT0012] M3 Set Screw (Grub Screw),2,PCE,,,40818,Fastenal,40818,PCE,0.03 USD/PCE,0.05 USD
 ,> > > > > > ,HD-BT0185,"[HD-BT0185] Black-Oxide Alloy Steel Socket Head Screw M3 x 0.5 mm Thread, 16 mm Long",2,PCE,,,,Fastenal,1139506,PCE,0.04 USD/PCE,0.08 USD
+,,,,,,,,,Hardware Speciality (DO NOT USE),,PCE,0.04 USD/PCE,0.08 USD
 ,> > > > > > ,HD-BT0196,"[HD-BT0196] Black-Oxide Alloy Steel Socket Head Screw M5 x 0.8 mm Thread, 25 mm Long",1,PCE,,,,Hardware Speciality,,PCE,0.27 USD/PCE,0.27 USD
 ,> > > > > > ,HD-MS0411,[HD-MS0411] 625-2RS Premium Two Side Rubber Sealed Bearing ABEC3,2,PCE,,,,JSB Great Bearings,625-2RS V2+,PCE,0.70 USD/PCE,1.40 USD
 ,> > > > > > ,HD-NT0001,"[HD-NT0001] Metric Zinc-Plated Steel Nylon-Insert Locknut, Class 8, M3 Screw sz, .5MM pitch, 5.5MM W, 4MM H",2,PCE,,,40143,Fastenal,40143,PCE,0.01 USD/PCE,0.02 USD
@@ -353,9 +357,10 @@ BoM Name,Level,Product Reference,Product Name,Quantity,Unit of Measure,BoM Refer
 ,> > > > > > ,EL-SW0022,[EL-SW0022] SWITCH BASIC SPDT 3A .110QC 125V,1,PCE,,Omron,SS-3GPT,TTI Global Distribution,SS-3GPT,PCE,0.42 USD/PCE,0.42 USD
 ,> > > > > > ,HD-BT0107,"[HD-BT0107] Metric Class 12.9 Socket Head Cap Screw Alloy Steel, Black, M2 Thread, 10mm Length, 0.4mm Pitch",2,PCE,,,0134599,Fastenal,0134599,PCE,0.02 USD/PCE,0.04 USD
 ,> > > > > > ,HD-WA0012,"[HD-WA0012] Steel Flat Washer, DIN 125 zinc-plated class 4,M2 screw sz, 5mm OD, .25mm-.35mm thick",2,PCE,,,40350,Hardware Speciality,DIN125A-ST2ZPT,PCE,0.01 USD/PCE,0.02 USD
+,,,,,,,,,Hardware Speciality (DO NOT USE),,PCE,0.01 USD/PCE,0.02 USD
 ,> > > > > > ,HD-BT0012,[HD-BT0012] M3 Set Screw (Grub Screw),2,PCE,,,40818,Fastenal,40818,PCE,0.03 USD/PCE,0.05 USD
 ,> > > > > > ,HD-BT0116,"[HD-BT0116] Black Alloy Steel Flat-Head Socket Cap Screw, Class 10.9, M3 Size, 10mm Length, .50mm Pitch",4,PCE,,,,Hardware Speciality,DIN7991-10.9-3-10,PCE,0.03 USD/PCE,0.10 USD
-,> > > > > > ,PP-FP0156,[PP-FP0156] Z Upper Top Plate,1,PCE,,,,"Precision Metal Manufacturing, LLC",PP-FP0156,PCE,5.98 USD/PCE,5.98 USD
+,> > > > > > ,PP-FP0156,[PP-FP0156] Z Upper Top Plate,1,PCE,,,,"Precision Metal Manufacturing, LLC",PP-FP0156,PCE,9.69 USD/PCE,9.69 USD
 ,> > > > > ,AS-PR0129,[AS-PR0129] Z Idler Assembly,1,PCE,,,,,,,,
 ,> > > > > > ,HD-BL0023,[HD-BL0023] 866-2P-06 POWERHOUSE™ BELT,1,PCE,,"B & B Manufacturing, Inc",866-2P-06,"B & B Manufacturing, Inc",866-2P-06,PCE,3.37 USD/PCE,3.37 USD
 ,> > > > > > ,PP-MP0225,[PP-MP0225] YZ Idler,1,PCE,,,,"Precision Metal Manufacturing, LLC",PP-MP0225,PCE,16.73 USD/PCE,16.73 USD
@@ -417,7 +422,7 @@ BoM Name,Level,Product Reference,Product Name,Quantity,Unit of Measure,BoM Refer
 ,> > > > ,HD-NT0053,"[HD-NT0053] T-Slot Slide in T-nuts for Aluminum Frame, M5 ",73,PCE,,T-slot,682888,In-Position Technologies,682888,PCE,0.12 USD/PCE,8.76 USD
 ,> > > > ,HD-WA0007,"[HD-WA0007] M5 Washer, Steel, Zinc Plated",1,PCE,,,1140354,Fastenal,1140354,PCE,0.00 USD/PCE,0.00 USD
 ,> > > > ,HD-WA0040,"[HD-WA0040] Black-Oxide 18-8 Stainless Steel Washer, M5 Size, 5.3mm ID, 10.0mm OD",82,PCE,,,,Hardware Speciality,DIN125A-A2-5BL,PCE,0.01 USD/PCE,0.98 USD
-,> > > > ,PP-FP0152,[PP-FP0152] Corner Bracket,8,PCE,,,,"Precision Metal Manufacturing, LLC",PP-FP0152,PCE,1.84 USD/PCE,14.72 USD
+,> > > > ,PP-FP0152,[PP-FP0152] Corner Bracket,8,PCE,,,,"Precision Metal Manufacturing, LLC",PP-FP0152,PCE,1.68 USD/PCE,13.44 USD
 ,> > > > ,PP-GP0409,[PP-GP0409] Frame Foot,4,PCE,,,,,,,,
 ,> > > > > ,RM-TE0002,"[RM-TE0002] Midnight NinjaFlex™ TPE Filament, 3mm, 0.75kg Fenner Drives",0.01,"Reel, 0.75kg",,Fenner Drives,3D3011290 Midnight,Fenner Drives,3D3011290A,"Reel, 0.75kg",0.05 USD/g,0.05 USD
 ,> > > > ,PP-GP0410,[PP-GP0410] Electronic Chassis Mount-Front,1,PCE,,,,,,,,
@@ -443,6 +448,7 @@ BoM Name,Level,Product Reference,Product Name,Quantity,Unit of Measure,BoM Refer
 ,> > > > ,HD-BT0118,"[HD-BT0118] M3 x 14 Bolt FHCS, Black-Oxide",4,PCE,,,40925,Fastenal,40925,PCE,0.02 USD/PCE,0.09 USD
 ,> > > > ,HD-BT0137,"[HD-BT0137] M3 x 8 Bolt, BHCS, Black-Oxide",4,PCE,,,40868,Hardware Speciality,ISO7380-10.9-3-8,PCE,0.03 USD/PCE,0.10 USD
 ,> > > > ,HD-BT0185,"[HD-BT0185] Black-Oxide Alloy Steel Socket Head Screw M3 x 0.5 mm Thread, 16 mm Long",2,PCE,,,,Fastenal,1139506,PCE,0.04 USD/PCE,0.08 USD
+,,,,,,,,,Hardware Speciality (DO NOT USE),,PCE,0.04 USD/PCE,0.08 USD
 ,> > > > ,HD-BT0224,"[HD-BT0224] Black-Oxide Alloy Steel Hex Drive Flat Head Screw M3 x 0.5 mm Thread, 30 mm Long",1,PCE,,,,Hardware Speciality,DIN7991-10.9-3-30BL,"pkg, 50",0.00 USD/PCE,0.00 USD
 ,> > > > ,HD-MS0467,"[HD-MS0467] Oil-Resistant Buna-N O-Ring 3mm WIde, 11mm ID",4,PCE,,,,McMaster-Carr,9262K265,"pkg, 100",0.10 USD/PCE,0.38 USD
 ,> > > > ,HD-MS0470,"[HD-MS0470] Two side Rubber seal Bearing, 623-2RS, ABEC1 grade",6,PCE,,,,JSB Great Bearings,,PCE,0.50 USD/PCE,3.00 USD
@@ -461,7 +467,7 @@ BoM Name,Level,Product Reference,Product Name,Quantity,Unit of Measure,BoM Refer
 ,> > > > > ,RM-AB0104,"[RM-AB0104] Chroma Strand ABS Filament, Lulzbot Green 2.85mm, 5 lb reel",0.0015,"Reel, 5lb",,"Chroma Strand Labs, LLC",,"Chroma Strand Labs, LLC",,"Reel, 5lb","45.00 USD/Reel, 5lb",0.07 USD
 ,> > > ,AS-PR0145,[AS-PR0145] X-Carriage Assembly,1,PCE,CO0055/Updated 6-26-19,,,,,,,
 ,> > > > ,AS-PR0141,[AS-PR0141] X Double Bearing Holder Sub-Assembly,1,PCE,,,,,,,,
-,> > > > > ,HD-BT0206,"[HD-BT0206] Black-Oxide Alloy Steel Hex Drive Flat Head Screw M3 x 0.5 mm Thread, 25 mm Long",2,PCE,,,,Hardware Speciality,DIN7991-10.9-3-25,"pkg, 50",0.00 USD/PCE,0.00 USD
+,> > > > > ,HD-BT0206,"[HD-BT0206] Black-Oxide Alloy Steel Hex Drive Flat Head Screw M3 x 0.5 mm Thread, 25 mm Long",2,PCE,,,,Hardware Speciality,DIN7991-10.9-3-25,PCE,0.04 USD/PCE,0.07 USD
 ,> > > > > ,HD-NT0001,"[HD-NT0001] Metric Zinc-Plated Steel Nylon-Insert Locknut, Class 8, M3 Screw sz, .5MM pitch, 5.5MM W, 4MM H",2,PCE,,,40143,Fastenal,40143,PCE,0.01 USD/PCE,0.02 USD
 ,> > > > > ,AS-PR0140,[AS-PR0140] X Double Bearing Holder with Bushings,1,PCE,,,,,,,,
 ,> > > > > > ,HD-BU0029,"[HD-BU0029] DryLin® R - Solid Precision Polymer Bearing RJMP-01, 12mm",2,PCE,,"Igus, Inc.",RJMP-01-12,"Igus, Inc.",RJMP-01-12,PCE,1.79 USD/PCE,3.58 USD
@@ -475,7 +481,7 @@ BoM Name,Level,Product Reference,Product Name,Quantity,Unit of Measure,BoM Refer
 ,> > > > > > ,PP-GP0392,[PP-GP0392] 12mm Retaining Ring,1,PCE,,,,,,,,
 ,> > > > > > > ,RM-AB0104,"[RM-AB0104] Chroma Strand ABS Filament, Lulzbot Green 2.85mm, 5 lb reel",0.0001,"Reel, 5lb",,"Chroma Strand Labs, LLC",,"Chroma Strand Labs, LLC",,"Reel, 5lb","45.00 USD/Reel, 5lb",0.00 USD
 ,> > > > > > ,RM-AB0105,"[RM-AB0105] Chroma Strand ABS Filament, Black 2.85mm, 5 lb reel ",0.0185,"Reel, 5lb",,,,"Chroma Strand Labs, LLC",,"Reel, 5lb","45.00 USD/Reel, 5lb",0.83 USD
-,> > > > > ,HD-BT0206,"[HD-BT0206] Black-Oxide Alloy Steel Hex Drive Flat Head Screw M3 x 0.5 mm Thread, 25 mm Long",1,PCE,,,,Hardware Speciality,DIN7991-10.9-3-25,"pkg, 50",0.00 USD/PCE,0.00 USD
+,> > > > > ,HD-BT0206,"[HD-BT0206] Black-Oxide Alloy Steel Hex Drive Flat Head Screw M3 x 0.5 mm Thread, 25 mm Long",1,PCE,,,,Hardware Speciality,DIN7991-10.9-3-25,PCE,0.04 USD/PCE,0.04 USD
 ,> > > > > ,HD-MS0030,"[HD-MS0030] Metric Brass Heat-Set Tapered Insert, M3-.5 Internal Thread, 3.8mm Length",2,PCE,,,,Aero-Space Fasteners and Hardware (formerly Colorado Electronic Hardware), PEM IUBB-M3-1,PCE,0.04 USD/PCE,0.07 USD
 ,> > > > > ,HD-NT0001,"[HD-NT0001] Metric Zinc-Plated Steel Nylon-Insert Locknut, Class 8, M3 Screw sz, .5MM pitch, 5.5MM W, 4MM H",3,PCE,,,40143,Fastenal,40143,PCE,0.01 USD/PCE,0.04 USD
 ,> > > > ,PP-IS0099,[PP-IS0099] Interface Board Mount with Inserts,1,PCE,,,,,,,,
@@ -489,6 +495,7 @@ BoM Name,Level,Product Reference,Product Name,Quantity,Unit of Measure,BoM Refer
 ,> > > > ,HD-BT0128,"[HD-BT0128] M3 x 6 Bolt, FHCS Black-Oxide",1,PCE,,,40921,Hardware Speciality,DIN7991-10.9-3-6,PCE,0.03 USD/PCE,0.03 USD
 ,> > > > ,HD-BT0137,"[HD-BT0137] M3 x 8 Bolt, BHCS, Black-Oxide",4,PCE,,,40868,Hardware Speciality,ISO7380-10.9-3-8,PCE,0.03 USD/PCE,0.10 USD
 ,> > > > ,HD-BT0185,"[HD-BT0185] Black-Oxide Alloy Steel Socket Head Screw M3 x 0.5 mm Thread, 16 mm Long",1,PCE,,,,Fastenal,1139506,PCE,0.04 USD/PCE,0.04 USD
+,,,,,,,,,Hardware Speciality (DO NOT USE),,PCE,0.04 USD/PCE,0.04 USD
 ,> > > > ,HD-WA0038,"[HD-WA0038] Black-Oxide 18-8 Steel Flat Washer, M3 Screw Size, 3.2mm ID, 7.0mm OD",5,PCE,,,,Hardware Speciality,DIN125A-A2-3BL,PCE,0.01 USD/PCE,0.05 USD
 ,> > > > ,HD-BL0032,[HD-BL0032] 1164-2P-06-2MR-1164-06 / GT 3 Single Sided Neoprene Belt - 1164mm by 6mm ,1,PCE,,"B & B Manufacturing, Inc",1164-2P-06 - 2MR-1164-06,"B & B Manufacturing, Inc",1164-2P-06 - 2MR-1164-06,PCE,2.93 USD/PCE,2.93 USD
 ,> > > > ,HD-BT0043,"[HD-BT0043] Metric Class 12.9 Socket Head Cap Screw, Alloy Steel, M3 Thread, 35MM Length, 0.50MM Pitch",2,PCE,,,,Hardware Speciality,DIN912-12.9-3-35,PCE,0.04 USD/PCE,0.09 USD
@@ -532,7 +539,7 @@ BoM Name,Level,Product Reference,Product Name,Quantity,Unit of Measure,BoM Refer
 ,> > > > > ,PC-CN0099,[PC-CN0099] CONN RECEPT 20POS 3MM DUAL ROW,2,PCE,,Molex,0430252000,TTI Global Distribution,43025-2000,PCE,0.36 USD/PCE,0.72 USD
 ,> > > > > ,EL-WR0105,[EL-WR0105] 24AWG Stranded – Black,132,cm,,,,Allcable,HU1569247BK,"ft, 1000",0.00 USD/mm,0.10 USD
 ,> > > > > ,EL-WR0107,[EL-WR0107] 24AWG Stranded – White,11,cm,,,,Allcable,HU1569247WE,"ft, 1000",0.00 USD/mm,0.01 USD
-,> > > > > ,EL-WR0157,"[EL-WR0157] SELF-WRAPPING BRAIDED SLEEVING - 1/4"" - BLACK - 200 FT SPOOL ",90,mm,,,,Allcable,F6N0.25BK ,"ft, 200 (fixed)",0.00 USD/mm,0.11 USD
+,> > > > > ,EL-WR0157,"[EL-WR0157] SELF-WRAPPING BRAIDED SLEEVING - 1/4"" - BLACK - 200 FT SPOOL (DO NOT USE)",90,mm,,,,Allcable,F6N0.25BK ,"ft, 200 (fixed)",0.00 USD/mm,0.11 USD
 ,> > > > ,EL-HR0165,[EL-HR0165] Standard Aero Extruder Harness,1,PCE,CO0080 8/1/2019,,,,,,,
 ,> > > > > ,AS-CB0092,[AS-CB0092] Extruder Blower Harness,1,PCE,CO0080 7/31/2019,,,,,,,
 ,> > > > > > ,EL-FA0047,"[EL-FA0047] RB5015 Series DC Blower, 51 x 51 x 15mm, 24V",1,PCE,,"Pelonis Technologies, Inc.",RBH5015B2,"Pelonis Technologies, Inc.",RBH5015B2,PCE,5.71 USD/PCE,5.71 USD
@@ -556,9 +563,9 @@ BoM Name,Level,Product Reference,Product Name,Quantity,Unit of Measure,BoM Refer
 ,> > > > > > ,PC-CN0001,[PC-CN0001]  Molex-Conn Housing 2POS .100 W/Latch,1,PCE,,Molex,050579402,Sager Electronics,050579402,PCE,0.06 USD/PCE,0.06 USD
 ,> > > > > > ,EL-MS0141,[EL-MS0141] Term Ring Non Ins 26-22AWG #4  Order Bulk Only,1,PCE,,Panduit,P22-4R-M,TTI Global Distribution,P22-4R-M,PCE,0.06 USD/PCE,0.06 USD
 ,> > > > > > ,EL-WR0155,"[EL-WR0155] Wire - Single Conductor 20AWG Stranded, PTFE, RED ",18.5,cm,,Thermax,M16878/4BGE,Allcable,M16878/4BGE,"ft, 500",0.00 USD/mm,0.18 USD
-,> > > > > ,EL-WR0157,"[EL-WR0157] SELF-WRAPPING BRAIDED SLEEVING - 1/4"" - BLACK - 200 FT SPOOL ",50,mm,CO0080 7/31/2019,,,Allcable,F6N0.25BK ,"ft, 200 (fixed)",0.00 USD/mm,0.06 USD
+,> > > > > ,EL-WR0157,"[EL-WR0157] SELF-WRAPPING BRAIDED SLEEVING - 1/4"" - BLACK - 200 FT SPOOL (DO NOT USE)",50,mm,CO0080 7/31/2019,,,Allcable,F6N0.25BK ,"ft, 200 (fixed)",0.00 USD/mm,0.06 USD
 ,> > > > ,EL-HR0166,[EL-HR0166] Mirrored Aero Extruder Harness,1,PCE,CO0080 8/1/2019,,,,,,,
-,> > > > > ,EL-WR0157,"[EL-WR0157] SELF-WRAPPING BRAIDED SLEEVING - 1/4"" - BLACK - 200 FT SPOOL ",160,mm,,,,Allcable,F6N0.25BK ,"ft, 200 (fixed)",0.00 USD/mm,0.19 USD
+,> > > > > ,EL-WR0157,"[EL-WR0157] SELF-WRAPPING BRAIDED SLEEVING - 1/4"" - BLACK - 200 FT SPOOL (DO NOT USE)",160,mm,,,,Allcable,F6N0.25BK ,"ft, 200 (fixed)",0.00 USD/mm,0.19 USD
 ,> > > > > ,EL-HR0161,"[EL-HR0161] E2 Extruder Motor Harness, Assembled",1,PCE,,,,CCX Corp.*,,PCE,4.97 USD/PCE,4.97 USD
 ,> > > > > > ,EL-MS0351,"[EL-MS0351] JST - CONN TERM CRIMP PH 24-30AWG - 8,000 Unit Reel",4,PCE,,JST Sales America,SPH-002T-P0.5S,Future Electronics,,PCE,0.01 USD/PCE,0.05 USD
 ,> > > > > > ,EL-MS0355,[EL-MS0355] CONN HOUSING PH 6POS 2MM WHITE,1,PCE,,JST Sales America,PHR-6,Future Electronics,PHR-6,PCE,0.04 USD/PCE,0.04 USD
@@ -601,6 +608,7 @@ BoM Name,Level,Product Reference,Product Name,Quantity,Unit of Measure,BoM Refer
 ,> > > > ,HD-BT0157,"[HD-BT0157] Black-Oxide Class 12.9 Socket Head Cap Screw, Alloy Steel, M3 Thread, 8mm Length, 0.50mm Pitch",4,PCE,CO0080 8/1/2019,,,Hardware Speciality,DIN912-12.9-3-8,PCE,0.03 USD/PCE,0.13 USD
 ,> > > > ,HD-BT0128,"[HD-BT0128] M3 x 6 Bolt, FHCS Black-Oxide",4,PCE,CO0080 8/1/2019,,40921,Hardware Speciality,DIN7991-10.9-3-6,PCE,0.03 USD/PCE,0.10 USD
 ,> > > > ,HD-BT0146,"[HD-BT0146] M3 x 12 BHCS, Black Oxide, Class 10.9 Steel",2,PCE,CO0080 8/1/2019,,,Hardware Speciality,ISO7380-10.9-3-12,PCE,0.02 USD/PCE,0.05 USD
+,,,,,,,,,Hardware Speciality (DO NOT USE),,PCE,0.02 USD/PCE,0.05 USD
 ,> > > > ,HD-BT0162,"[HD-BT0162] Alloy Steel Cup Point Set Screw, M3 Size, 4mm Long, 0.5mm Pitch",2,PCE,CO0080 8/1/2019,,,Hardware Speciality,DIN916ST3-4,PCE,0.04 USD/PCE,0.08 USD
 ,> > > > ,HD-BT0171,"[HD-BT0171] Black Oxide Class 10.9 Steel Button-Head Socket Cap Screw M3 Size, 20 mm Length, .5 mm Pitch, pkg 100 ",1,PCE,CO0080 8/1/2019,,,Hardware Speciality,ISO7380-10.9-3-20,PCE,0.04 USD/PCE,0.04 USD
 ,> > > > ,HD-BT0197,[HD-BT0197] M4 Thumb Screw for Aero,2,PCE,CO0080 8/1/2019,E3D-online,TITAN-THUMBWHEEL,E3D-online,TITAN-THUMBWHEEL,PCE,1.82 USD/PCE,3.64 USD
@@ -636,8 +644,9 @@ BoM Name,Level,Product Reference,Product Name,Quantity,Unit of Measure,BoM Refer
 ,> > > ,HD-BT0104,"[HD-BT0104] M3 x 8 Bolt, BHCS, SST ",2,PCE,CO0055/Updated 6-26-19,,MB2510008A20000,Hardware Speciality,ISO7380-A2-3-8,PCE,0.02 USD/PCE,0.04 USD
 ,> > > ,HD-BT0128,"[HD-BT0128] M3 x 6 Bolt, FHCS Black-Oxide",14,PCE,CO0055/Updated 6-26-19,,40921,Hardware Speciality,DIN7991-10.9-3-6,PCE,0.03 USD/PCE,0.36 USD
 ,> > > ,HD-BT0185,"[HD-BT0185] Black-Oxide Alloy Steel Socket Head Screw M3 x 0.5 mm Thread, 16 mm Long",1,PCE,CO0055/Updated 6-26-19,,,Fastenal,1139506,PCE,0.04 USD/PCE,0.04 USD
+,,,,,,,,,Hardware Speciality (DO NOT USE),,PCE,0.04 USD/PCE,0.04 USD
 ,> > > ,HD-BT0196,"[HD-BT0196] Black-Oxide Alloy Steel Socket Head Screw M5 x 0.8 mm Thread, 25 mm Long",1,PCE,CO0055/Updated 6-26-19,,,Hardware Speciality,,PCE,0.27 USD/PCE,0.27 USD
-,> > > ,HD-BT0206,"[HD-BT0206] Black-Oxide Alloy Steel Hex Drive Flat Head Screw M3 x 0.5 mm Thread, 25 mm Long",1,PCE,CO0055/Updated 6-26-19,,,Hardware Speciality,DIN7991-10.9-3-25,"pkg, 50",0.00 USD/PCE,0.00 USD
+,> > > ,HD-BT0206,"[HD-BT0206] Black-Oxide Alloy Steel Hex Drive Flat Head Screw M3 x 0.5 mm Thread, 25 mm Long",1,PCE,CO0055/Updated 6-26-19,,,Hardware Speciality,DIN7991-10.9-3-25,PCE,0.04 USD/PCE,0.04 USD
 ,> > > ,HD-BT0248,"[HD-BT0248] 18-8 Stainless Steel, Socket Head Screw, M3 x 0.50 mm Thread, 55 mm Long",1,PCE,CO0055/Updated 6-26-19,,,McMaster-Carr,91292A314,PCE,0.33 USD/PCE,0.33 USD
 ,> > > ,HD-BT0249,"[HD-BT0249] 18-8 Stainless Steel, Socket Head Screw, M3 x 0.5 mm Thread, 16 mm Long",2,PCE,CO0055/Updated 6-26-19,,,McMaster-Carr,91292A115,PCE,0.06 USD/PCE,0.11 USD
 ,> > > ,HD-BT0231,"[HD-BT0231] METRIC, 12.9 SOCKET HEAD CAP SCREW, ALLOY STEEL, M5 THREAD, 14MM LENGTH, 0.80MM PITCH w/ METRIC PRESS-FIT PLASTIC THUMB SCREW HEAD KNURLED",4,PCE,CO0055/Updated 6-26-19,,,Hardware Speciality,,PCE,0.26 USD/PCE,1.03 USD
@@ -679,13 +688,13 @@ BoM Name,Level,Product Reference,Product Name,Quantity,Unit of Measure,BoM Refer
 ,> > ,HD-MS0287,"[HD-MS0287] Metric 18-8 Stainless Steel Unthreaded Spacer, 8mm OD, 10mm Length, M3 Screw Size",4,PCE,,,,Hardware Speciality,M0599-3-SS,PCE,0.46 USD/PCE,1.84 USD
 ,> > ,PP-MP0082,"[PP-MP0082] Bed Leveling Washer, 303 SST",4,PCE,,,,"Precision Metal Manufacturing, LLC",,PCE,0.92 USD/PCE,3.68 USD
 ,> > ,EL-CA0063,[EL-CA0063] 6ft Tripp Lite - USB 2.0 A/B Gold Device Cable Ferrite Chokes A Male B Male,1,PCE,,,U023-006,Electronics Distributors Corp.,U023-006,PCE,3.21 USD/PCE,3.21 USD
-,> ,AS-PK0039,"[AS-PK0039] Quick Start Quide kit, TAZ Pro",1,PCE,CO0064- Updated 7/8/19,,,,,,,
+,> ,AS-PK0039,"[AS-PK0039] Quick Start Quide kit, TAZ Pro",1,PCE,CO0047 6/26/2019,,,,,,,
 ,> > ,SH-PG0084,"[SH-PG0084] 6 x 10"" 6 Mil Reclosable Bags",1,PCE,,,,Uline,S-17767,"pkg, 1000",0.18 USD/PCE,0.18 USD
-,> > ,DC-LB0095,"[DC-LB0095] LulzBot Logo Sticker, 3 - Inch",1,PCE,,,,Sticker Giant,,PCE,0.25 USD/PCE,0.25 USD
+,> > ,DC-LB0095,"[DC-LB0095] LulzBot Logo Sticker, 3 - Inch",1,PCE,,,,Leapin' Lizard Labels,,PCE,0.10 USD/PCE,0.10 USD
 ,> > ,DC-MN0019,"[DC-MN0019] Quick Start Guide, TAZ Pro",1,PCE,,,,Coren Printing Inc.,,PCE,2.55 USD/PCE,2.55 USD
 ,> > ,DC-MS0076,[DC-MS0076] Cura Update Insert Card 02,1,PCE,,,,Coren Printing Inc.,,PCE,0.13 USD/PCE,0.13 USD
-,> ,SH-PG0069,"[SH-PG0069] 3M 8898 Economy Strapping Tape - 1⁄2"" x 60 yards",700,mm,CO0064- Updated 7/8/19,,,"Preferred Packaging Products, Inc. ",RG-300 .5”,"yd, 60",0.00 USD/mm,0.02 USD
-,> ,AS-PK0038,"[AS-PK0038] Accessories kit, TAZ Pro",1,PCE,CO0064- Updated 7/8/19,,,,,,,
+,> ,SH-PG0069,"[SH-PG0069] 3M 8898 Economy Strapping Tape - 1⁄2"" x 60 yards",700,mm,CO0047 6/26/2019,,,"Preferred Packaging Products, Inc. ",RG-300 .5”,"yd, 60",0.00 USD/mm,0.02 USD
+,> ,AS-PK0038,"[AS-PK0038] Accessories kit, TAZ Pro",1,PCE,CO0047 6/26/2019,,,,,,,
 ,> > ,EL-MS0523,[EL-MS0523] Power Connector Heavy Duty Retention Clip PP15/45,1,PCE,,Anderson Power Products,879-110G68,Sager Electronics,110G68,PCE,0.45 USD/PCE,0.45 USD
 ,> > ,HD-BT0157,"[HD-BT0157] Black-Oxide Class 12.9 Socket Head Cap Screw, Alloy Steel, M3 Thread, 8mm Length, 0.50mm Pitch",2,PCE,,,,Hardware Speciality,DIN912-12.9-3-8,PCE,0.03 USD/PCE,0.06 USD
 ,> > ,PP-IS0083,[PP-IS0083] Idler Clamp Right with Inserts,1,PCE,,,,,,,,
@@ -693,19 +702,14 @@ BoM Name,Level,Product Reference,Product Name,Quantity,Unit of Measure,BoM Refer
 ,> > > ,PP-GP0428,[PP-GP0428] Idler Tube Clamp Right,1,PCE,,,,,,,,
 ,> > > > ,RM-AB0105,"[RM-AB0105] Chroma Strand ABS Filament, Black 2.85mm, 5 lb reel ",0.0015,"Reel, 5lb",,,,"Chroma Strand Labs, LLC",,"Reel, 5lb","45.00 USD/Reel, 5lb",0.07 USD
 ,> > ,SH-PG0002,"[SH-PG0002] 3 x 4"" 2 Mil Reclosable Polypropylene Bags",1,PCE,,,S-1292,Uline,S-1292,"pkg, 1000",0.02 USD/PCE,0.02 USD
-,> ,AS-PK0029,[AS-PK0029] Universal Tool Kit,1,PCE,CO0064- Updated 7/8/19,,,,,,,
-,> > ,AS-PK0010,[AS-PK0010] 90 mm wiper pad set,1,"PCE, 90mm, 5 pack",,,,,,,,
-,> > > ,AS-PR0023,[AS-PR0023] 90mm Cut wiper pad,5,"PCE, 90mm",,,,,,,,
-,> > > > ,HD-MS0550,"[HD-MS0550] Synthetic Felt Plain Backing, 1"" Wide, 1/4"" Thick - 50 ft",600,inch(es),,,,McMaster-Carr,88085K311,"ft, 50",0.04 USD/inch(es),24.00 USD
-,> > > > ,RM-AB0105,"[RM-AB0105] Chroma Strand ABS Filament, Black 2.85mm, 5 lb reel ",0.0529,"Reel, 5lb",,,,"Chroma Strand Labs, LLC",,"Reel, 5lb","45.00 USD/Reel, 5lb",2.38 USD
-,> > > ,SH-PG0002,"[SH-PG0002] 3 x 4"" 2 Mil Reclosable Polypropylene Bags",1,PCE,,,S-1292,Uline,S-1292,"pkg, 1000",0.02 USD/PCE,0.02 USD
+,> ,AS-PK0029,[AS-PK0029] Universal Tool Kit,1,PCE,CO0047 6/26/2019,,,,,,,
 ,> > ,AS-PK0027,[AS-PK0027] Clam knife with label,1,PCE,,,,,,,,
 ,> > > ,DC-LB0062,"[DC-LB0062] Clam Knife Sheath Sticker - Caution Sharp Blade! (1""x2.5"" Rectangle) ",1,PCE,,,,Sticker Giant,,PCE,0.04 USD/PCE,0.04 USD
 ,> > > ,TL-HD0359,"[TL-HD0359] 7 1/2"" Nylon Handle Clam Knife - Laser Etched with ""Sharp"" Icon",1,PCE,,,,"Printed Solid, Inc.",,PCE,0.65 USD/PCE,0.65 USD
 ,> > > > ,SR-MN0010,"[SR-MN0010] Laser Etching Service for Clam Knive, TL-HD0009 ",1,PCE,,,,Laser Engraving Design,,PCE,0.51 USD/PCE,0.51 USD
 ,> > > > ,TL-HD0009,"[TL-HD0009] 7 1/2"" Nylon Handle Clam Knife",1,PCE,,,,WEBstaurant Store,35340592,PCE,2.03 USD/PCE,2.03 USD
 ,> > ,AS-PK0030,"[AS-PK0030] Tool Sub Kit, Universal ",1,PCE,,,,,,,,
-,> > > ,TL-HD0008,"[TL-HD0008] Stainless Steel Pocket Rule Semiflexible, Metric Grads, 150 mm Length",1,PCE,,,," Image Supply Service, Inc.",90013A,PCE,1.99 USD/PCE,1.99 USD
+,> > > ,TL-HD0008,"[TL-HD0008] Stainless Steel Pocket Rule Semiflexible, Metric Grads, 150 mm Length",1,PCE,,,," Image Supply Service, Inc.",90013A,PCE,2.04 USD/PCE,2.04 USD
 ,> > > ,TL-HD0046,[TL-HD0046] PRO DENTAL PICK (PROBE) (DP-19) M S V - in a protective sleeve or with a safety cap,1,PCE,,,,PRECISION PRODUCTS.US,J1031S,PCE,1.19 USD/PCE,1.19 USD
 ,> > > ,TL-HD0049,"[TL-HD0049] 6"" Deluxe Bent Stainless Steel Tweezers with Serrated Teeth and Safety Cap",1,PCE,,,,ROEDER INDUSTRIES INC.,TWE6 6'' Tweezers,PCE,1.44 USD/PCE,1.44 USD
 ,> > ,TL-CS0117,"[TL-CS0117] Elmer's Glue Sticks, .77oz",1,PCE,,,,Amazon,B000U6FJQE,PCE,0.66 USD/PCE,0.66 USD
@@ -714,34 +718,33 @@ BoM Name,Level,Product Reference,Product Name,Quantity,Unit of Measure,BoM Refer
 ,> > ,TL-HD0048,[TL-HD0048] Elmer's X-Acto No. 1 Precision Knife - Aluminum,1,PCE,,,,Amazon,,PCE,2.00 USD/PCE,2.00 USD
 ,> > ,TL-HD0050,"[TL-HD0050] 6"" Long Nose Pliers",1,PCE,,,,Electronics Distributors Corp.,,PCE,2.60 USD/PCE,2.60 USD
 ,> > ,TL-HD0468,[TL-HD0468] 7 pc Long Arm Ball Hex Key Wrench Set (Metric) - Red,1,PCE,,Bondhus,03-HD468,Electronics Distributors Corp.,03-HD0468,PCE,5.49 USD/PCE,5.49 USD
-,> > ,TL-MS0572,[TL-MS0572] Tool bag / Travel Organizer Case,1,PCE,,"Specialty Incentives, Inc",0011-68,"Specialty Incentives, Inc",0011-68,PCE,10.15 USD/PCE,10.15 USD
-,> ,SH-PG0131,"[SH-PG0131] #260 White Reinforced Gummed Tape with LulzBot Printed Logo, 10 Pack",3660,mm,CO0064- Updated 7/8/19,"Preferred Packaging Products, Inc. ",0815,"Preferred Packaging Products, Inc. ",0815,Roll 450' - 10pk,0.00 USD/mm,0.35 USD
-,> ,AS-PK0035,"[AS-PK0035] Documentation Bag, TAZ Pro",1,PCE,CO0064- Updated 7/8/19,,,,,,,
-,> > ,AS-PK0037,"[AS-PK0037] Polylite Sample Kit, TAZ Pro",1,PCE,,,,,,,,
-,> > > ,DC-LB0187,[DC-LB0187] Label - TAZ Filament Sample Bags,1,PCE,,,,Sticker Giant,,PCE,0.20 USD/PCE,0.20 USD
-,> > > ,RM-PL0121,"[RM-PL0121] PolyLite PLA True Black,  2.85mm 1kg Reel - Polymaker",0.03,"Reel, 1kg",,JF Polymers (Suzhou) Co. Ltd ,,Polymaker N. America,,"Reel, 1kg","13.05 USD/Reel, 1kg",0.29 USD
-,> > > ,RM-PL0134,"[RM-PL0134] PolyLite PLA LulzBot Green,  2.85mm 3kg Reel – Polymaker",0.01,"Reel, 3kg",,JF Polymers (Suzhou) Co. Ltd ,,Polymaker N. America,,"Reel, 3kg","38.28 USD/Reel, 3kg",0.28 USD
-,> > > ,SH-PG0030,[SH-PG0030] 8X10 2MIL RECLOSABLE BAG 1M/CT,1,PCE,,,,Uline,S-1700,"pkg, 1000",0.05 USD/PCE,0.05 USD
-,> > > ,SH-PG0083,"[SH-PG0083] 9 x 12"" 8 Mil Reclosable Bags",1,PCE,,,,Uline,S-13440,"pkg, 500",0.29 USD/PCE,0.29 USD
+,> > ,TL-MS0572,[TL-MS0572] Tool bag / Travel Organizer Case,1,PCE,,"Specialty Incentives, Inc",0011-68,SACATELLE,,PCE,8.53 USD/PCE,8.53 USD
+,> ,SH-PG0131,"[SH-PG0131] #260 White Reinforced Gummed Tape with LulzBot Printed Logo, 10 Pack",3660,mm,CO0047 6/26/2019,"Preferred Packaging Products, Inc. ",0815,"Preferred Packaging Products, Inc. ",0815,Roll 450' - 10pk,0.00 USD/mm,0.35 USD
+,> ,AS-PK0037,"[AS-PK0037] Polylite Sample Kit, TAZ Pro",1,PCE,CO0047 6/26/2019,,,,,,,
+,> > ,DC-LB0187,[DC-LB0187] Label - TAZ Filament Sample Bags,1,PCE,,,,Sticker Giant,,PCE,0.20 USD/PCE,0.20 USD
+,> > ,RM-PL0121,"[RM-PL0121] PolyLite PLA True Black,  2.85mm 1kg Reel - Polymaker",0.03,"Reel, 1kg",,JF Polymers (Suzhou) Co. Ltd ,,Polymaker N. America,,"Reel, 1kg","13.05 USD/Reel, 1kg",0.29 USD
+,> > ,RM-PL0134,"[RM-PL0134] PolyLite PLA LulzBot Green,  2.85mm 3kg Reel – Polymaker",0.01,"Reel, 3kg",,JF Polymers (Suzhou) Co. Ltd ,,Polymaker N. America,,"Reel, 3kg","38.28 USD/Reel, 3kg",0.28 USD
+,> > ,SH-PG0030,[SH-PG0030] 8X10 2MIL RECLOSABLE BAG 1M/CT,1,PCE,,,,Uline,S-1700,"pkg, 1000",0.05 USD/PCE,0.05 USD
 ,> > ,SH-PG0083,"[SH-PG0083] 9 x 12"" 8 Mil Reclosable Bags",1,PCE,,,,Uline,S-13440,"pkg, 500",0.29 USD/PCE,0.29 USD
-,> ,SH-PG0019,"[SH-PG0019] Avery® White Shipping Labels for Laser Printers with TrueBlock Technology, 2 Inches x 4 Inches (5963)",1,PCE,CO0064- Updated 7/8/19,,S-3845,Amazon,B00006HP6D ,"pkg, 2500",0.02 USD/PCE,0.02 USD
-,> ,DC-LB0174,[DC-LB0174] P65 Warning Label,1,PCE,CO0064- Updated 7/8/19,,,Amazon,B07G4KF2P2 ,PCE,13.29 USD/PCE,13.29 USD
-,> ,SH-BX0498,[SH-BX0498] TAZ - Product Box,1,PCE,CO0064- Updated 7/8/19,,,"Preferred Packaging Products, Inc. ",SH-BX0498,PCE,7.67 USD/PCE,7.67 USD
-,> ,DC-MS0079,"[DC-MS0079] EC Declaration of Conformity, TAZ Pro",1,PCE,CO0064- Updated 7/8/19,,,Coren Printing Inc.,,PCE,0.19 USD/PCE,0.19 USD
-,> ,DC-MS0080,"[DC-MS0080] Safety Warnings sheet, TAZ Pro",1,PCE,CO0064- Updated 7/8/19,,,Coren Printing Inc.,,PCE,0.10 USD/PCE,0.10 USD
-,> ,DC-MS0088,"[DC-MS0088] Packing List, TAZ Pro",1,PCE,CO0064- Updated 7/8/19,,,Coren Printing Inc.,,PCE,0.19 USD/PCE,0.19 USD
-,> ,DC-LB0183,[DC-LB0183] TAZ-Pro Certification Sticker,1,PCE,CO0064- Updated 7/8/19,,,MyAssetTag.com,,PCE,1.32 USD/PCE,1.32 USD
-,> ,DC-LB0063,[DC-LB0063] Modification Warning Insert Modification 2.75 x 8.5 on 100 lb. Astrobright Lift Off Lemon Very Bright,1,PCE,CO0064- Updated 7/8/19,,,Coren Printing Inc.,,PCE,0.09 USD/PCE,0.09 USD
-,> ,DC-LB0118,[DC-LB0118] Save your TAZ Packaging Sticker,1,PCE,CO0064- Updated 7/8/19,,,MaverickLabel,,PCE,0.06 USD/PCE,0.06 USD
-,> ,EL-MS0562,[EL-MS0562] 16GB USB 2.0 DataTraveler SE9 (Metal casing) US,1,PCE,CO0064- Updated 7/8/19,,,Kingston,DTSE9H/16GBZ,PCE,4.99 USD/PCE,4.99 USD
-,> ,SH-PA0060,"[SH-PA0060] TazPro, Top Endcap Foam, 1.7 lb. Density Polyethylene Foam, Black",1,PCE,CO0064- Updated 7/8/19,,,"Preferred Packaging Products, Inc. ",SH-PA0060,PCE,14.23 USD/PCE,14.23 USD
-,> ,SH-PA0061,"[SH-PA0061] TazPro, Bottom Endcap Foam, 1.7# Density Polyethylene Foam, Black",1,PCE,CO0064- Updated 7/8/19,,,"Preferred Packaging Products, Inc. ",SH-PA0061,PCE,14.23 USD/PCE,14.23 USD
-,> ,SH-PA0062,"[SH-PA0062] TazPro, Print Head Stabilizer Foam, 1.7# Density Polyethylene Foam, Black - Part A",1,PCE,CO0064- Updated 7/8/19,,,"Preferred Packaging Products, Inc. ",SH-PA0062,PCE,3.57 USD/PCE,3.57 USD
-,> ,SH-PA0063,"[SH-PA0063] TazPro, Corrugated Sleeve",1,PCE,CO0064- Updated 7/8/19,,,"Preferred Packaging Products, Inc. ",SH-PA0063,PCE,2.13 USD/PCE,2.13 USD
-,> ,SH-PA0064,"[SH-PA0064] TazPro, Print Head Stabilizer Foam, 1.7# Density Polyethylene Foam, Black - Part B",1,PCE,CO0064- Updated 7/8/19,,,"Preferred Packaging Products, Inc. ",SH-PA0064,PCE,2.99 USD/PCE,2.99 USD
-,> ,AS-PK0036,[AS-PK0036] Scotch Brite Wiper Pad Set,1,"pkg, 5",CO0064- Updated 7/8/19,,,,,,,
+,> ,SH-PG0019,"[SH-PG0019] Avery® White Shipping Labels for Laser Printers with TrueBlock Technology, 2 Inches x 4 Inches (5963)",1,PCE,CO0047 6/26/2019,,S-3845,Amazon,B00006HP6D ,"pkg, 2500",0.02 USD/PCE,0.02 USD
+,> ,DC-LB0174,[DC-LB0174] P65 Warning Label,1,PCE,CO0047 6/26/2019,,,Amazon,B07G4KF2P2 ,PCE,13.29 USD/PCE,13.29 USD
+,> ,SH-BX0498,[SH-BX0498] TAZ - Product Box,1,PCE,CO0047 6/26/2019,,,"Preferred Packaging Products, Inc. ",SH-BX0498,PCE,7.67 USD/PCE,7.67 USD
+,> ,DC-MS0079,"[DC-MS0079] EC Declaration of Conformity, TAZ Pro",1,PCE,CO0047 6/26/2019,,,Coren Printing Inc.,,PCE,0.19 USD/PCE,0.19 USD
+,> ,DC-MS0080,"[DC-MS0080] Safety Warnings sheet, TAZ Pro",1,PCE,CO0047 6/26/2019,,,Coren Printing Inc.,,PCE,0.10 USD/PCE,0.10 USD
+,> ,DC-MS0088,"[DC-MS0088] Packing List, TAZ Pro",1,PCE,CO0047 6/26/2019,,,Coren Printing Inc.,,PCE,0.19 USD/PCE,0.19 USD
+,> ,DC-LB0183,[DC-LB0183] TAZ-Pro Certification Sticker,1,PCE,CO0047 6/26/2019,,,MyAssetTag.com,,PCE,1.32 USD/PCE,1.32 USD
+,> ,DC-LB0063,[DC-LB0063] Modification Warning Insert Modification 2.75 x 8.5 on 100 lb. Astrobright Lift Off Lemon Very Bright,1,PCE,CO0047 6/26/2019,,,Coren Printing Inc.,,PCE,0.09 USD/PCE,0.09 USD
+,> ,DC-LB0118,[DC-LB0118] Save your TAZ Packaging Sticker,1,PCE,CO0047 6/26/2019,,,MaverickLabel,,PCE,0.06 USD/PCE,0.06 USD
+,> ,EL-MS0562,[EL-MS0562] 16GB USB 2.0 DataTraveler SE9 (Metal casing) US,1,PCE,CO0047 6/26/2019,,,Kingston,DTSE9H/16GBZ,PCE,4.99 USD/PCE,4.99 USD
+,> ,SH-PA0060,"[SH-PA0060] TazPro, Top Endcap Foam, 1.7 lb. Density Polyethylene Foam, Black",1,PCE,CO0047 6/26/2019,,,"Preferred Packaging Products, Inc. ",SH-PA0060,PCE,14.23 USD/PCE,14.23 USD
+,> ,SH-PA0061,"[SH-PA0061] TazPro, Bottom Endcap Foam, 1.7# Density Polyethylene Foam, Black",1,PCE,CO0047 6/26/2019,,,"Preferred Packaging Products, Inc. ",SH-PA0061,PCE,14.23 USD/PCE,14.23 USD
+,> ,SH-PA0062,"[SH-PA0062] TazPro, Print Head Stabilizer Foam, 1.7# Density Polyethylene Foam, Black - Part A",1,PCE,CO0047 6/26/2019,,,"Preferred Packaging Products, Inc. ",SH-PA0062,PCE,3.57 USD/PCE,3.57 USD
+,> ,SH-PA0063,"[SH-PA0063] TazPro, Corrugated Sleeve",1,PCE,CO0047 6/26/2019,,,"Preferred Packaging Products, Inc. ",SH-PA0063,PCE,2.13 USD/PCE,2.13 USD
+,> ,SH-PA0064,"[SH-PA0064] TazPro, Print Head Stabilizer Foam, 1.7# Density Polyethylene Foam, Black - Part B",1,PCE,CO0047 6/26/2019,,,"Preferred Packaging Products, Inc. ",SH-PA0064,PCE,2.99 USD/PCE,2.99 USD
+,> ,AS-PK0036,[AS-PK0036] Scotch Brite Wiper Pad Set,1,"pkg, 5",CO0047 6/26/2019,,,,,,,
 ,> > ,AS-PR0153,"[AS-PR0153] Treated Wiper Pad, 25 x 90mm, Standard Mount",5,PCE,,,,,,,,
 ,> > > ,HD-MS0531,"[HD-MS0531] Scotch-Brite, Light Cleansing Pad, 7445B - 9 x 6"", White",1,PCE,,,,WEBstaurant Store,39998,"pkg, 20",3.45 USD/PCE,3.45 USD
 ,> > ,SH-PG0005,"[SH-PG0005] 3 x 5"" 2 Mil Reclosable Polypropylene Bags",1,PCE,,,,Uline,S-1293,"pkg, 1000",0.02 USD/PCE,0.02 USD
-,> ,DC-LB0178,"[DC-LB0178] Taz Pro NA Serial Number Sticker, Tamper Evident",1,PCE,CO0064- Updated 7/8/19,,,MyAssetTag.com,,"pkg, 100",0.00 USD/PCE,0.00 USD
-,,,,,,,,,,,,Total BoM Price:,"1,574.17 USD"
+,> ,DC-LB0178,"[DC-LB0178] Taz Pro NA Serial Number Sticker, Tamper Evident",1,PCE,CO0047 6/26/2019,,,MyAssetTag.com,,"pkg, 100",0.00 USD/PCE,0.00 USD
+,> ,DC-LB0105,"[DC-LB0105] Arrow Labels - Yellow, 1 x 3"" 500/roll",1,PCE,CO0047 6/26/2019,,,Uline,S-13121,"pkg, 500",0.04 USD/PCE,0.04 USD
+,,,,,,,,,,,,Total BoM Price:,"1,549.51 USD"
